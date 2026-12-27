@@ -1,0 +1,183 @@
+{
+ "villager": {
+  "full": -52.1,
+  "low": -65.9,
+  "share": 4.2,
+  "dur": 0.9,
+  "sil": [
+   0,
+   0.360363
+  ]
+ },
+ "troublemaker": {
+  "full": -16.2,
+  "low": -40.1,
+  "share": 0.4,
+  "dur": 2,
+  "sil": [
+   1.424127
+  ]
+ },
+ "drunk": {
+  "full": -29.2,
+  "low": -46.2,
+  "share": 2,
+  "dur": 1.8,
+  "sil": []
+ },
+ "werewolf": {
+  "full": -24.6,
+  "low": -37.1,
+  "share": 5.6,
+  "dur": 2.6,
+  "sil": []
+ },
+ "alphawolf": {
+  "full": -25.1,
+  "low": -37.9,
+  "share": 5.2,
+  "dur": 3.2,
+  "sil": []
+ },
+ "mysticwolf": {
+  "full": -30.5,
+  "low": -37.9,
+  "share": 18.2,
+  "dur": 2.4,
+  "sil": []
+ },
+ "dreamwolf": {
+  "full": -35.3,
+  "low": -38.3,
+  "share": 50.1,
+  "dur": 2.6,
+  "sil": []
+ },
+ "minion": {
+  "full": -25.7,
+  "low": -39.7,
+  "share": 4,
+  "dur": 2.8,
+  "sil": []
+ },
+ "mason": {
+  "full": -32.3,
+  "low": -57.1,
+  "share": 0.3,
+  "dur": 2.2,
+  "sil": [
+   1.32288
+  ]
+ },
+ "seer": {
+  "full": -17.8,
+  "low": -25.5,
+  "share": 17,
+  "dur": 2.8,
+  "sil": [
+   1.865488
+  ]
+ },
+ "apprentice": {
+  "full": -27.3,
+  "low": -78.8,
+  "share": 0,
+  "dur": 2.4,
+  "sil": [
+   1.985283
+  ]
+ },
+ "pi": {
+  "full": -31.3,
+  "low": -56.1,
+  "share": 0.3,
+  "dur": 2,
+  "sil": [
+   1.149796
+  ]
+ },
+ "robber": {
+  "full": -32.5,
+  "low": -54.7,
+  "share": 0.6,
+  "dur": 1.8,
+  "sil": [
+   0.460136
+  ]
+ },
+ "witch": {
+  "full": -29.5,
+  "low": -30.5,
+  "share": 79.4,
+  "dur": 2.2,
+  "sil": []
+ },
+ "idiot": {
+  "full": -21.3,
+  "low": -25.1,
+  "share": 41.7,
+  "dur": 1.4,
+  "sil": []
+ },
+ "sentinel": {
+  "full": -15.1,
+  "low": -23.9,
+  "share": 13.2,
+  "dur": 0.48,
+  "sil": []
+ },
+ "doppelganger": {
+  "full": -22.6,
+  "low": -60.2,
+  "share": 0,
+  "dur": 2.6,
+  "sil": [
+   1.483696
+  ]
+ },
+ "insomniac": {
+  "full": -43.2,
+  "low": -60.3,
+  "share": 1.9,
+  "dur": 2.4,
+  "sil": [
+   0,
+   0.383878,
+   1.38288
+  ]
+ },
+ "hunter": {
+  "full": -20.1,
+  "low": -49.6,
+  "share": 0.1,
+  "dur": 0.93,
+  "sil": [
+   0.460317
+  ]
+ },
+ "cursed": {
+  "full": -36.4,
+  "low": -61.3,
+  "share": 0.3,
+  "dur": 2.2,
+  "sil": [
+   1.46449
+  ]
+ },
+ "prince": {
+  "full": -13.6,
+  "low": -38.4,
+  "share": 0.3,
+  "dur": 2.4,
+  "sil": [
+   0.727075
+  ]
+ },
+ "tanner": {
+  "full": -15.9,
+  "low": -17.1,
+  "share": 75.9,
+  "dur": 2.6,
+  "sil": []
+ }
+}

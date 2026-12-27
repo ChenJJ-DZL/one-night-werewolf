@@ -1,0 +1,44 @@
+/* 壹夜狼 · 月蚀议会 — 全局底色与排版 */
+page {
+  --bg: #0b0712;
+  --panel: #150e21;
+  --panel-2: #1c1330;
+  --line: rgba(201, 166, 99, 0.22);
+  --line-strong: rgba(201, 166, 99, 0.45);
+  --brass: #c9a663;
+  --brass-hi: #e8cf9b;
+  --brass-dim: #8e7444;
+  --text: #f3e9d6;
+  --text-dim: #c6b9a2;
+  --text-mute: #8d8171;
+  --wolf: #a1242c;
+  --good: #29587f;
+  --special: #a3701d;
+  --bad: #5b3a6b;
+  --ok: #6fbf8a;
+
+  min-height: 100%;
+  background:
+    radial-gradient(120% 80% at 50% 0%, #1b1230 0%, #0b0712 62%),
+    #0b0712;
+  color: var(--text);
+  font-family: -apple-system, "PingFang SC", "Songti SC", serif;
+  font-size: 30rpx;
+  line-height: 1.6;
+}
+
+view, text, button, image, scroll-view, slider, switch { box-sizing: border-box; }
+
+button {
+  padding: 0;
+  margin: 0;
+  background: none;
+  border-radius: 0;
+  line-height: normal;
+  font-size: inherit;
+  color: inherit;
+}
+button::after { border: none; }
+
+.wrap { padding: 24rpx 28rpx 40rpx; }
+.hair { height: 1px; background: var(--line); margin: 20rpx 0; }

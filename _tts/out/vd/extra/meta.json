@@ -1,0 +1,32 @@
+{
+ "zh:11": {
+  "file": "he_zh_c11.wav",
+  "dur": 4.16,
+  "rms": -36.7
+ },
+ "zh:22": {
+  "file": "he_zh_c22.wav",
+  "dur": 1.76,
+  "rms": -39.7
+ },
+ "zh:33": {
+  "file": "he_zh_c33.wav",
+  "dur": 1.44,
+  "rms": -52.5
+ },
+ "en:11": {
+  "file": "he_en_c11.wav",
+  "dur": 1.44,
+  "rms": -23.0
+ },
+ "en:22": {
+  "file": "he_en_c22.wav",
+  "dur": 0.96,
+  "rms": -21.6
+ },
+ "en:33": {
+  "file": "he_en_c33.wav",
+  "dur": 1.04,
+  "rms": -23.6
+ }
+}

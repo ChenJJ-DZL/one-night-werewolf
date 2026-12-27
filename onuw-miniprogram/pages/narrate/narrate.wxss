@@ -1,0 +1,73 @@
+.stage {
+  min-height: 100vh; display: flex; flex-direction: column;
+  padding: 24rpx 30rpx calc(24rpx + env(safe-area-inset-bottom));
+}
+
+.top { display: flex; align-items: center; gap: 18rpx; }
+.exit {
+  width: 62rpx; height: 62rpx; line-height: 58rpx; text-align: center;
+  border-radius: 50%; border: 1rpx solid var(--line);
+  color: var(--text-dim); font-size: 28rpx;
+}
+.progress { flex: 1; display: flex; gap: 6rpx; align-items: center; }
+.dot {
+  height: 6rpx; flex: 1; border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.12);
+}
+.dot.done { background: rgba(201, 166, 99, 0.55); }
+.dot.now { background: var(--brass-hi); }
+.count { font-size: 21rpx; color: var(--text-mute); letter-spacing: 0.08em; }
+
+.body {
+  flex: 1; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; text-align: center; padding: 30rpx 10rpx;
+}
+
+.emblem {
+  width: 220rpx; height: 220rpx; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+  border: 2rpx solid var(--line-strong);
+  background: radial-gradient(circle at 36% 30%, rgba(201, 166, 99, 0.26), rgba(14, 9, 22, 0.94) 72%);
+  box-shadow: 0 0 60rpx rgba(201, 166, 99, 0.16);
+}
+.emblem-art { width: 106%; height: 106%; }
+.emblem-moon {
+  width: 96rpx; height: 96rpx; border-radius: 50%;
+  background: radial-gradient(circle at 34% 30%, #f3e6c8, #b99a63);
+  box-shadow: 0 0 40rpx rgba(233, 207, 155, 0.4);
+}
+
+.kicker {
+  margin-top: 30rpx; font-size: 20rpx; letter-spacing: 0.34em;
+  color: var(--brass-dim); text-transform: uppercase;
+}
+.title {
+  margin-top: 14rpx; font-size: 58rpx; font-weight: 700;
+  letter-spacing: 0.06em; color: var(--text);
+}
+.line {
+  margin-top: 26rpx; font-size: 30rpx; line-height: 1.85;
+  color: var(--text-dim); padding: 0 8rpx;
+}
+.audio-hint {
+  margin-top: 30rpx; font-size: 20rpx; letter-spacing: 0.06em;
+}
+.audio-hint.ok { color: var(--ok); }
+.audio-hint.warn { color: #c98a4b; }
+
+.ctrl {
+  display: flex; gap: 14rpx;
+  padding-top: 18rpx; border-top: 1rpx solid var(--line);
+}
+.ctrl-btn {
+  flex: 1; text-align: center; padding: 26rpx 0;
+  border-radius: 999rpx; font-size: 27rpx; color: var(--text-dim);
+  border: 1rpx solid var(--line-strong);
+  background: rgba(21, 14, 33, 0.7);
+}
+.ctrl-btn.main {
+  color: #241708; font-weight: 700;
+  background: linear-gradient(180deg, #e8cf9b, #c9a663 60%, #a3803f);
+  border-color: transparent;
+}

@@ -1,0 +1,855 @@
+{
+  "meta": {
+    "title": "壹夜狼 · 角色台词配音脚本",
+    "version": "v1.0",
+    "note": "22 条角色台词配音设计（21 条有声 + troublemaker 跳过）。同一条台词里，拟声词一律从 say.text 移除、改由前置 sfx 承担（必用：burp/wolf_howl/snore/bubbling/yawn）；纯拟声角色 sfxOnly=true，zh/en 共用同一段 sfx。语气词（唉/哎呀）保留在 say 里由 TTS 演。credit 为 data.js 原台词，文本未改，仅做拆分。时长预算：zh 成片 1.2–3.4s，纯 sfx 条 1.2–2.6s。"
+  },
+  "roles": [
+    {
+      "id": "villager",
+      "name": "村民",
+      "skip": false,
+      "tone": "温吞老实，刚被叫醒似的带着歉意",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "我什么都没看见，真的。",
+            "voice": "zh-CN-YunxiNeural",
+            "rate": "-6%",
+            "pitch": "+2Hz",
+            "fx": "highpass=f=120",
+            "note": "吞吞吐吐，越说越轻，'真的'带点心虚气声"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "I saw nothing. Really.",
+            "voice": "en-US-AndrewNeural",
+            "rate": "-4%",
+            "pitch": "+1Hz",
+            "fx": "",
+            "note": "mild, deflated, trailing off on 'Really'"
+          }
+        ]
+      },
+      "credit": "我什么都没看见，真的。"
+    },
+    {
+      "id": "troublemaker",
+      "name": "捣蛋鬼",
+      "skip": true,
+      "tone": "跳过：现状（旁白包音色念'嘿嘿嘿嘿'）已可接受，本轮不生成",
+      "sfxOnly": false,
+      "zh": {
+        "segments": []
+      },
+      "en": {
+        "segments": []
+      },
+      "credit": "嘿嘿嘿嘿。"
+    },
+    {
+      "id": "drunk",
+      "name": "酒鬼",
+      "skip": false,
+      "tone": "醉醺醺、含糊、慢半拍",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "burp",
+            "dur": 0.9,
+            "gain": -2,
+            "desc": "一声长嗝，尾音发软带酒气"
+          },
+          {
+            "type": "say",
+            "text": "我的牌呢？",
+            "voice": "zh-CN-YunjianNeural",
+            "rate": "-14%",
+            "pitch": "-8Hz",
+            "fx": "lowpass=f=6000",
+            "note": "含糊拖长，尾音下坠，像忘了自己在问什么"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "burp",
+            "dur": 0.9,
+            "gain": -2,
+            "desc": "long wet burp"
+          },
+          {
+            "type": "say",
+            "text": "Where is my card?",
+            "voice": "en-US-RogerNeural",
+            "rate": "-14%",
+            "pitch": "-8Hz",
+            "fx": "lowpass=f=6000",
+            "note": "slurred, slow, tail dropping"
+          }
+        ]
+      },
+      "credit": "嗝——我的牌呢？"
+    },
+    {
+      "id": "werewolf",
+      "name": "狼人",
+      "skip": false,
+      "tone": "胸口顶上来的长嚎，野、憋不住，高点破音",
+      "sfxOnly": true,
+      "zh": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "wolf_howl",
+            "dur": 1.6,
+            "gain": 0,
+            "desc": "低吼起、嚎到高点自己破音的狼嚎，整条台词只有嚎"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "wolf_howl",
+            "dur": 1.6,
+            "gain": 0,
+            "desc": "same howl bed as zh (no speech)"
+          }
+        ]
+      },
+      "credit": "嗷呜——"
+    },
+    {
+      "id": "alphawolf",
+      "name": "狼人首领",
+      "skip": false,
+      "tone": "低沉威压，像在宣读判决",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "wolf_growl",
+            "dur": 0.7,
+            "gain": -4,
+            "desc": "喉底压低的短吼，先压场再开口"
+          },
+          {
+            "type": "say",
+            "text": "接受狼群的诅咒吧。",
+            "voice": "zh-CN-YunjianNeural",
+            "rate": "-16%",
+            "pitch": "-12Hz",
+            "fx": "lowpass=f=7000",
+            "note": "一字一顿，末尾下沉，不带感情"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "wolf_growl",
+            "dur": 0.7,
+            "gain": -4,
+            "desc": "low chest growl pre-roll"
+          },
+          {
+            "type": "say",
+            "text": "Accept the curse of the pack.",
+            "voice": "en-US-ChristopherNeural",
+            "rate": "-14%",
+            "pitch": "-10Hz",
+            "fx": "lowpass=f=7000",
+            "note": "flat declarative, weight on 'curse'"
+          }
+        ]
+      },
+      "credit": "接受狼群的诅咒吧。"
+    },
+    {
+      "id": "hunter",
+      "name": "猎人",
+      "skip": false,
+      "tone": "冷、短、不带火气，像已经算好了",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "gun_cock",
+            "dur": 0.6,
+            "gain": -3,
+            "desc": "双管猎枪上膛两声脆响，不击发"
+          },
+          {
+            "type": "say",
+            "text": "敢投我，就一起走。",
+            "voice": "zh-CN-YunyangNeural",
+            "rate": "-10%",
+            "pitch": "-6Hz",
+            "fx": "",
+            "note": "短促冷硬，'一起走'压低声、不拖"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "gun_cock",
+            "dur": 0.6,
+            "gain": -3,
+            "desc": "double-barrel hammer cock"
+          },
+          {
+            "type": "say",
+            "text": "Vote me out and we go together.",
+            "voice": "en-US-SteffanNeural",
+            "rate": "-10%",
+            "pitch": "-6Hz",
+            "fx": "",
+            "note": "clipped, dead calm"
+          }
+        ]
+      },
+      "credit": "敢投我，就一起走。"
+    },
+    {
+      "id": "witch",
+      "name": "女巫",
+      "skip": false,
+      "tone": "只有锅里的泡，不给人声——她在忙",
+      "sfxOnly": true,
+      "zh": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "bubbling",
+            "dur": 1.6,
+            "gain": 0,
+            "desc": "锅泡咕噜咕噜：由慢到快三起，尾音收干，整条台词只有泡"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "bubbling",
+            "dur": 1.6,
+            "gain": 0,
+            "desc": "same bubbling bed as zh (no speech)"
+          }
+        ]
+      },
+      "credit": "咕噜咕噜……"
+    },
+    {
+      "id": "robber",
+      "name": "强盗",
+      "skip": false,
+      "tone": "痞、抢字当头，语速快",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "拿来吧你！",
+            "voice": "zh-CN-liaoning-XiaobeiNeural",
+            "rate": "+6%",
+            "pitch": "+3Hz",
+            "fx": "",
+            "note": "东北味、干脆利落，'你'字重砸"
+          },
+          {
+            "type": "sfx",
+            "id": "card_swipe",
+            "dur": 0.4,
+            "gain": -3,
+            "desc": "一张牌被唰地抽走"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "Gimme that!",
+            "voice": "en-AU-NatashaNeural",
+            "rate": "+6%",
+            "pitch": "+4Hz",
+            "fx": "",
+            "note": "sharp, cheeky, grabbing"
+          },
+          {
+            "type": "sfx",
+            "id": "card_swipe",
+            "dur": 0.4,
+            "gain": -3,
+            "desc": "card swiped away"
+          }
+        ]
+      },
+      "credit": "拿来吧你！"
+    },
+    {
+      "id": "mysticwolf",
+      "name": "神秘狼人",
+      "skip": false,
+      "tone": "压嗓、故作高深，尾音上挑",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "暗夜之眼，已经看穿你了。",
+            "voice": "zh-CN-YunjianNeural",
+            "rate": "-8%",
+            "pitch": "-5Hz",
+            "fx": "highpass=f=130",
+            "note": "压嗓、故作高深，尾音上挑（原 zh-TW-YunJhe 服务端不可用，改深沉男声）"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "The night eye sees through you.",
+            "voice": "en-GB-OliverNeural",
+            "rate": "-10%",
+            "pitch": "-5Hz",
+            "fx": "highpass=f=130",
+            "note": "silky, knowing, slight upward curl at the end"
+          }
+        ]
+      },
+      "credit": "暗夜之眼，已经看穿你了。"
+    },
+    {
+      "id": "insomniac",
+      "name": "失眠者",
+      "skip": false,
+      "tone": "困到没脾气，哈欠先行",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "yawn",
+            "dur": 1.0,
+            "gain": -2,
+            "desc": "一个扯开嗓子的长哈欠，尾音塌下来"
+          },
+          {
+            "type": "say",
+            "text": "唉……又睡不着。",
+            "voice": "zh-CN-YunxiNeural",
+            "rate": "-12%",
+            "pitch": "-4Hz",
+            "fx": "",
+            "note": "有气无力、半闭着眼，'唉'带鼻腔"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "yawn",
+            "dur": 1.0,
+            "gain": -2,
+            "desc": "big long yawn, sinking tail"
+          },
+          {
+            "type": "say",
+            "text": "Awake again.",
+            "voice": "en-US-GuyNeural",
+            "rate": "-12%",
+            "pitch": "-4Hz",
+            "fx": "",
+            "note": "原文的 'Sigh…' 由 yawn sfx 承担，这里只念后半句，语气塌下来"
+          }
+        ]
+      },
+      "credit": "唉……又睡不着。"
+    },
+    {
+      "id": "cursed",
+      "name": "受诅咒者",
+      "skip": false,
+      "tone": "压着嗓子的慌，越念越快",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "别看我，别看我……",
+            "voice": "zh-CN-YunyangNeural",
+            "rate": "-4%",
+            "pitch": "-5Hz",
+            "fx": "vibrato=f=7:d=0.03",
+            "note": "气声发颤、第二遍更快更小，尾音散掉"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "Do not look at me, do not look at me…",
+            "voice": "en-US-EricNeural",
+            "rate": "-4%",
+            "pitch": "-5Hz",
+            "fx": "vibrato=f=7:d=0.03",
+            "note": "shaking whisper, faster and smaller on the repeat"
+          }
+        ]
+      },
+      "credit": "别看我，别看我……"
+    },
+    {
+      "id": "dreamwolf",
+      "name": "睡狼",
+      "skip": false,
+      "tone": "半睡半醒、含混鼻音，被吵到不耐烦",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "snore",
+            "dur": 1.0,
+            "gain": -1,
+            "desc": "闭口呼噜带一点喉颤，呼到一半被自己噎住"
+          },
+          {
+            "type": "say",
+            "text": "别吵。",
+            "voice": "zh-CN-YunjianNeural",
+            "rate": "-18%",
+            "pitch": "-8Hz",
+            "fx": "lowpass=f=5000",
+            "note": "含混慵懒、两个字黏在一起，眼睛没睁开"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "snore",
+            "dur": 1.0,
+            "gain": -1,
+            "desc": "sleepy closed-mouth snore"
+          },
+          {
+            "type": "say",
+            "text": "Quiet.",
+            "voice": "en-US-BrianMultilingualNeural",
+            "rate": "-18%",
+            "pitch": "-8Hz",
+            "fx": "lowpass=f=5000",
+            "note": "half-asleep mumble, one word"
+          }
+        ]
+      },
+      "credit": "呼噜……别吵。"
+    },
+    {
+      "id": "prince",
+      "name": "王子",
+      "skip": false,
+      "tone": "端着、清亮、气派上挑",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "王冠不会掉。",
+            "voice": "zh-CN-YunyangNeural",
+            "rate": "-4%",
+            "pitch": "+4Hz",
+            "fx": "",
+            "note": "端着、清亮、气派上挑（原 zh-TW-YunJhe 服务端不可用，改播音男升调）"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "The crown does not fall.",
+            "voice": "en-US-AndrewMultilingualNeural",
+            "rate": "-2%",
+            "pitch": "+3Hz",
+            "fx": "",
+            "note": "crisp, self-satisfied, clipped ending"
+          }
+        ]
+      },
+      "credit": "王冠不会掉。"
+    },
+    {
+      "id": "pi",
+      "name": "研究员",
+      "skip": false,
+      "tone": "冷静机械点数，没有起伏",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "样本一，样本二……",
+            "voice": "zh-TW-HsiaoChenNeural",
+            "rate": "-3%",
+            "pitch": "-3Hz",
+            "fx": "",
+            "note": "平直念数、间隔均匀，尾音淡出像在写记录"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "Sample one, sample two…",
+            "voice": "en-US-JennyNeural",
+            "rate": "-2%",
+            "pitch": "-2Hz",
+            "fx": "",
+            "note": "flat, clinical counting"
+          }
+        ]
+      },
+      "credit": "样本一，样本二……"
+    },
+    {
+      "id": "tanner",
+      "name": "厌世者",
+      "skip": false,
+      "tone": "哭腔拖长、赖在地上不起来",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "求你们了，投我。",
+            "voice": "zh-CN-YunyangNeural",
+            "rate": "-12%",
+            "pitch": "-2Hz",
+            "fx": "vibrato=f=3:d=0.05",
+            "note": "播音腔塌成哭腔，'投我'拖长发抖"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "Please. Just vote me out.",
+            "voice": "en-AU-WilliamMultilingualNeural",
+            "rate": "-12%",
+            "pitch": "-2Hz",
+            "fx": "vibrato=f=3:d=0.05",
+            "note": "drawn-out whine, voice cracking on 'out'"
+          }
+        ]
+      },
+      "credit": "求你们了，投我。"
+    },
+    {
+      "id": "seer",
+      "name": "预言家",
+      "skip": false,
+      "tone": "从容笃定，像在陈述事实",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "ding",
+            "dur": 0.8,
+            "gain": -4,
+            "desc": "一下水晶轻响，清、短、有余音"
+          },
+          {
+            "type": "say",
+            "text": "水晶里没有谎言。",
+            "voice": "zh-CN-XiaoxiaoNeural",
+            "rate": "-8%",
+            "pitch": "-3Hz",
+            "fx": "",
+            "note": "从容低沉，句尾平稳收住，不煽情"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "ding",
+            "dur": 0.8,
+            "gain": -4,
+            "desc": "single crystal ting"
+          },
+          {
+            "type": "say",
+            "text": "The crystal holds no lies.",
+            "voice": "en-US-AriaNeural",
+            "rate": "-8%",
+            "pitch": "-3Hz",
+            "fx": "",
+            "note": "calm, matter-of-fact, no drama"
+          }
+        ]
+      },
+      "credit": "水晶里没有谎言。"
+    },
+    {
+      "id": "minion",
+      "name": "爪牙",
+      "skip": false,
+      "tone": "谄媚上挑、抢着表忠心，学狼学歪",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "主人，这一刀我替你们挡。",
+            "voice": "zh-CN-YunxiNeural",
+            "rate": "+4%",
+            "pitch": "+3Hz",
+            "fx": "highpass=f=130",
+            "note": "谄媚上挑、'主人'叫得急，句尾发飘"
+          },
+          {
+            "type": "sfx",
+            "id": "dog_bark",
+            "dur": 0.5,
+            "gain": -6,
+            "desc": "尾音后漏一声小狗叫——学狼学歪了"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "Masters, I will take the blade.",
+            "voice": "en-US-AndrewMultilingualNeural",
+            "rate": "+4%",
+            "pitch": "+3Hz",
+            "fx": "highpass=f=130",
+            "note": "eager, fawning, tail floating up"
+          },
+          {
+            "type": "sfx",
+            "id": "dog_bark",
+            "dur": 0.5,
+            "gain": -6,
+            "desc": "small dog yap — the wolf impression fails"
+          }
+        ]
+      },
+      "credit": "主人，这一刀我替你们挡。"
+    },
+    {
+      "id": "apprentice",
+      "name": "见习预言家",
+      "skip": false,
+      "tone": "偷偷摸摸、压着嗓子，心虚",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "让我偷偷看一眼。",
+            "voice": "zh-CN-XiaoyiNeural",
+            "rate": "-4%",
+            "pitch": "+4Hz",
+            "fx": "highpass=f=150",
+            "note": "气声压低、鬼鬼祟祟，'一眼'轻轻收"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "Let me peek, just once.",
+            "voice": "en-US-AnaNeural",
+            "rate": "-4%",
+            "pitch": "+4Hz",
+            "fx": "highpass=f=150",
+            "note": "conspiratorial whisper, child-like"
+          }
+        ]
+      },
+      "credit": "让我偷偷看一眼。"
+    },
+    {
+      "id": "idiot",
+      "name": "傻瓜",
+      "skip": false,
+      "tone": "慌乱、嗓门大、方寸大乱",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "哎呀，全乱套啦！",
+            "voice": "zh-CN-YunxiaNeural",
+            "rate": "+10%",
+            "pitch": "+6Hz",
+            "fx": "",
+            "note": "一惊一乍，'全乱套啦'拔高到破音边上"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "Whoops, everything is moving!",
+            "voice": "en-US-BrianNeural",
+            "rate": "+10%",
+            "pitch": "+6Hz",
+            "fx": "",
+            "note": "panicked, voice cracking upward"
+          }
+        ]
+      },
+      "credit": "哎呀，全乱套啦！"
+    },
+    {
+      "id": "mason",
+      "name": "守夜人",
+      "skip": false,
+      "tone": "厚重、暖、兄弟间的低声托付",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "兄弟，今夜一起守灯。",
+            "voice": "zh-CN-YunjianNeural",
+            "rate": "-4%",
+            "pitch": "-3Hz",
+            "fx": "highpass=f=110",
+            "note": "厚实沉稳、'兄弟'放软，句尾压住像承诺"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "Brother, we hold the light.",
+            "voice": "en-US-SteffanNeural",
+            "rate": "-4%",
+            "pitch": "-2Hz",
+            "fx": "highpass=f=110",
+            "note": "warm low tone, steady landing on 'light'"
+          }
+        ]
+      },
+      "credit": "兄弟，今夜一起守灯。"
+    },
+    {
+      "id": "doppelganger",
+      "name": "变形幽灵",
+      "skip": false,
+      "tone": "空、轻、被吸走一样的阴柔",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "你的身份，现在归我了。",
+            "voice": "zh-TW-HsiaoYuNeural",
+            "rate": "-10%",
+            "pitch": "-6Hz",
+            "fx": "highpass=f=120",
+            "note": "轻飘飘、气声包住字，'归我了'慢慢收进空里"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "say",
+            "text": "Your identity is mine now.",
+            "voice": "en-US-AvaMultilingualNeural",
+            "rate": "-10%",
+            "pitch": "-6Hz",
+            "fx": "highpass=f=120",
+            "note": "hollow, drifting, soft landing on 'now'"
+          }
+        ]
+      },
+      "credit": "你的身份，现在归我了。"
+    },
+    {
+      "id": "sentinel",
+      "name": "哨兵",
+      "skip": false,
+      "tone": "短促、命令口吻、干脆",
+      "sfxOnly": false,
+      "zh": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "whistle",
+            "dur": 0.5,
+            "gain": -3,
+            "desc": "一声短促铜哨，脆、扎耳"
+          },
+          {
+            "type": "say",
+            "text": "站住，此牌已锁。",
+            "voice": "zh-CN-YunyangNeural",
+            "rate": "-2%",
+            "pitch": "-3Hz",
+            "fx": "",
+            "note": "短促干脆、命令口吻，'已锁'两个字咬重"
+          }
+        ]
+      },
+      "en": {
+        "segments": [
+          {
+            "type": "sfx",
+            "id": "whistle",
+            "dur": 0.5,
+            "gain": -3,
+            "desc": "single sharp brass whistle blast"
+          },
+          {
+            "type": "say",
+            "text": "Halt. That card is locked.",
+            "voice": "en-US-AndrewNeural",
+            "rate": "-2%",
+            "pitch": "-3Hz",
+            "fx": "",
+            "note": "barked, clipped, hard stop on 'locked'"
+          }
+        ]
+      },
+      "credit": "站住，此牌已锁。"
+    }
+  ]
+}

@@ -1,0 +1,708 @@
+{
+ "villager:zh": {
+  "id": "villager",
+  "lang": "zh",
+  "dur": 2.66,
+  "rms": -18.3,
+  "peak": -4.5,
+  "bytes": 32644,
+  "sfx": [
+   "hm_yes"
+  ],
+  "text": "睡得真香。",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "villager:en": {
+  "id": "villager",
+  "lang": "en",
+  "dur": 3.09,
+  "rms": -18.2,
+  "peak": -3.4,
+  "bytes": 37973,
+  "sfx": [
+   "hm_yes"
+  ],
+  "text": "Sleeping so well…",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "drunk:zh": {
+  "id": "drunk",
+  "lang": "zh",
+  "dur": 2.36,
+  "rms": -20.0,
+  "peak": -3.1,
+  "bytes": 29196,
+  "sfx": [
+   "burp"
+  ],
+  "text": "我的牌呢？",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "drunk:en": {
+  "id": "drunk",
+  "lang": "en",
+  "dur": 3.02,
+  "rms": -20.0,
+  "peak": -2.6,
+  "bytes": 37033,
+  "sfx": [
+   "burp"
+  ],
+  "text": "Where's my card?",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "werewolf:zh": {
+  "id": "werewolf",
+  "lang": "zh",
+  "dur": 2.37,
+  "rms": -19.0,
+  "peak": -8.2,
+  "bytes": 29196,
+  "sfx": [
+   "wolf_howl",
+   "wolf_howl2"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "werewolf:en": {
+  "id": "werewolf",
+  "lang": "en",
+  "dur": 2.37,
+  "rms": -19.0,
+  "peak": -8.2,
+  "bytes": 29196,
+  "sfx": [
+   "wolf_howl",
+   "wolf_howl2"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "alphawolf:zh": {
+  "id": "alphawolf",
+  "lang": "zh",
+  "dur": 2.02,
+  "rms": -17.4,
+  "peak": -1.0,
+  "bytes": 25121,
+  "sfx": [
+   "wolf_growl",
+   "wolf_howl2"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "alphawolf:en": {
+  "id": "alphawolf",
+  "lang": "en",
+  "dur": 2.02,
+  "rms": -17.4,
+  "peak": -1.0,
+  "bytes": 25121,
+  "sfx": [
+   "wolf_growl",
+   "wolf_howl2"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "mysticwolf:zh": {
+  "id": "mysticwolf",
+  "lang": "zh",
+  "dur": 2.09,
+  "rms": -22.7,
+  "peak": -2.0,
+  "bytes": 26062,
+  "sfx": [
+   "sniff",
+   "sniff",
+   "sniff",
+   "hm_yes"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "mysticwolf:en": {
+  "id": "mysticwolf",
+  "lang": "en",
+  "dur": 2.09,
+  "rms": -22.7,
+  "peak": -2.0,
+  "bytes": 26062,
+  "sfx": [
+   "sniff",
+   "sniff",
+   "sniff",
+   "hm_yes"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "dreamwolf:zh": {
+  "id": "dreamwolf",
+  "lang": "zh",
+  "dur": 1.78,
+  "rms": -20.6,
+  "peak": -1.5,
+  "bytes": 22300,
+  "sfx": [
+   "snore"
+  ],
+  "text": "别吵。",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "dreamwolf:en": {
+  "id": "dreamwolf",
+  "lang": "en",
+  "dur": 2.79,
+  "rms": -19.2,
+  "peak": -2.4,
+  "bytes": 34212,
+  "sfx": [
+   "snore"
+  ],
+  "text": "Quiet.",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "minion:zh": {
+  "id": "minion",
+  "lang": "zh",
+  "dur": 0.82,
+  "rms": -17.5,
+  "peak": -3.7,
+  "bytes": 10702,
+  "sfx": [],
+  "text": "老大要杀谁？",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "minion:en": {
+  "id": "minion",
+  "lang": "en",
+  "dur": 2.0,
+  "rms": -21.3,
+  "peak": -2.7,
+  "bytes": 24808,
+  "sfx": [],
+  "text": "Boss, who do we kill?",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "mason:zh": {
+  "id": "mason",
+  "lang": "zh",
+  "dur": 2.24,
+  "rms": -20.2,
+  "peak": -6.2,
+  "bytes": 27629,
+  "sfx": [
+   "pipi",
+   "hm_m",
+   "hm_f"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "mason:en": {
+  "id": "mason",
+  "lang": "en",
+  "dur": 2.24,
+  "rms": -20.2,
+  "peak": -6.2,
+  "bytes": 27629,
+  "sfx": [
+   "pipi",
+   "hm_m",
+   "hm_f"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "seer:zh": {
+  "id": "seer",
+  "lang": "zh",
+  "dur": 1.37,
+  "rms": -17.5,
+  "peak": -4.4,
+  "bytes": 17284,
+  "sfx": [],
+  "text": "请告诉我……",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "seer:en": {
+  "id": "seer",
+  "lang": "en",
+  "dur": 2.07,
+  "rms": -17.5,
+  "peak": -5.0,
+  "bytes": 25748,
+  "sfx": [],
+  "text": "Please, tell me…",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "apprentice:zh": {
+  "id": "apprentice",
+  "lang": "zh",
+  "dur": 1.55,
+  "rms": -17.5,
+  "peak": -4.4,
+  "bytes": 19479,
+  "sfx": [],
+  "text": "偷偷看一眼。",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "apprentice:en": {
+  "id": "apprentice",
+  "lang": "en",
+  "dur": 1.42,
+  "rms": -17.5,
+  "peak": -3.7,
+  "bytes": 17911,
+  "sfx": [],
+  "text": "Just a little peek.",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "pi:zh": {
+  "id": "pi",
+  "lang": "zh",
+  "dur": 2.4,
+  "rms": -18.5,
+  "peak": -4.9,
+  "bytes": 29510,
+  "sfx": [
+   "pi_mix"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "pi:en": {
+  "id": "pi",
+  "lang": "en",
+  "dur": 2.4,
+  "rms": -18.5,
+  "peak": -4.9,
+  "bytes": 29510,
+  "sfx": [
+   "pi_mix"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "robber:zh": {
+  "id": "robber",
+  "lang": "zh",
+  "dur": 2.27,
+  "rms": -21.5,
+  "peak": -1.9,
+  "bytes": 27942,
+  "sfx": [
+   "card_swipe",
+   "laugh_m"
+  ],
+  "text": "拿来吧你！",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "robber:en": {
+  "id": "robber",
+  "lang": "en",
+  "dur": 2.4,
+  "rms": -21.4,
+  "peak": -2.2,
+  "bytes": 29510,
+  "sfx": [
+   "card_swipe",
+   "laugh_m"
+  ],
+  "text": "Gimme that!",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "witch:zh": {
+  "id": "witch",
+  "lang": "zh",
+  "dur": 2.36,
+  "rms": -21.1,
+  "peak": -2.3,
+  "bytes": 29196,
+  "sfx": [
+   "pot_clank",
+   "bubbling",
+   "giggle"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "witch:en": {
+  "id": "witch",
+  "lang": "en",
+  "dur": 2.36,
+  "rms": -21.1,
+  "peak": -2.3,
+  "bytes": 29196,
+  "sfx": [
+   "pot_clank",
+   "bubbling",
+   "giggle"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "idiot:zh": {
+  "id": "idiot",
+  "lang": "zh",
+  "dur": 2.08,
+  "rms": -17.5,
+  "peak": -5.9,
+  "bytes": 25748,
+  "sfx": [],
+  "text": "哎呀……全乱套了",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "idiot:en": {
+  "id": "idiot",
+  "lang": "en",
+  "dur": 3.24,
+  "rms": -17.6,
+  "peak": -4.0,
+  "bytes": 39854,
+  "sfx": [],
+  "text": "Oh no… everything's a mess!",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "sentinel:zh": {
+  "id": "sentinel",
+  "lang": "zh",
+  "dur": 1.73,
+  "rms": -20.1,
+  "peak": -2.0,
+  "bytes": 21673,
+  "sfx": [
+   "whistle",
+   "latch"
+  ],
+  "text": "锁上！",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "sentinel:en": {
+  "id": "sentinel",
+  "lang": "en",
+  "dur": 1.85,
+  "rms": -19.9,
+  "peak": -1.4,
+  "bytes": 22927,
+  "sfx": [
+   "whistle",
+   "latch"
+  ],
+  "text": "Lock it!",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "doppelganger:zh": {
+  "id": "doppelganger",
+  "lang": "zh",
+  "dur": 5.81,
+  "rms": -18.3,
+  "peak": -1.1,
+  "bytes": 70574,
+  "sfx": [
+   "he_zh",
+   "whoosh"
+  ],
+  "text": "声音被吸走了……",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "doppelganger:en": {
+  "id": "doppelganger",
+  "lang": "en",
+  "dur": 4.79,
+  "rms": -18.4,
+  "peak": -2.1,
+  "bytes": 58349,
+  "sfx": [
+   "he_en",
+   "whoosh"
+  ],
+  "text": "Your voice… is mine now.",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "insomniac:zh": {
+  "id": "insomniac",
+  "lang": "zh",
+  "dur": 2.24,
+  "rms": -19.5,
+  "peak": -2.8,
+  "bytes": 27629,
+  "sfx": [
+   "door_creak",
+   "yawn3"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "insomniac:en": {
+  "id": "insomniac",
+  "lang": "en",
+  "dur": 2.24,
+  "rms": -19.5,
+  "peak": -2.8,
+  "bytes": 27629,
+  "sfx": [
+   "door_creak",
+   "yawn3"
+  ],
+  "text": "",
+  "voice": [],
+  "wav": []
+ },
+ "hunter:zh": {
+  "id": "hunter",
+  "lang": "zh",
+  "dur": 1.75,
+  "rms": -20.5,
+  "peak": -2.6,
+  "bytes": 21986,
+  "sfx": [
+   "shotgun"
+  ],
+  "text": "有胆子就来",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "hunter:en": {
+  "id": "hunter",
+  "lang": "en",
+  "dur": 2.07,
+  "rms": -20.4,
+  "peak": -2.6,
+  "bytes": 25748,
+  "sfx": [
+   "shotgun"
+  ],
+  "text": "Come and get me.",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "cursed:zh": {
+  "id": "cursed",
+  "lang": "zh",
+  "dur": 1.47,
+  "rms": -18.7,
+  "peak": -3.5,
+  "bytes": 18538,
+  "sfx": [
+   "gasp"
+  ],
+  "text": "别看我……",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "cursed:en": {
+  "id": "cursed",
+  "lang": "en",
+  "dur": 2.21,
+  "rms": -20.5,
+  "peak": -2.7,
+  "bytes": 27315,
+  "sfx": [
+   "gasp"
+  ],
+  "text": "Don't look at me…",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "prince:zh": {
+  "id": "prince",
+  "lang": "zh",
+  "dur": 1.94,
+  "rms": -19.8,
+  "peak": -2.7,
+  "bytes": 24181,
+  "sfx": [],
+  "text": "哼——王冠不会掉。",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "prince:en": {
+  "id": "prince",
+  "lang": "en",
+  "dur": 2.17,
+  "rms": -17.5,
+  "peak": -1.2,
+  "bytes": 27002,
+  "sfx": [],
+  "text": "Hmph— the crown stays on.",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "tanner:zh": {
+  "id": "tanner",
+  "lang": "zh",
+  "dur": 2.56,
+  "rms": -18.7,
+  "peak": -2.3,
+  "bytes": 31390,
+  "sfx": [
+   "clown_laugh"
+  ],
+  "text": "有本事投我！",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ },
+ "tanner:en": {
+  "id": "tanner",
+  "lang": "en",
+  "dur": 3.88,
+  "rms": -18.3,
+  "peak": -1.8,
+  "bytes": 47377,
+  "sfx": [
+   "clown_laugh"
+  ],
+  "text": "Go on, vote me out!",
+  "voice": [
+   "qwen3-tts-1.7b-voicedesign"
+  ],
+  "wav": [
+   true
+  ]
+ }
+}

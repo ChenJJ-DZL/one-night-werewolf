@@ -1,0 +1,902 @@
+{
+ "villager:zh:11": {
+  "id": "villager",
+  "lang": "zh",
+  "seed": 11,
+  "file": "villager_zh_c11.wav",
+  "dur": 2.72,
+  "sr": 24000,
+  "rms": -28.82,
+  "peak": -11.04
+ },
+ "drunk:zh:11": {
+  "id": "drunk",
+  "lang": "zh",
+  "seed": 11,
+  "file": "drunk_zh_c11.wav",
+  "dur": 1.28,
+  "sr": 24000,
+  "rms": -35.33,
+  "peak": -19.19
+ },
+ "mysticwolf:zh:11": {
+  "id": "mysticwolf",
+  "lang": "zh",
+  "seed": 11,
+  "file": "mysticwolf_zh_c11.wav",
+  "dur": 2.0,
+  "sr": 24000,
+  "rms": -30.1,
+  "peak": -7.22
+ },
+ "dreamwolf:zh:11": {
+  "id": "dreamwolf",
+  "lang": "zh",
+  "seed": 11,
+  "file": "dreamwolf_zh_c11.wav",
+  "dur": 0.88,
+  "sr": 24000,
+  "rms": -21.84,
+  "peak": -4.58
+ },
+ "apprentice:zh:11": {
+  "id": "apprentice",
+  "lang": "zh",
+  "seed": 11,
+  "file": "apprentice_zh_c11.wav",
+  "dur": 1.6,
+  "sr": 24000,
+  "rms": -20.31,
+  "peak": -6.08
+ },
+ "robber:zh:11": {
+  "id": "robber",
+  "lang": "zh",
+  "seed": 11,
+  "file": "robber_zh_c11.wav",
+  "dur": 1.44,
+  "sr": 24000,
+  "rms": -21.27,
+  "peak": -4.16
+ },
+ "idiot:zh:11": {
+  "id": "idiot",
+  "lang": "zh",
+  "seed": 11,
+  "file": "idiot_zh_c11.wav",
+  "dur": 2.88,
+  "sr": 24000,
+  "rms": -16.6,
+  "peak": -4.48
+ },
+ "sentinel:zh:11": {
+  "id": "sentinel",
+  "lang": "zh",
+  "seed": 11,
+  "file": "sentinel_zh_c11.wav",
+  "dur": 0.72,
+  "sr": 24000,
+  "rms": -20.76,
+  "peak": -5.38
+ },
+ "doppelganger:zh:11": {
+  "id": "doppelganger",
+  "lang": "zh",
+  "seed": 11,
+  "file": "doppelganger_zh_c11.wav",
+  "dur": 2.72,
+  "sr": 24000,
+  "rms": -23.63,
+  "peak": -10.82
+ },
+ "cursed:zh:11": {
+  "id": "cursed",
+  "lang": "zh",
+  "seed": 11,
+  "file": "cursed_zh_c11.wav",
+  "dur": 1.04,
+  "sr": 24000,
+  "rms": -21.79,
+  "peak": -7.33
+ },
+ "prince:zh:11": {
+  "id": "prince",
+  "lang": "zh",
+  "seed": 11,
+  "file": "prince_zh_c11.wav",
+  "dur": 2.16,
+  "sr": 24000,
+  "rms": -21.23,
+  "peak": -3.29
+ },
+ "tanner:zh:11": {
+  "id": "tanner",
+  "lang": "zh",
+  "seed": 11,
+  "file": "tanner_zh_c11.wav",
+  "dur": 1.6,
+  "sr": 24000,
+  "rms": -16.14,
+  "peak": -4.79
+ },
+ "villager:zh:22": {
+  "id": "villager",
+  "lang": "zh",
+  "seed": 22,
+  "file": "villager_zh_c22.wav",
+  "dur": 3.12,
+  "sr": 24000,
+  "rms": -23.1,
+  "peak": -4.03
+ },
+ "drunk:zh:22": {
+  "id": "drunk",
+  "lang": "zh",
+  "seed": 22,
+  "file": "drunk_zh_c22.wav",
+  "dur": 1.84,
+  "sr": 24000,
+  "rms": -20.04,
+  "peak": -4.1
+ },
+ "mysticwolf:zh:22": {
+  "id": "mysticwolf",
+  "lang": "zh",
+  "seed": 22,
+  "file": "mysticwolf_zh_c22.wav",
+  "dur": 1.76,
+  "sr": 24000,
+  "rms": -25.54,
+  "peak": -6.63
+ },
+ "dreamwolf:zh:22": {
+  "id": "dreamwolf",
+  "lang": "zh",
+  "seed": 22,
+  "file": "dreamwolf_zh_c22.wav",
+  "dur": 4.56,
+  "sr": 24000,
+  "rms": -29.32,
+  "peak": -7.23
+ },
+ "apprentice:zh:22": {
+  "id": "apprentice",
+  "lang": "zh",
+  "seed": 22,
+  "file": "apprentice_zh_c22.wav",
+  "dur": 1.2,
+  "sr": 24000,
+  "rms": -19.69,
+  "peak": -5.8
+ },
+ "robber:zh:22": {
+  "id": "robber",
+  "lang": "zh",
+  "seed": 22,
+  "file": "robber_zh_c22.wav",
+  "dur": 1.28,
+  "sr": 24000,
+  "rms": -18.04,
+  "peak": -6.1
+ },
+ "idiot:zh:22": {
+  "id": "idiot",
+  "lang": "zh",
+  "seed": 22,
+  "file": "idiot_zh_c22.wav",
+  "dur": 1.68,
+  "sr": 24000,
+  "rms": -17.8,
+  "peak": -4.5
+ },
+ "sentinel:zh:22": {
+  "id": "sentinel",
+  "lang": "zh",
+  "seed": 22,
+  "file": "sentinel_zh_c22.wav",
+  "dur": 0.8,
+  "sr": 24000,
+  "rms": -26.23,
+  "peak": -10.83
+ },
+ "doppelganger:zh:22": {
+  "id": "doppelganger",
+  "lang": "zh",
+  "seed": 22,
+  "file": "doppelganger_zh_c22.wav",
+  "dur": 2.24,
+  "sr": 24000,
+  "rms": -21.7,
+  "peak": -10.41
+ },
+ "cursed:zh:22": {
+  "id": "cursed",
+  "lang": "zh",
+  "seed": 22,
+  "file": "cursed_zh_c22.wav",
+  "dur": 1.28,
+  "sr": 24000,
+  "rms": -27.95,
+  "peak": -12.8
+ },
+ "prince:zh:22": {
+  "id": "prince",
+  "lang": "zh",
+  "seed": 22,
+  "file": "prince_zh_c22.wav",
+  "dur": 2.72,
+  "sr": 24000,
+  "rms": -19.81,
+  "peak": -1.23
+ },
+ "tanner:zh:22": {
+  "id": "tanner",
+  "lang": "zh",
+  "seed": 22,
+  "file": "tanner_zh_c22.wav",
+  "dur": 1.44,
+  "sr": 24000,
+  "rms": -17.58,
+  "peak": -3.85
+ },
+ "villager:zh:33": {
+  "id": "villager",
+  "lang": "zh",
+  "seed": 33,
+  "file": "villager_zh_c33.wav",
+  "dur": 2.24,
+  "sr": 24000,
+  "rms": -19.03,
+  "peak": -4.77
+ },
+ "drunk:zh:33": {
+  "id": "drunk",
+  "lang": "zh",
+  "seed": 33,
+  "file": "drunk_zh_c33.wav",
+  "dur": 1.36,
+  "sr": 24000,
+  "rms": -30.89,
+  "peak": -8.5
+ },
+ "mysticwolf:zh:33": {
+  "id": "mysticwolf",
+  "lang": "zh",
+  "seed": 33,
+  "file": "mysticwolf_zh_c33.wav",
+  "dur": 1.52,
+  "sr": 24000,
+  "rms": -23.05,
+  "peak": -5.07
+ },
+ "dreamwolf:zh:33": {
+  "id": "dreamwolf",
+  "lang": "zh",
+  "seed": 33,
+  "file": "dreamwolf_zh_c33.wav",
+  "dur": 0.72,
+  "sr": 24000,
+  "rms": -28.18,
+  "peak": -8.18
+ },
+ "apprentice:zh:33": {
+  "id": "apprentice",
+  "lang": "zh",
+  "seed": 33,
+  "file": "apprentice_zh_c33.wav",
+  "dur": 1.92,
+  "sr": 24000,
+  "rms": -19.72,
+  "peak": -5.73
+ },
+ "robber:zh:33": {
+  "id": "robber",
+  "lang": "zh",
+  "seed": 33,
+  "file": "robber_zh_c33.wav",
+  "dur": 1.28,
+  "sr": 24000,
+  "rms": -18.85,
+  "peak": -6.02
+ },
+ "idiot:zh:33": {
+  "id": "idiot",
+  "lang": "zh",
+  "seed": 33,
+  "file": "idiot_zh_c33.wav",
+  "dur": 2.32,
+  "sr": 24000,
+  "rms": -17.79,
+  "peak": -5.84
+ },
+ "sentinel:zh:33": {
+  "id": "sentinel",
+  "lang": "zh",
+  "seed": 33,
+  "file": "sentinel_zh_c33.wav",
+  "dur": 0.96,
+  "sr": 24000,
+  "rms": -21.6,
+  "peak": -5.03
+ },
+ "doppelganger:zh:33": {
+  "id": "doppelganger",
+  "lang": "zh",
+  "seed": 33,
+  "file": "doppelganger_zh_c33.wav",
+  "dur": 4.4,
+  "sr": 24000,
+  "rms": -19.57,
+  "peak": -7.21
+ },
+ "cursed:zh:33": {
+  "id": "cursed",
+  "lang": "zh",
+  "seed": 33,
+  "file": "cursed_zh_c33.wav",
+  "dur": 1.36,
+  "sr": 24000,
+  "rms": -19.59,
+  "peak": -5.16
+ },
+ "prince:zh:33": {
+  "id": "prince",
+  "lang": "zh",
+  "seed": 33,
+  "file": "prince_zh_c33.wav",
+  "dur": 5.36,
+  "sr": 24000,
+  "rms": -20.95,
+  "peak": -3.15
+ },
+ "tanner:zh:33": {
+  "id": "tanner",
+  "lang": "zh",
+  "seed": 33,
+  "file": "tanner_zh_c33.wav",
+  "dur": 1.36,
+  "sr": 24000,
+  "rms": -19.21,
+  "peak": -6.62
+ },
+ "villager:en:11": {
+  "id": "villager",
+  "lang": "en",
+  "seed": 11,
+  "file": "villager_en_c11.wav",
+  "dur": 2.24,
+  "sr": 24000,
+  "rms": -23.58,
+  "peak": -7.61
+ },
+ "drunk:en:11": {
+  "id": "drunk",
+  "lang": "en",
+  "seed": 11,
+  "file": "drunk_en_c11.wav",
+  "dur": 2.64,
+  "sr": 24000,
+  "rms": -26.61,
+  "peak": -8.82
+ },
+ "mysticwolf:en:11": {
+  "id": "mysticwolf",
+  "lang": "en",
+  "seed": 11,
+  "file": "mysticwolf_en_c11.wav",
+  "dur": 2.24,
+  "sr": 24000,
+  "rms": -24.6,
+  "peak": -4.79
+ },
+ "dreamwolf:en:11": {
+  "id": "dreamwolf",
+  "lang": "en",
+  "seed": 11,
+  "file": "dreamwolf_en_c11.wav",
+  "dur": 2.08,
+  "sr": 24000,
+  "rms": -23.77,
+  "peak": -7.67
+ },
+ "apprentice:en:11": {
+  "id": "apprentice",
+  "lang": "en",
+  "seed": 11,
+  "file": "apprentice_en_c11.wav",
+  "dur": 1.6,
+  "sr": 24000,
+  "rms": -19.69,
+  "peak": -3.92
+ },
+ "robber:en:11": {
+  "id": "robber",
+  "lang": "en",
+  "seed": 11,
+  "file": "robber_en_c11.wav",
+  "dur": 0.8,
+  "sr": 24000,
+  "rms": -21.16,
+  "peak": -5.94
+ },
+ "idiot:en:11": {
+  "id": "idiot",
+  "lang": "en",
+  "seed": 11,
+  "file": "idiot_en_c11.wav",
+  "dur": 3.76,
+  "sr": 24000,
+  "rms": -20.58,
+  "peak": -8.63
+ },
+ "sentinel:en:11": {
+  "id": "sentinel",
+  "lang": "en",
+  "seed": 11,
+  "file": "sentinel_en_c11.wav",
+  "dur": 0.8,
+  "sr": 24000,
+  "rms": -19.77,
+  "peak": -2.04
+ },
+ "doppelganger:en:11": {
+  "id": "doppelganger",
+  "lang": "en",
+  "seed": 11,
+  "file": "doppelganger_en_c11.wav",
+  "dur": 3.44,
+  "sr": 24000,
+  "rms": -18.45,
+  "peak": -6.42
+ },
+ "cursed:en:11": {
+  "id": "cursed",
+  "lang": "en",
+  "seed": 11,
+  "file": "cursed_en_c11.wav",
+  "dur": 2.0,
+  "sr": 24000,
+  "rms": -25.46,
+  "peak": -7.88
+ },
+ "prince:en:11": {
+  "id": "prince",
+  "lang": "en",
+  "seed": 11,
+  "file": "prince_en_c11.wav",
+  "dur": 2.4,
+  "sr": 24000,
+  "rms": -20.7,
+  "peak": -4.06
+ },
+ "tanner:en:11": {
+  "id": "tanner",
+  "lang": "en",
+  "seed": 11,
+  "file": "tanner_en_c11.wav",
+  "dur": 2.8,
+  "sr": 24000,
+  "rms": -22.02,
+  "peak": -5.94
+ },
+ "villager:en:22": {
+  "id": "villager",
+  "lang": "en",
+  "seed": 22,
+  "file": "villager_en_c22.wav",
+  "dur": 2.32,
+  "sr": 24000,
+  "rms": -22.53,
+  "peak": -8.1
+ },
+ "drunk:en:22": {
+  "id": "drunk",
+  "lang": "en",
+  "seed": 22,
+  "file": "drunk_en_c22.wav",
+  "dur": 3.2,
+  "sr": 24000,
+  "rms": -21.97,
+  "peak": -7.1
+ },
+ "mysticwolf:en:22": {
+  "id": "mysticwolf",
+  "lang": "en",
+  "seed": 22,
+  "file": "mysticwolf_en_c22.wav",
+  "dur": 1.68,
+  "sr": 24000,
+  "rms": -21.68,
+  "peak": -5.8
+ },
+ "dreamwolf:en:22": {
+  "id": "dreamwolf",
+  "lang": "en",
+  "seed": 22,
+  "file": "dreamwolf_en_c22.wav",
+  "dur": 2.88,
+  "sr": 24000,
+  "rms": -28.79,
+  "peak": -13.93
+ },
+ "apprentice:en:22": {
+  "id": "apprentice",
+  "lang": "en",
+  "seed": 22,
+  "file": "apprentice_en_c22.wav",
+  "dur": 1.28,
+  "sr": 24000,
+  "rms": -17.78,
+  "peak": -3.4
+ },
+ "robber:en:22": {
+  "id": "robber",
+  "lang": "en",
+  "seed": 22,
+  "file": "robber_en_c22.wav",
+  "dur": 1.52,
+  "sr": 24000,
+  "rms": -14.7,
+  "peak": -2.86
+ },
+ "idiot:en:22": {
+  "id": "idiot",
+  "lang": "en",
+  "seed": 22,
+  "file": "idiot_en_c22.wav",
+  "dur": 3.76,
+  "sr": 24000,
+  "rms": -17.64,
+  "peak": -3.68
+ },
+ "sentinel:en:22": {
+  "id": "sentinel",
+  "lang": "en",
+  "seed": 22,
+  "file": "sentinel_en_c22.wav",
+  "dur": 0.8,
+  "sr": 24000,
+  "rms": -18.58,
+  "peak": -2.71
+ },
+ "doppelganger:en:22": {
+  "id": "doppelganger",
+  "lang": "en",
+  "seed": 22,
+  "file": "doppelganger_en_c22.wav",
+  "dur": 3.12,
+  "sr": 24000,
+  "rms": -19.62,
+  "peak": -6.05
+ },
+ "cursed:en:22": {
+  "id": "cursed",
+  "lang": "en",
+  "seed": 22,
+  "file": "cursed_en_c22.wav",
+  "dur": 1.68,
+  "sr": 24000,
+  "rms": -25.1,
+  "peak": -9.81
+ },
+ "prince:en:22": {
+  "id": "prince",
+  "lang": "en",
+  "seed": 22,
+  "file": "prince_en_c22.wav",
+  "dur": 2.96,
+  "sr": 24000,
+  "rms": -22.1,
+  "peak": -1.78
+ },
+ "tanner:en:22": {
+  "id": "tanner",
+  "lang": "en",
+  "seed": 22,
+  "file": "tanner_en_c22.wav",
+  "dur": 1.76,
+  "sr": 24000,
+  "rms": -15.8,
+  "peak": -2.78
+ },
+ "villager:en:33": {
+  "id": "villager",
+  "lang": "en",
+  "seed": 33,
+  "file": "villager_en_c33.wav",
+  "dur": 2.0,
+  "sr": 24000,
+  "rms": -26.16,
+  "peak": -11.86
+ },
+ "drunk:en:33": {
+  "id": "drunk",
+  "lang": "en",
+  "seed": 33,
+  "file": "drunk_en_c33.wav",
+  "dur": 2.4,
+  "sr": 24000,
+  "rms": -24.25,
+  "peak": -6.34
+ },
+ "mysticwolf:en:33": {
+  "id": "mysticwolf",
+  "lang": "en",
+  "seed": 33,
+  "file": "mysticwolf_en_c33.wav",
+  "dur": 1.84,
+  "sr": 24000,
+  "rms": -22.96,
+  "peak": -9.89
+ },
+ "dreamwolf:en:33": {
+  "id": "dreamwolf",
+  "lang": "en",
+  "seed": 33,
+  "file": "dreamwolf_en_c33.wav",
+  "dur": 1.28,
+  "sr": 24000,
+  "rms": -29.4,
+  "peak": -8.17
+ },
+ "apprentice:en:33": {
+  "id": "apprentice",
+  "lang": "en",
+  "seed": 33,
+  "file": "apprentice_en_c33.wav",
+  "dur": 1.68,
+  "sr": 24000,
+  "rms": -20.24,
+  "peak": -5.78
+ },
+ "robber:en:33": {
+  "id": "robber",
+  "lang": "en",
+  "seed": 33,
+  "file": "robber_en_c33.wav",
+  "dur": 0.8,
+  "sr": 24000,
+  "rms": -16.15,
+  "peak": -1.23
+ },
+ "idiot:en:33": {
+  "id": "idiot",
+  "lang": "en",
+  "seed": 33,
+  "file": "idiot_en_c33.wav",
+  "dur": 3.44,
+  "sr": 24000,
+  "rms": -17.47,
+  "peak": -3.68
+ },
+ "sentinel:en:33": {
+  "id": "sentinel",
+  "lang": "en",
+  "seed": 33,
+  "file": "sentinel_en_c33.wav",
+  "dur": 0.72,
+  "sr": 24000,
+  "rms": -20.24,
+  "peak": -3.19
+ },
+ "doppelganger:en:33": {
+  "id": "doppelganger",
+  "lang": "en",
+  "seed": 33,
+  "file": "doppelganger_en_c33.wav",
+  "dur": 3.52,
+  "sr": 24000,
+  "rms": -20.92,
+  "peak": -7.31
+ },
+ "cursed:en:33": {
+  "id": "cursed",
+  "lang": "en",
+  "seed": 33,
+  "file": "cursed_en_c33.wav",
+  "dur": 1.28,
+  "sr": 24000,
+  "rms": -20.74,
+  "peak": -6.11
+ },
+ "prince:en:33": {
+  "id": "prince",
+  "lang": "en",
+  "seed": 33,
+  "file": "prince_en_c33.wav",
+  "dur": 3.44,
+  "sr": 24000,
+  "rms": -22.86,
+  "peak": -2.56
+ },
+ "tanner:en:33": {
+  "id": "tanner",
+  "lang": "en",
+  "seed": 33,
+  "file": "tanner_en_c33.wav",
+  "dur": 1.76,
+  "sr": 24000,
+  "rms": -18.45,
+  "peak": -3.17
+ },
+ "seer:zh:11": {
+  "id": "seer",
+  "lang": "zh",
+  "seed": 11,
+  "file": "seer_zh_c11.wav",
+  "dur": 1.6,
+  "sr": 24000,
+  "rms": -20.23,
+  "peak": -7.22
+ },
+ "minion:zh:11": {
+  "id": "minion",
+  "lang": "zh",
+  "seed": 11,
+  "file": "minion_zh_c11.wav",
+  "dur": 1.04,
+  "sr": 24000,
+  "rms": -22.29,
+  "peak": -5.87
+ },
+ "hunter:zh:11": {
+  "id": "hunter",
+  "lang": "zh",
+  "seed": 11,
+  "file": "hunter_zh_c11.wav",
+  "dur": 1.68,
+  "sr": 24000,
+  "rms": -22.42,
+  "peak": -3.42
+ },
+ "seer:zh:22": {
+  "id": "seer",
+  "lang": "zh",
+  "seed": 22,
+  "file": "seer_zh_c22.wav",
+  "dur": 2.0,
+  "sr": 24000,
+  "rms": -23.1,
+  "peak": -3.85
+ },
+ "minion:zh:22": {
+  "id": "minion",
+  "lang": "zh",
+  "seed": 22,
+  "file": "minion_zh_c22.wav",
+  "dur": 1.04,
+  "sr": 24000,
+  "rms": -21.06,
+  "peak": -5.14
+ },
+ "hunter:zh:22": {
+  "id": "hunter",
+  "lang": "zh",
+  "seed": 22,
+  "file": "hunter_zh_c22.wav",
+  "dur": 1.28,
+  "sr": 24000,
+  "rms": -20.08,
+  "peak": -3.45
+ },
+ "seer:zh:33": {
+  "id": "seer",
+  "lang": "zh",
+  "seed": 33,
+  "file": "seer_zh_c33.wav",
+  "dur": 1.6,
+  "sr": 24000,
+  "rms": -24.76,
+  "peak": -11.08
+ },
+ "minion:zh:33": {
+  "id": "minion",
+  "lang": "zh",
+  "seed": 33,
+  "file": "minion_zh_c33.wav",
+  "dur": 1.12,
+  "sr": 24000,
+  "rms": -19.25,
+  "peak": -4.22
+ },
+ "hunter:zh:33": {
+  "id": "hunter",
+  "lang": "zh",
+  "seed": 33,
+  "file": "hunter_zh_c33.wav",
+  "dur": 1.84,
+  "sr": 24000,
+  "rms": -22.95,
+  "peak": -6.71
+ },
+ "seer:en:11": {
+  "id": "seer",
+  "lang": "en",
+  "seed": 11,
+  "file": "seer_en_c11.wav",
+  "dur": 1.76,
+  "sr": 24000,
+  "rms": -21.53,
+  "peak": -9.43
+ },
+ "minion:en:11": {
+  "id": "minion",
+  "lang": "en",
+  "seed": 11,
+  "file": "minion_en_c11.wav",
+  "dur": 2.32,
+  "sr": 24000,
+  "rms": -23.98,
+  "peak": -4.42
+ },
+ "hunter:en:11": {
+  "id": "hunter",
+  "lang": "en",
+  "seed": 11,
+  "file": "hunter_en_c11.wav",
+  "dur": 0.96,
+  "sr": 24000,
+  "rms": -21.49,
+  "peak": -3.23
+ },
+ "seer:en:22": {
+  "id": "seer",
+  "lang": "en",
+  "seed": 22,
+  "file": "seer_en_c22.wav",
+  "dur": 2.24,
+  "sr": 24000,
+  "rms": -21.7,
+  "peak": -9.17
+ },
+ "minion:en:22": {
+  "id": "minion",
+  "lang": "en",
+  "seed": 22,
+  "file": "minion_en_c22.wav",
+  "dur": 1.68,
+  "sr": 24000,
+  "rms": -21.05,
+  "peak": -5.87
+ },
+ "hunter:en:22": {
+  "id": "hunter",
+  "lang": "en",
+  "seed": 22,
+  "file": "hunter_en_c22.wav",
+  "dur": 1.68,
+  "sr": 24000,
+  "rms": -20.09,
+  "peak": -2.02
+ },
+ "seer:en:33": {
+  "id": "seer",
+  "lang": "en",
+  "seed": 33,
+  "file": "seer_en_c33.wav",
+  "dur": 1.6,
+  "sr": 24000,
+  "rms": -23.24,
+  "peak": -10.91
+ },
+ "minion:en:33": {
+  "id": "minion",
+  "lang": "en",
+  "seed": 33,
+  "file": "minion_en_c33.wav",
+  "dur": 1.6,
+  "sr": 24000,
+  "rms": -21.41,
+  "peak": -4.88
+ },
+ "hunter:en:33": {
+  "id": "hunter",
+  "lang": "en",
+  "seed": 33,
+  "file": "hunter_en_c33.wav",
+  "dur": 1.2,
+  "sr": 24000,
+  "rms": -19.8,
+  "peak": -4.16
+ }
+}

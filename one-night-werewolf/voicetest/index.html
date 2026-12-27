@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0a0712" />
+<title>壹夜狼 · 播报音色试听</title>
+<link rel="icon" type="image/png" href="../icons/icon-192.png" />
+<style>
+  :root {
+    --bg: #0a0712;
+    --line: rgba(201, 166, 99, 0.18);
+    --line-strong: rgba(201, 166, 99, 0.34);
+    --brass: #c9a663;
+    --brass-hi: #e8cf9b;
+    --text: #ece3d2;
+    --dim: #a99e8c;
+    --mute: #7d7266;
+    --serif: "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0; padding: 24px 16px 64px; color: var(--text);
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background:
+      radial-gradient(90% 45% at 50% -8%, rgba(96, 66, 132, 0.34), transparent 62%),
+      radial-gradient(70% 40% at 100% 12%, rgba(126, 34, 44, 0.16), transparent 60%),
+      linear-gradient(180deg, var(--bg), #140d22 60%, #08050e);
+    background-attachment: fixed;
+    min-height: 100dvh;
+  }
+  .wrap { max-width: 580px; margin: 0 auto; }
+  .kicker { margin: 0; font-size: 9.5px; letter-spacing: 0.26em; color: var(--mute); text-transform: uppercase; text-align: center; }
+  h1 { margin: 10px 0 0; font-family: var(--serif); font-size: 27px; text-align: center; color: #fdf2da; letter-spacing: 0.04em; }
+  .sub { margin: 10px 0 0; font-size: 12.5px; line-height: 1.7; color: var(--dim); text-align: center; }
+  .script {
+    margin: 18px 0 0; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line);
+    background: rgba(12, 8, 20, 0.55); font-size: 12px; line-height: 1.75; color: var(--dim);
+  }
+  .script b { color: var(--brass); font-weight: 600; }
+  .script summary {
+    list-style: none; cursor: pointer; font-size: 11.5px; line-height: 1.6; color: var(--brass);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .script summary::-webkit-details-marker { display: none; }
+  .script summary::after { content: "展开 ▾"; margin-left: auto; font-size: 10.5px; color: var(--mute); letter-spacing: 0.06em; }
+  .script[open] summary::after { content: "收起 ▴"; }
+  .script dl { margin: 8px 0 0; }
+  .script dt { margin-top: 8px; font-size: 11px; letter-spacing: 0.08em; color: var(--brass-hi); }
+  .script dd { margin: 3px 0 0; font-size: 11.5px; line-height: 1.62; color: var(--dim); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin: 18px 0 0; }
+  .chip {
+    padding: 8px 14px; border-radius: 999px; font-size: 12px; color: var(--dim);
+    border: 1px solid var(--line); background: rgba(255, 255, 255, 0.03);
+    transition: color 0.15s, border-color 0.15s, background 0.15s;
+  }
+  .chip.on { color: #241708; border-color: var(--brass); background: linear-gradient(180deg, var(--brass-hi), var(--brass)); font-weight: 700; }
+  .chip i { font-style: normal; opacity: 0.62; margin-left: 5px; font-size: 10.5px; }
+
+  .group { margin: 22px 0 0; }
+  .group-head {
+    display: flex; align-items: baseline; gap: 8px; padding: 0 2px 8px;
+    border-bottom: 1px solid var(--line);
+  }
+  .group-head h2 { margin: 0; font-family: var(--serif); font-size: 15px; color: var(--brass-hi); letter-spacing: 0.08em; }
+  .group-head em { font-style: normal; font-size: 10px; letter-spacing: 0.18em; color: var(--mute); text-transform: uppercase; }
+
+  .list { margin: 10px 0 0; display: grid; gap: 8px; }
+  .card {
+    display: grid; grid-template-columns: 34px 1fr 44px; align-items: center; gap: 12px;
+    padding: 12px 13px; border-radius: 14px; border: 1px solid var(--line);
+    background: linear-gradient(165deg, rgba(28, 19, 40, 0.92), rgba(12, 8, 20, 0.92));
+    cursor: pointer; transition: border-color 0.15s, transform 0.12s;
+  }
+  .card:active { transform: scale(0.995); }
+  .card.on { border-color: var(--brass); box-shadow: 0 0 0 1px rgba(201, 166, 99, 0.26), 0 10px 26px rgba(0, 0, 0, 0.45); }
+  .no { font-family: var(--serif); font-size: 15px; color: var(--brass-dim, #8e7444); text-align: center; letter-spacing: 0.04em; }
+  .card.on .no { color: var(--brass-hi); }
+  .name { font-family: var(--serif); font-size: 15.5px; color: #f7ecd6; letter-spacing: 0.02em; }
+  .note { margin-top: 3px; font-size: 11.5px; line-height: 1.5; color: var(--dim); }
+  .tech { margin-top: 4px; font-size: 9.5px; letter-spacing: 0.04em; color: var(--mute); }
+  .play {
+    width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center;
+    border: 1px solid var(--line-strong); background: rgba(201, 166, 99, 0.08); color: var(--brass-hi);
+    flex: none;
+  }
+  .play svg { width: 16px; height: 16px; }
+  .play.playing { background: rgba(201, 166, 99, 0.22); border-color: var(--brass); }
+
+  .foot { margin: 26px 0 0; padding: 14px 16px; border-radius: 12px; border: 1px dashed var(--line-strong); background: rgba(201, 166, 99, 0.05); font-size: 12px; line-height: 1.75; color: var(--brass); }
+  .foot b { color: var(--brass-hi); }
+
+  .dock {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+    padding: 10px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+    background: linear-gradient(180deg, rgba(8, 5, 14, 0), rgba(8, 5, 14, 0.94) 40%, #08050e);
+  }
+  .dock-in { max-width: 580px; margin: 0 auto; }
+  .bar { height: 3px; border-radius: 999px; background: rgba(255,255,255,0.09); overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--brass), var(--brass-hi)); transition: width 0.2s linear; }
+  .dock-row { display: flex; align-items: center; gap: 10px; margin-top: 9px; }
+  .now { flex: 1; min-width: 0; font-size: 11.5px; color: var(--mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .now b { color: var(--brass); font-weight: 600; }
+  .all {
+    flex: none; min-height: 34px; padding: 0 14px; border-radius: 999px; font-size: 12px;
+    color: var(--brass-hi); border: 1px solid var(--line-strong); background: rgba(201, 166, 99, 0.08);
+  }
+  .all.on { color: #241708; background: linear-gradient(180deg, var(--brass-hi), var(--brass)); border-color: var(--brass); font-weight: 700; }
+  .dock-pad { height: 62px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">ONE NIGHT · VOICE PACK</p>
+  <h1>播报音色试听</h1>
+  <p class="sub">16 种内置音色：标准、方言、年龄、恶搞。点任意卡片试听。</p>
+
+  <details class="script">
+    <summary>各组台词：方言已本地化 · 年长版含清嗓咳喘 · 小新专属</summary>
+    <dl>
+      <dt>标准 · 丧尸</dt><dd>天黑请闭眼。所有人闭眼，把身份牌放在面前，不要再看。今夜开始。狼人请睁眼，确认同伴。<b>若只有你一个狼人，可以从中间这三张牌里选一张看。</b></dd>
+      <dt>方言</dt><dd>换成当地说法，独狼那句同样点明三张：东北「中间那三张牌你挑一张瞅」、陕西「中间那三张牌挑一张看」、粤语「中间嗰三张牌可以拣一张睇」、台湾「中间那三张牌可以挑一张看耶，很划算喔」。</dd>
+      <dt>年龄</dt><dd>年长两版只做声线变化（更慢、更低、更暗），不插清嗓咳嗽，就是正常说话；小童保留标准台词。</dd>
+      <dt>幼稚园大班</dt><dd>专属台词：我是野原新之助，今年五岁。天黑请闭眼喔。牌放前面，不可以偷看……只有一个狼的话，中间那三张牌可以挑一张看喔。</dd>
+    </dl>
+  </details>
+
+  <div class="chips" id="chips"></div>
+  <div id="groups"></div>
+
+  <p class="foot">
+    <b>离线包，不依赖系统语音。</b>全部由神经语音合成后做后期调音（变调 / 滤波 / 混响），
+    所有手机听到的都是同一条。正式接入后放在配板页「进阶设置 · 播报音色」，随时可换。
+  </p>
+  <div class="dock-pad"></div>
+</div>
+
+<div class="dock">
+  <div class="dock-in">
+    <div class="bar"><i id="bar"></i></div>
+    <div class="dock-row">
+      <div class="now" id="now">未播放</div>
+      <button class="all" type="button" id="btn-all">依次播全部</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  const GROUPS = [
+    { id: 'std', name: '标准', en: 'STANDARD' },
+    { id: 'dia', name: '方言', en: 'DIALECT' },
+    { id: 'age', name: '年龄', en: 'AGE' },
+    { id: 'fun', name: '恶搞', en: 'GAG' }
+  ];
+
+  const CASES = [
+    { id: '01-xiaoxiao', g: 'std', name: '晓晓 · 温暖女声', note: '基准女声，清晰偏暖，适合大多数局', tech: 'Xiaoxiao · 语速 -4% · 音高 -2Hz' },
+    { id: '02-xiaoyi', g: 'std', name: '晓伊 · 活泼少女', note: '偏年轻俏皮，节奏轻快', tech: 'Xiaoyi · 语速 +4% · 音高 +2Hz' },
+    { id: '03-yunxi', g: 'std', name: '云希 · 阳光青年', note: '年轻温和，旁白感强，不压人', tech: 'Yunxi · 语速 基准' },
+    { id: '04-yunjian', g: 'std', name: '云健 · 沉稳壮年', note: '低沉稳重，仪式感最强', tech: 'Yunjian · 语速 -6% · 音高 -2Hz' },
+    { id: '05-yunyang', g: 'std', name: '云扬 · 广播播音', note: '新闻播音腔，字正腔圆但略正式', tech: 'Yunyang · 语速 -2%' },
+
+    { id: '06-xiaobei', g: 'dia', name: '晓北 · 东北大姨', note: '牌搁跟前儿，别瞅了，念狼人特别损', tech: 'Liaoning Xiaobei · 台词改东北话' },
+    { id: '07-xiaoni', g: 'dia', name: '晓妮 · 陕西姑娘', note: '眼窝闭上，甭看了，一嘴关中味', tech: 'Shaanxi Xiaoni · 台词改陕西话' },
+    { id: '08-wanlung', g: 'dia', name: '云龙 · 粤语男声', note: '整段粤语，港片旁白的压迫感', tech: 'HK WanLung · 台词改粤语书面 · 低通 9k' },
+    { id: '09-hiugaai', g: 'dia', name: '晓佳 · 粤语女声', note: '粤语女声，擘大眼认自己友', tech: 'HK HiuGaai · 台词改粤语书面' },
+    { id: '10-yunjhe', g: 'dia', name: '云哲 · 台湾男声', note: '台湾腔拉满，中间那三张牌挑一张看耶', tech: 'TW YunJhe · +6% / +3Hz · 去回声 · 提亮中高频' },
+    { id: '11-xiaoyu', g: 'dia', name: '晓雨 · 台湾女声', note: '更嗲更冲，超赚的耶', tech: 'TW HsiaoYu · +6% / +5Hz · 去回声 · 提亮 3k/4.8k' },
+
+    { id: '12-elder-f', g: 'age', name: '年长女声', note: '放慢降调，嗓音更暗更薄，正常说话', tech: 'Xiaoxiao · -20% / -32Hz · 气声层 · 无插入音效' },
+    { id: '13-elder-m', g: 'age', name: '年长老者', note: '更低更慢，长老腔，正常说话', tech: 'Yunjian · -26% / -40Hz · 气声层 · 无插入音效' },
+    { id: '14-kid', g: 'age', name: '小童音', note: '奶气清亮，念狼人规则莫名好笑', tech: 'Yunxia · -2% / +10Hz · 高频提' },
+
+    { id: '15-zombie', g: 'fun', name: '丧尸', note: '喉咙烂掉般的低吼，拖尾不散', tech: 'Yunjian · -35% / -22Hz · 变调 0.78 · 颗粒 + 长混响' },
+    { id: '16-shinchan', g: 'fun', name: '幼稚园大班', note: '鼻音重、拖着尾音，五岁熊孩子的腔调', tech: 'Yunxia · -14% / +12Hz · 升调 1.05 · 削低频 · 鼻腔 880Hz · 气流沙' }
+  ];
+
+  const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+  const PAUSE = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
+
+  const chipsBox = document.getElementById('chips');
+  const groupsBox = document.getElementById('groups');
+  const bar = document.getElementById('bar');
+  const nowEl = document.getElementById('now');
+  const allBtn = document.getElementById('btn-all');
+
+  const audio = new Audio();
+  audio.preload = 'none';
+
+  let current = null;
+  let filter = 'all';
+  let chain = false;      // 依次播全部
+  let chainQueue = [];
+
+  function renderChips() {
+    const counts = { all: CASES.length };
+    GROUPS.forEach(g => { counts[g.id] = CASES.filter(c => c.g === g.id).length; });
+    chipsBox.innerHTML = '';
+    [['all', '全部']].concat(GROUPS.map(g => [g.id, g.name])).forEach(([id, label]) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip' + (filter === id ? ' on' : '');
+      b.innerHTML = label + '<i>' + counts[id] + '</i>';
+      b.addEventListener('click', () => {
+        filter = id;
+        renderChips();
+        renderGroups();
+      });
+      chipsBox.appendChild(b);
+    });
+  }
+
+  function renderGroups() {
+    groupsBox.innerHTML = '';
+    const shown = GROUPS.filter(g => filter === 'all' || filter === g.id);
+    shown.forEach(g => {
+      const items = CASES.filter(c => c.g === g.id);
+      if (!items.length) return;
+      const sec = document.createElement('section');
+      sec.className = 'group';
+      sec.innerHTML = '<div class="group-head"><h2>' + g.name + '</h2><em>' + g.en + '</em></div>';
+      const list = document.createElement('div');
+      list.className = 'list';
+      items.forEach(c => {
+        const idx = CASES.indexOf(c) + 1;
+        const card = document.createElement('div');
+        card.className = 'card' + (current === c.id && !audio.paused ? ' on' : '');
+        card.dataset.id = c.id;
+        card.innerHTML =
+          '<span class="no">' + String(idx).padStart(2, '0') + '</span>' +
+          '<div><div class="name">' + c.name + '</div>' +
+          '<div class="note">' + c.note + '</div>' +
+          '<div class="tech">' + c.tech + '</div></div>' +
+          '<button class="play' + (current === c.id && !audio.paused ? ' playing' : '') + '" type="button" aria-label="play">' +
+          (current === c.id && !audio.paused ? PAUSE : PLAY) + '</button>';
+        card.addEventListener('click', () => playOne(c.id));
+        list.appendChild(card);
+      });
+      sec.appendChild(list);
+      groupsBox.appendChild(sec);
+    });
+  }
+
+  function paint() {
+    const playing = !audio.paused && current;
+    document.querySelectorAll('.card').forEach(el => {
+      const on = el.dataset.id === current && playing;
+      el.classList.toggle('on', !!on);
+      const btn = el.querySelector('.play');
+      btn.classList.toggle('playing', !!on);
+      btn.innerHTML = on ? PAUSE : PLAY;
+    });
+    if (playing) {
+      const c = CASES.find(x => x.id === current);
+      nowEl.innerHTML = '正在播放 · <b>' + c.name + '</b>';
+    } else if (!current) {
+      nowEl.textContent = '未播放';
+    } else {
+      const c = CASES.find(x => x.id === current);
+      nowEl.innerHTML = '已停 · <b>' + c.name + '</b>';
+    }
+  }
+
+  function playOne(id) {
+    chain = false;
+    chainQueue = [];
+    allBtn.classList.remove('on');
+    allBtn.textContent = '依次播全部';
+    if (current === id && !audio.paused) {
+      audio.pause();
+      return;
+    }
+    current = id;
+    audio.src = id + '.mp3';
+    audio.play().catch(() => {});
+    paint();
+  }
+
+  function playChain(fromId) {
+    const pool = filter === 'all' ? CASES.slice() : CASES.filter(c => c.g === filter);
+    const start = Math.max(0, pool.findIndex(c => c.id === fromId));
+    chainQueue = pool.slice(start);
+    chain = true;
+    allBtn.classList.add('on');
+    allBtn.textContent = '停止连播';
+    const next = chainQueue.shift();
+    if (next) { current = next.id; audio.src = next.id + '.mp3'; audio.play().catch(() => {}); paint(); }
+  }
+
+  allBtn.addEventListener('click', () => {
+    if (chain) {
+      chain = false;
+      chainQueue = [];
+      audio.pause();
+      allBtn.classList.remove('on');
+      allBtn.textContent = '依次播全部';
+      return;
+    }
+    playChain(current);
+  });
+
+  audio.addEventListener('timeupdate', () => {
+    if (!audio.duration) return;
+    bar.style.width = Math.min(100, (audio.currentTime / audio.duration) * 100) + '%';
+  });
+  audio.addEventListener('ended', () => {
+    if (chain && chainQueue.length) {
+      const next = chainQueue.shift();
+      current = next.id;
+      audio.src = next.id + '.mp3';
+      audio.play().catch(() => {});
+      paint();
+      return;
+    }
+    chain = false;
+    allBtn.classList.remove('on');
+    allBtn.textContent = '依次播全部';
+    bar.style.width = '0%';
+    paint();
+  });
+  audio.addEventListener('pause', () => { paint(); });
+
+  renderChips();
+  renderGroups();
+</script>
+</body>
+</html>

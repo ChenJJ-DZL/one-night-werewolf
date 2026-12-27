@@ -1,0 +1,16 @@
+{
+  "pages": [
+    "pages/setup/setup",
+    "pages/narrate/narrate"
+  ],
+  "window": {
+    "navigationBarTitleText": "壹夜狼 · 月蚀议会",
+    "navigationBarBackgroundColor": "#0b0712",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#0b0712",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

@@ -1,0 +1,37 @@
+# ===== 其他项目 / 临时目录（不属于壹夜狼仓库）=====
+_douyin-xiaozhan/
+_refs/
+_squishy-src/
+_onuw-art/
+_onuw-qa/
+.build-tools/
+.workbuddy/
+*.miora
+.wbapp_*.genie
+
+# ===== _tts 运行环境与本地大模型（7.8GB，按 README 重建）=====
+_tts/venv/
+_tts/models/
+_tts/__pycache__/
+_tts/out/vd/qa/
+_tts/out/vd/_prev*/
+_tts/out/vd/extra/_prev*/
+
+# ===== APK 构建产物 / 密钥（不进仓库，APK 见 GitHub Release）=====
+apk/assets/
+apk/build/
+apk/dist/
+apk/dist-old/
+apk/keystore/
+apk/tools/__pycache__/
+onuw-miniprogram/config.private.js
+*.idsig
+
+# ===== 通用 =====
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# ===== H5 冒烟测试截图（临时）=====
+_onuw-sfx-plan/qa/

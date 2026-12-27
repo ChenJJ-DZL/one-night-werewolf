@@ -1,0 +1,30 @@
+<view class="stage">
+  <view class="top">
+    <view class="exit" bindtap="onExit">✕</view>
+    <view class="progress">
+      <view wx:for="{{dots}}" wx:key="index" class="dot {{item}}"></view>
+    </view>
+    <view class="count">{{idx + 1}} / {{total}}</view>
+  </view>
+
+  <view class="body">
+    <view class="emblem">
+      <image wx:if="{{isRole}}" class="emblem-art" src="{{art}}" mode="aspectFill" />
+      <view wx:else class="emblem-moon"></view>
+    </view>
+
+    <text class="kicker">{{kicker}}</text>
+    <text class="title">{{title}}</text>
+    <text class="line">{{text}}</text>
+
+    <view class="audio-hint {{audioReady ? 'ok' : 'warn'}}">
+      {{audioReady ? '语音包已就绪' : '语音未就绪（域名未白名单时只显示字幕）'}}
+    </view>
+  </view>
+
+  <view class="ctrl">
+    <view class="ctrl-btn" bindtap="onPrev">上一幕</view>
+    <view class="ctrl-btn main" bindtap="onPause">{{paused ? '继续' : '暂停'}}</view>
+    <view class="ctrl-btn" bindtap="onNext">下一幕</view>
+  </view>
+</view>

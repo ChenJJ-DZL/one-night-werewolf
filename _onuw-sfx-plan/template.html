@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0b0712" />
+<link rel="icon" href="data:," />
+<title>壹夜狼 · 22 角色专属行动音效设计案</title>
+<style>
+:root{
+  --bg:#08050e; --panel:rgba(26,18,38,.86); --panel2:rgba(34,24,48,.92);
+  --line:rgba(201,166,99,.22); --line2:rgba(201,166,99,.45);
+  --brass:#c9a663; --brassHi:#e8cf9b; --brassDim:#8e7444;
+  --text:#f1e6d2; --dim:#b6a48a; --mute:#8b7d68;
+  --good:#4b87b4; --wolf:#cf3a44; --bad:#b07ad6; --none:#d0a04a;
+  --ok:#4f8f6a; --danger:#b8452f;
+  --serif:"Songti SC","Noto Serif SC","STSong","Source Han Serif SC",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",Roboto,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;min-height:100dvh;overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(90% 55% at 50% -6%,rgba(94,62,122,.42),transparent 62%),
+    radial-gradient(55% 45% at 100% 12%,rgba(126,34,44,.22),transparent 60%),
+    radial-gradient(50% 45% at 0% 55%,rgba(38,68,96,.22),transparent 60%),
+    linear-gradient(180deg,#08050e 0%,#120c1e 46%,#0a0612 100%);
+  background-attachment:fixed;
+}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:700}
+p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+
+/* ---------------- hero ---------------- */
+.hero{padding:34px 0 18px;text-align:center;position:relative}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.18em;color:var(--brass);
+  padding:5px 14px;border:1px solid var(--line2);border-radius:999px;background:rgba(201,166,99,.06);
+}
+.hero .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--brass);display:inline-block;box-shadow:0 0 10px var(--brass)}
+.hero h1{
+  font-size:clamp(26px,5.6vw,44px);line-height:1.22;margin:16px 0 8px;letter-spacing:.02em;
+  background:linear-gradient(180deg,#fff6e2 0%,#e8cf9b 46%,#c9a663 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  text-shadow:0 0 44px rgba(201,166,99,.16);
+}
+.hero .sub{color:var(--dim);font-size:14px;max-width:640px;margin:0 auto}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.chip{
+  font-size:12px;padding:4px 11px;border-radius:999px;border:1px solid var(--line);color:var(--dim);
+  background:rgba(26,18,38,.6);
+}
+.chip b{color:var(--brassHi);font-weight:600}
+.callout{
+  margin:20px auto 0;max-width:860px;display:flex;gap:12px;align-items:flex-start;text-align:left;
+  padding:12px 16px;border-radius:14px;border:1px solid rgba(184,69,47,.4);
+  background:linear-gradient(180deg,rgba(184,69,47,.14),rgba(184,69,47,.05));
+}
+.callout .ic{font-size:18px;line-height:1.3}
+.callout p{font-size:13px;color:#e9d3c6}
+.callout b{color:#ffb59d}
+.callout small{display:block;color:var(--mute);font-size:11.5px;margin-top:2px}
+
+/* ---------------- toolbar ---------------- */
+.bar{
+  position:sticky;top:0;z-index:30;margin-top:22px;
+  background:rgba(10,6,18,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.bar-in{max-width:1120px;margin:0 auto;padding:10px 16px;display:flex;flex-direction:column;gap:9px}
+.bar-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tabs{display:inline-flex;padding:3px;border-radius:12px;background:rgba(34,24,48,.9);border:1px solid var(--line);gap:2px}
+.tabs button{
+  font-size:13.5px;padding:7px 15px;border-radius:9px;color:var(--dim);white-space:nowrap;transition:.18s;
+}
+.tabs button[aria-selected="true"]{
+  color:#1a1206;font-weight:700;background:linear-gradient(180deg,#f3dfb4,#c9a663);box-shadow:0 2px 10px rgba(201,166,99,.25);
+}
+.fchips{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+.fchip{
+  font-size:12.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);color:var(--dim);
+  display:inline-flex;align-items:center;gap:6px;transition:.16s;white-space:nowrap;
+}
+.fchip i{width:7px;height:7px;border-radius:50%;background:var(--fc,var(--brass))}
+.fchip[aria-pressed="true"]{color:#140d05;font-weight:700;background:var(--fc,var(--brass));border-color:transparent}
+.fchip[aria-pressed="true"] i{background:#140d05}
+.pri{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.pri button{font-size:12px;padding:5px 11px;color:var(--dim)}
+.pri button[aria-pressed="true"]{background:rgba(201,166,99,.9);color:#1a1206;font-weight:700}
+.search{
+  display:flex;align-items:center;gap:6px;padding:5px 10px;border:1px solid var(--line);border-radius:999px;background:rgba(26,18,38,.6);
+}
+.search input{
+  background:none;border:none;outline:none;color:var(--text);font-size:13px;width:156px;
+}
+.search input::placeholder{color:var(--mute)}
+
+/* ---------------- cards ---------------- */
+main{padding:22px 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:14px}
+.rcard{
+  position:relative;display:flex;flex-direction:column;gap:10px;padding:16px 16px 13px;
+  border-radius:18px;border:1px solid var(--line);
+  background:linear-gradient(168deg,rgba(36,25,52,.92),rgba(20,13,32,.92));
+  box-shadow:0 10px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,240,210,.05);
+  overflow:hidden;transition:transform .18s,border-color .18s;cursor:pointer;
+}
+.rcard:hover{transform:translateY(-2px);border-color:var(--line2)}
+.rcard::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--fc),transparent 85%);opacity:.9;
+}
+.rc-top{display:flex;gap:12px;align-items:center}
+.rc-art{
+  position:relative;flex:0 0 68px;width:68px;height:68px;border-radius:16px;overflow:hidden;
+  background:radial-gradient(circle at 50% 35%,rgba(201,166,99,.22),rgba(10,7,18,.9) 72%);
+  border:1px solid var(--line);
+}
+.rc-art img{width:100%;height:100%;object-fit:cover;display:block}
+.ord{
+  position:absolute;left:-1px;bottom:-1px;font-size:10px;line-height:1;padding:4px 7px;border-radius:0 10px 0 12px;
+  background:rgba(8,5,14,.86);color:var(--brassHi);border-top:1px solid var(--line);border-right:1px solid var(--line);
+  font-variant-numeric:tabular-nums;letter-spacing:.02em;
+}
+.rc-meta{min-width:0;flex:1}
+.rc-name{display:flex;align-items:center;gap:7px;font-size:14.5px;font-weight:700;letter-spacing:.02em}
+.fac{font-size:10.5px;font-weight:500;padding:1px 7px;border-radius:999px;border:1px solid currentColor;opacity:.95;white-space:nowrap}
+.rc-title{
+  font-family:var(--serif);font-size:19px;font-weight:700;line-height:1.3;margin-top:3px;color:var(--brassHi);
+  text-shadow:0 0 18px rgba(201,166,99,.22);word-break:break-word;
+}
+.rc-title .note{font-size:11px;color:var(--mute);margin-right:4px;text-shadow:none;vertical-align:2px}
+.rc-hook{font-size:13px;color:var(--dim);line-height:1.62;min-height:42px}
+.rc-tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:11px;padding:2px 8px;border-radius:6px;background:rgba(201,166,99,.09);color:var(--brass);border:1px solid rgba(201,166,99,.16)}
+.rc-foot{display:flex;align-items:center;flex-wrap:wrap;row-gap:7px;gap:8px;padding-top:10px;border-top:1px dashed rgba(201,166,99,.16);margin-top:auto}
+.rc-foot .meta{font-size:11.5px;color:var(--mute);font-variant-numeric:tabular-nums}
+.pri-badge{font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:6px;letter-spacing:.04em}
+.pri-P0{background:rgba(184,69,47,.22);color:#ff9d86;border:1px solid rgba(184,69,47,.5)}
+.pri-P1{background:rgba(201,166,99,.16);color:var(--brassHi);border:1px solid rgba(201,166,99,.4)}
+.pri-P2{background:rgba(139,125,104,.16);color:var(--dim);border:1px solid rgba(139,125,104,.35)}
+.abtns{margin-left:auto;display:inline-flex;gap:6px;align-items:center}
+.btn-old,.btn-new{
+  display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:4px 10px;border-radius:999px;white-space:nowrap;transition:.16s;
+}
+.btn-old{color:var(--brassHi);border:1px solid var(--line2);background:rgba(201,166,99,.08)}
+.btn-old:hover{background:rgba(201,166,99,.2)}
+.btn-old.playing{background:var(--brass);color:#1a1206;border-color:var(--brass)}
+.btn-new{color:#1a1206;font-weight:700;border:1px solid var(--brass);background:linear-gradient(180deg,#f3dfb4,#c9a663);box-shadow:0 2px 10px rgba(201,166,99,.22)}
+.btn-new:hover{filter:brightness(1.06)}
+.btn-new.playing{background:#fff3d6;box-shadow:0 0 0 3px rgba(201,166,99,.28)}
+.btn-new.off{background:transparent;color:var(--mute);border-color:rgba(139,125,104,.35);font-weight:500;box-shadow:none;cursor:not-allowed}
+.btn-old svg,.btn-new svg{width:10px;height:10px;fill:currentColor}
+
+/* ---------------- table ---------------- */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:rgba(18,12,30,.78)}
+table.tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:980px}
+.tbl th{
+  text-align:left;font-weight:600;font-size:11.5px;letter-spacing:.06em;color:var(--brass);
+  padding:11px 10px;background:#1a1228;border-bottom:1px solid var(--line2);white-space:nowrap;
+}
+.tbl td{padding:10px;border-bottom:1px solid rgba(201,166,99,.1);vertical-align:top;color:var(--dim)}
+.tbl tr:last-child td{border-bottom:none}
+.tbl tr:hover td{background:rgba(201,166,99,.045)}
+.tbl .rolecell{display:flex;align-items:center;gap:8px;min-width:118px}
+.tbl .rolecell img{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);object-fit:cover;flex:0 0 30px}
+.tbl .rolecell b{color:var(--text);font-size:13.5px;display:block;line-height:1.25}
+.tbl .rolecell small{font-size:10.5px;color:var(--mute)}
+.tbl .ttl{font-family:var(--serif);font-size:15px;color:var(--brassHi);font-weight:700;white-space:nowrap}
+.tbl .hookcell{min-width:180px;max-width:230px;color:var(--text);opacity:.88}
+.tbl .castcell{min-width:140px;max-width:190px}
+.tbl .num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl-wrap-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
+.hint{font-size:12px;color:var(--mute)}
+.btn-line{
+  font-size:12.5px;padding:7px 14px;border-radius:999px;border:1px solid var(--line2);color:var(--brassHi);
+  background:rgba(201,166,99,.08);transition:.16s;
+}
+.btn-line:hover{background:rgba(201,166,99,.2)}
+
+/* ---------------- night timeline ---------------- */
+.nt-title{display:flex;align-items:baseline;gap:10px;margin:6px 0 12px}
+.nt-title h3{font-size:17px;color:var(--brassHi);letter-spacing:.04em}
+.nt-title span{font-size:12px;color:var(--mute)}
+.nt-list{display:flex;flex-direction:column;gap:8px;margin-bottom:26px}
+.nt-row{
+  display:grid;grid-template-columns:58px 44px 116px 1fr 96px;gap:10px;align-items:center;
+  padding:9px 12px;border-radius:14px;border:1px solid var(--line);background:rgba(22,15,36,.82);cursor:pointer;transition:.16s;
+}
+.nt-row:hover{border-color:var(--line2)}
+.nt-ord{font-size:11px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.nt-ord b{display:block;font-family:var(--serif);font-size:18px;color:var(--brass);line-height:1.1}
+.nt-row img{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);object-fit:cover;display:block}
+.nt-name{min-width:0}
+.nt-name b{display:block;font-size:13.5px;color:var(--text);line-height:1.3}
+.nt-name small{display:block;font-size:11px;color:var(--mute);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nt-sfx{font-family:var(--serif);font-size:15.5px;color:var(--brassHi);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nt-bar{position:relative;height:9px;border-radius:999px;background:rgba(201,166,99,.1);overflow:visible}
+.nt-bar i{
+  position:absolute;left:0;top:0;bottom:0;border-radius:999px;
+  background:linear-gradient(90deg,var(--fc),rgba(232,207,155,.85));
+}
+.nt-bar b{
+  position:absolute;top:-4px;bottom:-4px;left:var(--cut,22.1%);width:2px;background:#ff9d86;border-radius:2px;box-shadow:0 0 8px rgba(255,157,134,.6);
+}
+.nt-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--dim);margin:-4px 0 14px}
+.nt-legend span{display:inline-flex;align-items:center;gap:6px}
+.nt-legend .sw{width:26px;height:8px;border-radius:4px;background:linear-gradient(90deg,#c9a663,rgba(232,207,155,.85));display:inline-block}
+.nt-legend .ln{width:2px;height:14px;background:#ff9d86;display:inline-block;box-shadow:0 0 8px rgba(255,157,134,.6)}
+.nt-day .nt-row{grid-template-columns:58px 44px 116px 1fr 160px}
+
+/* ---------------- spec tab ---------------- */
+.spec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-bottom:14px}
+.panel{
+  border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px;
+  background:linear-gradient(170deg,rgba(34,24,48,.9),rgba(18,12,30,.9));
+}
+.panel h3{font-size:17px;color:var(--brassHi);margin-bottom:10px;letter-spacing:.03em;display:flex;align-items:center;gap:8px}
+.panel h3 .k{font-size:11px;color:var(--brass);border:1px solid var(--line2);border-radius:6px;padding:1px 6px;font-family:var(--sans);letter-spacing:.1em;font-weight:500}
+.prin{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.prin li{display:flex;gap:10px;font-size:13.5px;color:var(--dim);line-height:1.62}
+.prin li .n{
+  flex:0 0 22px;width:22px;height:22px;border-radius:50%;border:1px solid var(--line2);color:var(--brassHi);
+  font-size:11.5px;display:inline-flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums;margin-top:1px;
+}
+.fam{display:flex;flex-direction:column;gap:9px}
+.fam-item{display:flex;gap:10px;align-items:flex-start;padding:9px 11px;border-radius:12px;background:rgba(201,166,99,.05);border:1px solid rgba(201,166,99,.14)}
+.fam-item i{flex:0 0 10px;width:10px;height:10px;border-radius:50%;margin-top:5px;background:var(--fc);box-shadow:0 0 10px var(--fc)}
+.fam-item b{display:block;font-size:13.5px;color:var(--text)}
+.fam-item small{display:block;font-size:12px;color:var(--dim);margin-top:1px;line-height:1.55}
+.fam-item em{margin-left:auto;font-style:normal;font-size:11px;color:var(--mute);white-space:nowrap}
+.note-list{display:flex;flex-direction:column;gap:10px}
+.note-item{font-size:13px;color:var(--dim);line-height:1.68;padding-left:12px;border-left:2px solid var(--line2)}
+.note-item b{color:var(--text);font-weight:600}
+.note-item code{
+  font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:12px;color:var(--brassHi);
+  background:rgba(201,166,99,.1);padding:1px 5px;border-radius:5px;
+}
+/* loudness audit */
+.audit{margin-top:8px}
+.audit-row{display:grid;grid-template-columns:96px 1fr 150px;gap:10px;align-items:center;font-size:12.5px;padding:5px 0}
+.audit-row .an{color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.audit-row .ab{position:relative;height:10px;border-radius:5px;background:rgba(201,166,99,.08);overflow:hidden}
+.audit-row .ab i{position:absolute;left:0;top:0;bottom:0;border-radius:5px}
+.audit-row .av{font-variant-numeric:tabular-nums;color:var(--dim);white-space:nowrap;font-size:11.5px}
+.audit-row.bad .an{color:#ff9d86}
+.audit-row.bad .av{color:#ff9d86}
+.audit-head{display:grid;grid-template-columns:96px 1fr 150px;gap:10px;font-size:11px;letter-spacing:.06em;color:var(--brass);padding-bottom:6px;border-bottom:1px solid var(--line);margin-bottom:4px}
+.audit-foot{font-size:11.5px;color:var(--mute);margin-top:8px;line-height:1.6}
+
+/* ---------------- sheet ---------------- */
+.sheet{position:fixed;inset:0;z-index:60;display:none}
+.sheet.open{display:block}
+.sheet .mask{position:absolute;inset:0;background:rgba(4,2,8,.72);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.sheet .card{
+  position:absolute;right:0;top:0;bottom:0;width:min(500px,100%);overflow-y:auto;
+  background:linear-gradient(175deg,#1d1430 0%,#100a1c 70%);
+  border-left:1px solid var(--line2);box-shadow:-20px 0 60px rgba(0,0,0,.6);
+  padding:22px 20px 34px;animation:slidein .22s ease;
+}
+@keyframes slidein{from{transform:translateX(26px);opacity:.4}to{transform:none;opacity:1}}
+.sheet .x{
+  position:sticky;top:0;float:right;width:34px;height:34px;border-radius:50%;border:1px solid var(--line2);
+  color:var(--brassHi);font-size:15px;display:inline-flex;align-items:center;justify-content:center;background:rgba(20,13,32,.9);z-index:2;
+}
+.sh-head{display:flex;gap:14px;align-items:center;padding-right:40px}
+.sh-head img{width:84px;height:84px;border-radius:18px;border:1px solid var(--line2);object-fit:cover;flex:0 0 84px;background:rgba(10,7,18,.8)}
+.sh-name{font-size:13px;color:var(--dim);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sh-title{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--brassHi);line-height:1.2;margin-top:4px;text-shadow:0 0 26px rgba(201,166,99,.25)}
+.sh-hook{font-size:14.5px;color:var(--text);line-height:1.7;margin:14px 0 4px}
+.sh-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 4px}
+.cell{padding:10px 12px;border-radius:12px;background:rgba(201,166,99,.055);border:1px solid rgba(201,166,99,.14)}
+.cell label{display:block;font-size:10.5px;letter-spacing:.1em;color:var(--brass);margin-bottom:3px}
+.cell p{font-size:13px;color:var(--text);line-height:1.55}
+.sec{margin-top:18px}
+.sec > label{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.12em;color:var(--brass);margin-bottom:8px}
+.sec > p{font-size:13.5px;color:var(--text);line-height:1.7}
+.seq{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.seq li{
+  display:grid;grid-template-columns:78px 1fr;gap:10px;padding:8px 10px;border-radius:10px;
+  background:rgba(201,166,99,.05);border:1px solid transparent;transition:.2s;font-size:13px;color:var(--text);line-height:1.55;
+}
+.seq li .t{font-variant-numeric:tabular-nums;font-size:12px;color:var(--brass);white-space:nowrap}
+.seq li.on{border-color:var(--line2);background:rgba(201,166,99,.16);box-shadow:0 0 0 3px rgba(201,166,99,.06)}
+.tl-bar{position:relative;height:8px;border-radius:999px;background:rgba(201,166,99,.12);margin:10px 0 4px}
+.tl-bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:999px;background:linear-gradient(90deg,#c9a663,#f3dfb4)}
+.tl-bar b{position:absolute;top:-4px;bottom:-4px;left:var(--cut,22.1%);width:2px;background:#ff9d86;border-radius:2px}
+.tl-meta{display:flex;justify-content:space-between;font-size:11px;color:var(--mute);font-variant-numeric:tabular-nums}
+.sh-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn-gold{
+  display:inline-flex;align-items:center;gap:7px;padding:10px 18px;border-radius:12px;font-size:13.5px;font-weight:700;
+  color:#1a1206;background:linear-gradient(180deg,#f3dfb4,#c9a663);box-shadow:0 6px 18px rgba(201,166,99,.25);
+}
+.btn-gold svg{width:11px;height:11px;fill:currentColor}
+.old-note{font-size:12px;color:var(--dim);line-height:1.6;margin-top:8px}
+.old-note b{color:var(--brassHi);font-weight:600}
+
+footer{border-top:1px solid var(--line);padding:18px 0 34px;color:var(--mute);font-size:12px;line-height:1.8}
+footer b{color:var(--dim);font-weight:600}
+footer code{font-family:ui-monospace,Consolas,monospace;color:var(--brassDim);font-size:11.5px}
+.empty{padding:50px 0;text-align:center;color:var(--mute);font-size:14px}
+
+@media (max-width:720px){
+  .hero{padding:24px 0 12px}
+  .bar-in{padding:8px 12px}
+  .search input{width:92px}
+  .nt-row{grid-template-columns:40px 34px 1fr;grid-template-areas:"o a n" "o a s" "o a b";row-gap:5px}
+  .nt-ord{grid-area:o;align-self:start}.nt-row img{grid-area:a;width:34px;height:34px;align-self:start}.nt-name{grid-area:n}.nt-sfx{grid-area:s;font-size:14px;white-space:normal;line-height:1.35}.nt-bar{grid-area:b;margin-top:2px}
+  .nt-day .nt-row{grid-template-columns:40px 34px 1fr;grid-template-areas:"o a n" "o a b"}
+  .nt-day .nt-sfx{display:block}
+  .sh-title{font-size:25px}
+  .audit-row,.audit-head{grid-template-columns:78px 1fr 124px}
+  .grid{grid-template-columns:1fr 1fr;gap:10px}
+  .rcard{padding:12px 12px 10px;border-radius:15px}
+  .rc-art{flex-basis:50px;width:50px;height:50px;border-radius:12px}
+  .rc-title{font-size:16.5px}
+  .rc-hook{font-size:12px;min-height:56px}
+  .rc-foot{flex-wrap:wrap}
+}
+@media (max-width:420px){
+  .grid{grid-template-columns:1fr}
+  .rc-hook{min-height:0}
+}
+@media print{
+  body::before,.bar,.sheet,footer,.btn-old,.btn-new{display:none!important}
+  body{background:#fff;color:#111}
+  .rcard,.panel,.tbl-wrap{background:#fff;border-color:#bbb;box-shadow:none}
+  .rc-title,.hero h1,.tbl .ttl{color:#7a5a14;-webkit-text-fill-color:#7a5a14}
+}
+</style>
+</head>
+<body>
+
+<header class="hero wrap">
+  <div class="eyebrow"><i></i>音效设计案 · 仅方案 · 未改工程</div>
+  <h1>22 角色 · 专属行动音效</h1>
+  <p class="sub">一听就知道是谁。每个角色一段 1.8 秒上下的拟声签名，排在旁白开口之前、躲在台词后面。</p>
+  <div class="chips" id="heroChips"></div>
+  <div class="callout">
+    <span class="ic">🩺</span>
+    <div>
+      <p><b>对照口径：</b>卡片底部的 <b>现行</b> 是原工程 rolesfx 里的旧音效；<b>新版</b> 是重配后的角色台词成片（v5，v1.0.16 逐条重排）：拟声词＝真人录音/环境音效/合成，14 个有台词的角色念白由 <b>Qwen3-TTS 1.7B VoiceDesign</b>（本机 CPU）按各自声线描述生成；已删掉被批「多余」的杂音与音效（村民被褥声、爪牙旧音效、守夜人击掌与笑、预言家叮当、王子酒杯、受诅咒者铃与狼吼、厌世者拍地等）；捣蛋鬼按原样跳过。两者同一按钮位，点一下换一个听。</p>
+      <small>新版文件：one-night-werewolf/quotes/zh/&lt;id&gt;.mp3（21 条）+ 对照副本 _onuw-sfx-plan/new-sfx/；英文版 quotes/en/ 同步生成。</small>
+    </div>
+  </div>
+  <div class="callout" style="border-color:rgba(201,166,99,.4);background:linear-gradient(180deg,rgba(201,166,99,.12),rgba(201,166,99,.04));margin-top:10px">
+    <span class="ic">🩺</span>
+    <div>
+      <p><b>现行音效体检：</b>22 条角色音效平均响度从 <b>−52.1 dB</b> 到 <b>−13.6 dB</b>，横跨 <b>38.5 dB</b>；播放时统一乘 0.55 增益、无逐条归一，最轻的 8 条（村民 / 失眠者 / 受诅咒者 / 睡狼 / 强盗 / 守夜人 / 研究员 / 神秘狼人）在旁白与环境音之下基本听不见。</p>
+      <small>数据来源：ffmpeg volumedetect 实测 one-night-werewolf/rolesfx/sfx-*.mp3；增益口径见 audio.js playSfx → sfxGain 0.55。详见「规范」页。</small>
+    </div>
+  </div>
+</header>
+
+<nav class="bar">
+  <div class="bar-in">
+    <div class="bar-row">
+      <div class="tabs" id="tabs" role="tablist">
+        <button role="tab" data-tab="cards" aria-selected="true">卡片</button>
+        <button role="tab" data-tab="table" aria-selected="false">总表</button>
+        <button role="tab" data-tab="night" aria-selected="false">夜序时间线</button>
+        <button role="tab" data-tab="spec" aria-selected="false">规范</button>
+      </div>
+      <div class="pri" id="pri" role="group" aria-label="优先级">
+        <button data-pri="all" aria-pressed="true">全部</button>
+        <button data-pri="P0" aria-pressed="false">P0 必换</button>
+        <button data-pri="P1" aria-pressed="false">P1 建议</button>
+        <button data-pri="P2" aria-pressed="false">P2 可留</button>
+      </div>
+      <label class="search"><span style="color:var(--mute);font-size:12px">⌕</span><input id="q" type="search" placeholder="搜角色 / 拟声 / 拟音" autocomplete="off" /></label>
+    </div>
+    <div class="bar-row">
+      <div class="fchips" id="fchips"></div>
+      <span class="hint" id="countHint"></span>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section id="view-cards" role="tabpanel"><div class="grid" id="grid"></div><div id="cardsEmpty" class="empty" hidden>没有匹配的角色，换个条件。</div></section>
+  <section id="view-table" role="tabpanel" hidden>
+    <div class="tbl-wrap"><table class="tbl" id="tbl"><thead></thead><tbody></tbody></table></div>
+    <div class="tbl-wrap-foot">
+      <span class="hint" id="tblHint"></span>
+      <button class="btn-line" id="copyMd">复制 Markdown 全表</button>
+    </div>
+  </section>
+  <section id="view-night" role="tabpanel" hidden>
+    <div class="nt-title"><h3>夜序 · 音效挂点</h3><span>按开眼角标 order 升序；未列出的表示无夜间行动</span></div>
+    <div class="nt-legend">
+      <span><i class="sw"></i>音效时长（按 0.1–2.8s 同比例）</span>
+      <span><i class="ln"></i>旁白开念：播报模式 0.62s（互动夜 0.30s / 狼人 0.80s）</span>
+      <span>点任意行看设计详情</span>
+    </div>
+    <div class="nt-list" id="ntNight"></div>
+    <div class="nt-title"><h3>白天 / 被动 · 音效挂点</h3><span>无夜间行动，音效挂在被投出、结算或技能触发的一刻</span></div>
+    <div class="nt-list nt-day" id="ntDay"></div>
+  </section>
+  <section id="view-spec" role="tabpanel" hidden>
+    <div class="spec-grid">
+      <div class="panel"><h3><span class="k">01</span>总原则</h3><ol class="prin" id="prin"></ol></div>
+      <div class="panel"><h3><span class="k">02</span>五大家族母题</h3><div class="fam" id="fam"></div></div>
+    </div>
+    <div class="spec-grid">
+      <div class="panel">
+        <h3><span class="k">03</span>落地时序 · 工程现状</h3>
+        <div class="note-list">
+          <div class="note-item"><b>播报模式：</b>每一幕开始时先播角色音效，等 <code>620ms</code> 再念台词（<code>app.js:801</code> narrRun → <code>wait(620)</code> → <code>V.say</code>）。所以 2.4–3.2 秒的音效有 1.8–2.6 秒压在台词下面。</div>
+          <div class="note-item"><b>互动夜：</b>先播音效，等 <code>300ms</code>（狼人 <code>800ms</code>）再念台词（<code>app.js:1072</code> playRoleStep）。</div>
+          <div class="note-item"><b>建议口径：</b>音效分两段写——前导 ≤ 0.6s 放「钩子」（最辨识的一声），余下 0.6–1.4s 做下降尾音落在台词下；总长控制在 1.6–2.4s。或者把触发点后移到台词念完之后，整段才是「主角」。二选一，需在下一轮开工时拍板。</div>
+          <div class="note-item"><b>响度归一：</b>无论素材怎么换，上线前按 <code>ffmpeg loudnorm</code> 或逐条峰值归一到同一 RMS 档（建议 −22 dBFS ±0.5），再从 <code>audio.js</code> 的 sfx 总线 0.55 走。否则会重演现行 38.5 dB 的响度断层。</div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3><span class="k">04</span>现行音效响度体检</h3>
+        <div class="audit">
+          <div class="audit-head"><span>角色</span><span>平均响度（越右越响）</span><span>均值 / 峰值 · 时长</span></div>
+          <div id="auditRows"></div>
+        </div>
+        <p class="audit-foot" id="auditFoot"></p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3><span class="k">05</span>替换口径（旧文件不动、按名覆盖）</h3>
+      <div class="note-list" id="mapNotes"></div>
+    </div>
+  </section>
+</main>
+
+<div class="sheet" id="sheet" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="mask" data-close></div>
+  <div class="card" id="sheetCard"></div>
+</div>
+
+<audio id="player" preload="none"></audio>
+
+<footer class="wrap">
+  <div>壹夜狼 · 月蚀议会　|　角色专属行动音效设计案　|　<span id="footVer"></span><br/>
+  资产：<code>audio-spec.json</code>（结构化设计）、<code>design-notes.md</code>（设计说明）、<code>voiceover-spec.json</code>（配音脚本）、<code>old-sfx/</code>（现行音效副本）、<code>new-sfx/</code>（新版成片副本，zh）。</div>
+</footer>
+
+<script>window.SPEC = /*__SPEC__*/null; window.OLDMETA = /*__OLDMETA__*/null; window.NEWMETA = /*__NEWMETA__*/null;</script>
+<script>
+(function(){
+  'use strict';
+  var SPEC = window.SPEC, OLDMETA = window.OLDMETA || {}, NEWMETA = window.NEWMETA || {};
+  var $ = function(s, r){ return (r||document).querySelector(s); };
+  var $$ = function(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+
+  /* ---------- normalize ---------- */
+  var FAM_COLORS = ['#cf3a44','#c9a663','#d98b3a','#4b87b4','#6fae8e','#b07ad6'];
+  var FAM = (SPEC.meta && SPEC.meta.families || []).map(function(f, i){ return { key:f.key, name:f.name, desc:f.desc, color: FAM_COLORS[i % FAM_COLORS.length] }; });
+  var FCOUNT = {};
+  var ROLES = (SPEC.roles || []).map(function(r){
+    FCOUNT[r.family] = (FCOUNT[r.family] || 0) + 1;
+    return r;
+  });
+  var famMap = {}; FAM.forEach(function(f){ famMap[f.key] = f; });
+  ROLES.forEach(function(r){
+    var f = famMap[r.family] || { color: '#8b7d68', name: r.family || '其他' };
+    r._fc = f.color; r._fn = f.name;
+    r.peak = r.peak || '';
+    r.upgrade = (r.upgrade || 'P1').toUpperCase();
+    r.duration = Number(r.duration) || 0;
+    r.tags = r.tags || [];
+    r.sequence = (r.sequence || []).map(function(s){ return { t: s.t || '', d: s.do || s.desc || s.what || '' }; });
+  });
+  FAM.forEach(function(f){ f.count = FCOUNT[f.key] || 0; });
+
+  function facName(k){ return { good:'好人阵营', wolf:'狼人阵营', bad:'爪牙', none:'无阵营' }[k] || k; }
+  function facColor(k){ return { good:'var(--good)', wolf:'var(--wolf)', bad:'var(--bad)', none:'var(--none)' }[k] || 'var(--dim)'; }
+  function orderLabel(r){ return r.order > 0 ? ('第' + r.order + '幕') : (r.when === 'day' ? '白天' : '被动'); }
+  function oldOf(id){ return OLDMETA[id] || null; }
+  function newOf(id){ return NEWMETA[id] || null; }
+  function peakShort(r){ return String(r.peak || '').replace(/（[^）]*）/g, '').trim() || '—'; }
+  function parseRange(t){
+    var m = String(t).replace(/[～~—–-]/g, '–').match(/([0-9]+(?:\.[0-9]+)?)\s*[–-]\s*([0-9]+(?:\.[0-9]+)?)/);
+    if (m) return [parseFloat(m[1]), parseFloat(m[2])];
+    var one = String(t).match(/([0-9]+(?:\.[0-9]+)?)/);
+    return one ? [parseFloat(one[1]), parseFloat(one[1]) + 0.3] : [0, 0.3];
+  }
+
+  /* ---------- state ---------- */
+  var state = { tab:'cards', family:'all', pri:'all', q:'' };
+  function filtered(){
+    var q = state.q.trim().toLowerCase();
+    return ROLES.filter(function(r){
+      if (state.family !== 'all' && r.family !== state.family) return false;
+      if (state.pri !== 'all' && r.upgrade !== state.pri) return false;
+      if (q && (r.name + ' ' + (r.en||'') + ' ' + (r.title||'') + ' ' + (r.hook||'') + ' ' + (r.cast||'') + ' ' + (r.tags||[]).join(' ')).toLowerCase().indexOf(q) < 0) return false;
+      return true;
+    });
+  }
+
+  /* ---------- hero chips ---------- */
+  (function(){
+    var p0 = ROLES.filter(function(r){ return r.upgrade === 'P0'; }).length;
+    var p1 = ROLES.filter(function(r){ return r.upgrade === 'P1'; }).length;
+    var p2 = ROLES.filter(function(r){ return r.upgrade === 'P2'; }).length;
+    var durs = ROLES.map(function(r){ return r.duration; }).filter(Boolean);
+    var lo = Math.min.apply(null, durs), hi = Math.max.apply(null, durs);
+    var newN = ROLES.filter(function(r){ return !!newOf(r.id); }).length;
+    $('#heroChips').innerHTML = [
+      '<span class="chip"><b>' + ROLES.length + '</b> 角色</span>',
+      '<span class="chip"><b>' + FAM.length + '</b> 大家族</span>',
+      '<span class="chip">P0 <b>' + p0 + '</b> · P1 <b>' + p1 + '</b> · P2 <b>' + p2 + '</b></span>',
+      '<span class="chip">时长 <b>' + lo + '–' + hi + 's</b></span>',
+      '<span class="chip">新版成片 <b>' + newN + ' / ' + ROLES.length + '</b></span>',
+      '<span class="chip">版本 <b>' + esc((SPEC.meta && SPEC.meta.version) || '') + '</b></span>'
+    ].join('');
+    $('#footVer').textContent = (SPEC.meta && SPEC.meta.title || '') + ' · ' + ((SPEC.meta && SPEC.meta.version) || '');
+  })();
+
+  /* ---------- toolbar ---------- */
+  function buildFChips(){
+    var html = '<button class="fchip" data-fam="all" aria-pressed="' + (state.family==='all') + '"><i style="--fc:var(--brass)"></i>全部家族</button>';
+    FAM.forEach(function(f){
+      html += '<button class="fchip" style="--fc:' + f.color + '" data-fam="' + esc(f.key) + '" aria-pressed="' + (state.family===f.key) + '"><i></i>' + esc(f.name) + ' <span style="opacity:.6">' + f.count + '</span></button>';
+    });
+    $('#fchips').innerHTML = html;
+    $$('#fchips .fchip').forEach(function(b){
+      b.addEventListener('click', function(){ state.family = b.dataset.fam; buildFChips(); render(); });
+    });
+  }
+  $$('#tabs button').forEach(function(b){
+    b.addEventListener('click', function(){
+      state.tab = b.dataset.tab;
+      $$('#tabs button').forEach(function(x){ x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      render();
+      var m = document.querySelector('main'), bar = document.querySelector('.bar');
+      var y = m.getBoundingClientRect().top + window.scrollY - bar.offsetHeight - 10;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'instant' });
+    });
+  });
+  $$('#pri button').forEach(function(b){
+    b.addEventListener('click', function(){
+      state.pri = b.dataset.pri;
+      $$('#pri button').forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      render();
+    });
+  });
+  $('#q').addEventListener('input', function(){ state.q = this.value; render(); });
+
+  /* ---------- cards ---------- */
+  function oldBtn(id, label){
+    var o = oldOf(id);
+    if (!o) return '';
+    return '<button class="btn-old" data-old="' + esc(id) + '" title="现行音效 ' + esc(o.file) + ' · ' + esc(o.dur) + 's"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>' + esc(label) + '</button>';
+  }
+  function newBtn(id, label){
+    var n = newOf(id);
+    if (!n) return '<button class="btn-new off" disabled title="本轮跳过：原样保留，走旁白音色回落">' + esc(label) + '·跳过</button>';
+    var tip = '新版台词成片 ' + n.dur + 's · ' + ((n.sfx || []).join(' + ') || '纯配音') + (n.text ? ' · ' + n.text : '');
+    return '<button class="btn-new" data-new="' + esc(id) + '" title="' + esc(tip) + '"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>' + esc(label) + '</button>';
+  }
+  function abtns(id, l1, l2){ return oldBtn(id, l1 || '现行') + newBtn(id, l2 || '新版'); }
+  function cardHtml(r){
+    return '<article class="rcard" data-id="' + esc(r.id) + '" style="--fc:' + r._fc + '" tabindex="0" aria-label="' + esc(r.name) + ' ' + esc(r.title) + '">'
+      + '<div class="rc-top">'
+      +   '<div class="rc-art"><img src="art/' + esc(r.id) + '.webp" alt="' + esc(r.name) + '" loading="lazy" onerror="this.style.display=\'none\'"><span class="ord">' + esc(orderLabel(r)) + '</span></div>'
+      +   '<div class="rc-meta">'
+      +     '<div class="rc-name">' + esc(r.name) + '<span class="fac" style="color:' + facColor(r.faction) + '">' + esc(facName(r.faction)) + '</span></div>'
+      +     '<div class="rc-title"><span class="note">♪</span>' + esc(r.title) + '</div>'
+      +   '</div>'
+      + '</div>'
+      + '<p class="rc-hook">' + esc(r.hook) + '</p>'
+      + '<div class="rc-tags">' + r.tags.slice(0, 3).map(function(t){ return '<span class="tag">' + esc(t) + '</span>'; }).join('')
+      +   '<span class="tag" style="border-color:' + r._fc + '55;color:' + r._fc + '">' + esc(r._fn) + '</span></div>'
+      + '<div class="rc-foot">'
+      +   '<span class="pri-badge pri-' + esc(r.upgrade) + '">' + esc(r.upgrade) + '</span>'
+      +   '<span class="meta">' + esc(r.duration) + 's</span>'
+      +   '<span class="meta" title="' + esc(r.peak) + '">· 响度' + esc(peakShort(r)) + '</span>'
+      +   '<span class="abtns">' + abtns(r.id, '现行', '新版') + '</span>'
+      + '</div>'
+    + '</article>';
+  }
+  function renderCards(list){
+    $('#grid').innerHTML = list.map(cardHtml).join('');
+    $('#cardsEmpty').hidden = list.length > 0;
+    $$('#grid .rcard').forEach(function(el){
+      el.addEventListener('click', function(e){
+        if (e.target.closest('.btn-old, .btn-new')) return;
+        openSheet(el.dataset.id);
+      });
+      el.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openSheet(el.dataset.id); } });
+    });
+  }
+
+  /* ---------- table ---------- */
+  function byOrder(a, b){ return ((a.order > 0 ? 0 : 1) - (b.order > 0 ? 0 : 1)) || (a.order - b.order); }
+  function renderTable(list0){
+    var list = list0.slice().sort(byOrder);
+    var head = ['夜序','角色','音效名','核心记忆点','声源 / 音色','时长','响度档','优先级','现行 / 新版'];
+    $('#tbl thead').innerHTML = '<tr>' + head.map(function(h){ return '<th>' + h + '</th>'; }).join('') + '</tr>';
+    $('#tbl tbody').innerHTML = list.map(function(r){
+      return '<tr data-id="' + esc(r.id) + '" style="cursor:pointer">'
+        + '<td class="num">' + esc(r.order > 0 ? r.order : '—') + '</td>'
+        + '<td><div class="rolecell"><img src="art/' + esc(r.id) + '.webp" alt="" loading="lazy"><div><b>' + esc(r.name) + '</b><small>' + esc(facName(r.faction)) + ' · ' + esc(r._fn) + '</small></div></div></td>'
+        + '<td><span class="ttl">' + esc(r.title) + '</span></td>'
+        + '<td class="hookcell">' + esc(r.hook) + '</td>'
+        + '<td class="castcell">' + esc(r.cast) + '</td>'
+        + '<td class="num">' + esc(r.duration) + 's</td>'
+        + '<td style="white-space:nowrap" title="' + esc(r.peak) + '">' + esc(peakShort(r)) + '</td>'
+        + '<td><span class="pri-badge pri-' + esc(r.upgrade) + '">' + esc(r.upgrade) + '</span></td>'
+        + '<td><span class="abtns" style="margin-left:0">' + abtns(r.id, '现行', '新版') + '</span></td>'
+      + '</tr>';
+    }).join('');
+    $$('#tbl tbody tr').forEach(function(tr){
+      tr.addEventListener('click', function(e){ if (e.target.closest('.btn-old, .btn-new')) return; openSheet(tr.dataset.id); });
+    });
+    $('#tblHint').textContent = '共 ' + list.length + ' 条 · 点击任意行查看分镜时间轴 · 现行＝原工程旧音效，新版＝本轮重配的角色台词成片；点同一个按钮再点一次即停';
+  }
+
+  /* ---------- night timeline ---------- */
+  var MAXD = 2.8;
+  function ntRow(r){
+    var w = Math.max(4, Math.min(100, r.duration / MAXD * 100));
+    var cut = (0.62 / MAXD * 100).toFixed(1) + '%';
+    return '<div class="nt-row" data-id="' + esc(r.id) + '" style="--fc:' + r._fc + '" tabindex="0">'
+      + '<div class="nt-ord"><b>' + esc(r.order > 0 ? r.order : '—') + '</b>' + esc(r.order > 0 ? '幕' : (r.when === 'day' ? '白天' : '被动')) + '</div>'
+      + '<img src="art/' + esc(r.id) + '.webp" alt="" loading="lazy">'
+      + '<div class="nt-name"><b>' + esc(r.name) + '</b><small>' + esc(r._fn) + '</small></div>'
+      + '<div class="nt-sfx"><span style="opacity:.5;font-size:11px">♪ </span>' + esc(r.title) + '</div>'
+      + '<div class="nt-bar" title="音效时长 ' + esc(r.duration) + 's"><i style="width:' + w + '%"></i><b style="--cut:' + cut + '"></b></div>'
+    + '</div>';
+  }
+  function renderNight(){
+    var night = ROLES.filter(function(r){ return r.order > 0; }).slice().sort(function(a,b){ return a.order - b.order; });
+    var day = ROLES.filter(function(r){ return !(r.order > 0); });
+    $('#ntNight').innerHTML = night.map(ntRow).join('');
+    $('#ntDay').innerHTML = day.map(ntRow).join('');
+    $$('#view-night .nt-row').forEach(function(el){
+      el.addEventListener('click', function(){ openSheet(el.dataset.id); });
+      el.addEventListener('keydown', function(e){ if (e.key === 'Enter') openSheet(el.dataset.id); });
+    });
+  }
+
+  /* ---------- spec tab ---------- */
+  function renderSpec(){
+    var ps = (SPEC.meta && SPEC.meta.principles) || [];
+    $('#prin').innerHTML = ps.map(function(p, i){ return '<li><span class="n">' + (i + 1) + '</span><span>' + esc(p) + '</span></li>'; }).join('');
+    $('#fam').innerHTML = FAM.map(function(f){
+      var roles = ROLES.filter(function(r){ return r.family === f.key; }).map(function(r){ return r.name; });
+      return '<div class="fam-item" style="--fc:' + f.color + '"><i></i><div><b>' + esc(f.name) + '</b><small>' + esc(f.desc) + '</small><small style="color:var(--mute)">' + esc(roles.join(' · ')) + '</small></div><em>' + f.count + ' 角色</em></div>';
+    }).join('');
+
+    /* loudness audit: 22 roles */
+    var rows = ROLES.map(function(r){ return { r: r, m: oldOf(r.id) }; }).filter(function(x){ return x.m; });
+    rows.sort(function(a, b){ return a.m.mean - b.m.mean; });
+    var min = -56, max = 0;
+    function pct(v){ return Math.max(2, Math.min(100, (v - min) / (max - min) * 100)); }
+    var badCount = rows.filter(function(x){ return x.m.mean <= -30; }).length;
+    $('#auditRows').innerHTML = rows.map(function(x){
+      var bad = x.m.mean <= -30;
+      var col = bad ? 'linear-gradient(90deg,#7e2a20,#cf5a45)' : 'linear-gradient(90deg,#8e7444,#e8cf9b)';
+      return '<div class="audit-row' + (bad ? ' bad' : '') + '">'
+        + '<span class="an">' + esc(x.r.name) + '</span>'
+        + '<span class="ab"><i style="width:' + pct(x.m.mean).toFixed(1) + '%;background:' + col + '"></i></span>'
+        + '<span class="av">' + x.m.mean.toFixed(1) + ' / ' + x.m.max.toFixed(1) + ' · ' + x.m.dur.toFixed(1) + 's</span>'
+      + '</div>';
+    }).join('');
+    var means = rows.map(function(x){ return x.m.mean; });
+    var lo = Math.min.apply(null, means), hi = Math.max.apply(null, means);
+    $('#auditFoot').innerHTML = '红色 = 平均响度 ≤ −30 dB：乘 0.55 总线增益后有效值 ≤ −35 dB，低于环境音 0.45 增益后的有效值 −30.9 dB，会被直接盖住。口径：ffmpeg volumedetect 均值；旁白基准取 audio.js 注释定标（RMS −18.8 / 峰值 −1.3）。'
+      + '共 ' + rows.length + ' 条，其中 <b style="color:#ff9d86">' + badCount + '</b> 条判为听不见；极差 ' + lo.toFixed(1) + ' → ' + hi.toFixed(1) + ' dB = <b style="color:#ff9d86">' + (hi - lo).toFixed(1) + ' dB</b>。'
+      + '另 3 条非角色音（confirm · dawn · vote）不参与此表。';
+
+    /* mapping notes */
+    var p0 = ROLES.filter(function(r){ return r.upgrade === 'P0'; });
+    $('#mapNotes').innerHTML =
+      '<div class="note-item"><b>文件名不变：</b>新素材仍按 <code>rolesfx/sfx-&lt;角色id&gt;.mp3</code> 命名，替换即生效，不用动 <code>SFX_FILES</code> 与 <code>preloadSfx</code>。</div>'
+      + '<div class="note-item"><b>编码口径：</b>MP3 单声道 44.1kHz 96kbps（与现行 rolesfx 一致）；峰值 ≤ −6 dBFS；按档位归一到 −23.8 / −24.8 / −26.8 dBFS RMS（比旁白 −18.8 低 5 / 6 / 8 dB）；首尾 10/60ms 淡入淡出消爆音。每条 1.2–2.3s。</div>'
+      + '<div class="note-item"><b>P0 必换（' + p0.length + ' 条）：</b>' + p0.map(function(r){ return esc(r.name) + ' ' + esc(r.title); }).join('　') + '。</div>'
+      + '<div class="note-item"><b>三端同步（下一轮开工时）：</b>网页 <code>one-night-werewolf/rolesfx/</code> → 复制到 <code>apk/assets/rolesfx/</code> → 小程序 <code>onuw-miniprogram/assets/rolesfx/</code>（如需）→ 升 <code>APP_VER</code> / SW <code>VERSION</code> / <code>?v=</code> 串 → <code>VER_CODE=N+1 bash apk/build.sh</code>。本轮不动。</div>';
+  }
+
+  /* ---------- render dispatch ---------- */
+  function render(){
+    var list = filtered();
+    $('#countHint').textContent = '显示 ' + list.length + ' / ' + ROLES.length + ' 角色';
+    var views = { cards:'#view-cards', table:'#view-table', night:'#view-night', spec:'#view-spec' };
+    Object.keys(views).forEach(function(k){ $(views[k]).hidden = (k !== state.tab); });
+    if (state.tab === 'cards') renderCards(list);
+    else if (state.tab === 'table') renderTable(list);
+    else if (state.tab === 'night') renderNight();
+    else renderSpec();
+    if ($('#player').dataset.playing) { /* keep state across tab switches */ }
+    syncPlayButtons();
+  }
+
+  /* ---------- A/B player：现行（old-sfx/）vs 新版（new-sfx/） ---------- */
+  var player = $('#player');
+  var playingKey = null;   /* old:<id> | new:<id> */
+  function syncPlayButtons(){
+    $$('.btn-old').forEach(function(b){ b.classList.toggle('playing', playingKey === 'old:' + b.dataset.old); });
+    $$('.btn-new').forEach(function(b){ b.classList.toggle('playing', playingKey === 'new:' + b.dataset.new); });
+  }
+  function stopTrack(){
+    try { player.pause(); player.currentTime = 0; } catch(e){}
+    playingKey = null; player.dataset.playing = '';
+    try { player.removeAttribute('src'); } catch(e){}
+    syncPlayButtons();
+    updateSheetPlayBtn();
+  }
+  function trackSrc(kind, id){
+    if (kind === 'old') { var o = oldOf(id); return o ? 'old-sfx/' + o.file : null; }
+    return newOf(id) ? 'new-sfx/' + id + '.mp3' : null;
+  }
+  function playTrack(kind, id){
+    var key = kind + ':' + id;
+    if (playingKey === key) { stopTrack(); return; }
+    var src = trackSrc(kind, id); if (!src) return;
+    playingKey = key;
+    player.src = src;
+    player.dataset.playing = '1';
+    var p = player.play();
+    if (p && p.catch) p.catch(function(){ stopTrack(); });
+    syncPlayButtons();
+    updateSheetPlayBtn();
+  }
+  player.addEventListener('ended', stopTrack);
+  player.addEventListener('error', stopTrack);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.btn-old, .btn-new'); if (!b || b.disabled) return;
+    e.stopPropagation();
+    e.preventDefault();
+    if (b.classList.contains('btn-old')) playTrack('old', b.dataset.old);
+    else playTrack('new', b.dataset.new);
+  });
+
+  /* ---------- detail sheet ---------- */
+  var sheet = $('#sheet'), sheetCard = $('#sheetCard');
+  var curRole = null, tlRaf = 0, tlTimers = [], audioCtx = null;
+
+  function peakText(r){
+    return r.peak || '—';
+  }
+  function openSheet(id){
+    var r = ROLES.filter(function(x){ return x.id === id; })[0];
+    if (!r) return;
+    curRole = r;
+    stopTick();
+    var o = oldOf(r.id);
+    sheetCard.innerHTML =
+      '<button class="x" data-close aria-label="关闭">✕</button>'
+      + '<div class="sh-head">'
+      +   '<img src="art/' + esc(r.id) + '.webp" alt="' + esc(r.name) + '">'
+      +   '<div><div class="sh-name">' + esc(r.name) + ' <span style="color:var(--mute)">' + esc(r.en || '') + '</span>'
+      +     '<span class="fac" style="color:' + facColor(r.faction) + '">' + esc(facName(r.faction)) + '</span>'
+      +     '<span class="tag" style="border-color:' + r._fc + '55;color:' + r._fc + '">' + esc(r._fn) + '</span></div>'
+      +     '<div class="sh-title">' + esc(r.title) + '</div></div>'
+      + '</div>'
+      + '<p class="sh-hook">' + esc(r.hook) + '</p>'
+      + '<div class="sh-grid">'
+      +   '<div class="cell"><label>挂点</label><p>' + esc(orderLabel(r)) + ' · ' + (r.order > 0 ? '闭眼夜间' : (r.when === 'day' ? '白天结算' : '被动触发')) + '</p></div>'
+      +   '<div class="cell"><label>时长</label><p>' + esc(r.duration) + ' 秒 · 响度档 ' + esc(peakText(r)) + '</p></div>'
+      +   '<div class="cell" style="grid-column:1/-1"><label>声源 / 音色</label><p>' + esc(r.cast) + '</p></div>'
+      + '</div>'
+      + '<div class="sec"><label>分镜时间轴 <button class="btn-line" id="tlPlay" style="padding:4px 11px;font-size:11.5px">▶ 时序演示</button></label>'
+      +   '<ol class="seq" id="seq">' + r.sequence.map(function(s, i){ return '<li data-i="' + i + '"><span class="t">' + esc(s.t) + 's</span><div>' + esc(s.d) + '</div></li>'; }).join('') + '</ol>'
+      +   '<div class="tl-bar" style="--cut:' + (0.62 / Math.max(0.1, r.duration) * 100).toFixed(1) + '%"><i id="tlFill"></i><b></b></div>'
+      +   '<div class="tl-meta"><span>0s</span><span>红线 = 旁白开念 0.62s（播报模式）</span><span>' + esc(r.duration) + 's</span></div>'
+      + '</div>'
+      + '<div class="sec"><label>混音 · 触发</label><p>' + esc(r.mix) + '</p></div>'
+      + '<div class="sec"><label>现行 → 升级</label><p>' + esc(r.old) + '</p>'
+      +   (o ? '<p class="old-note">现行文件 <b>' + esc(o.file) + '</b> · ' + o.dur.toFixed(2) + 's · 平均 ' + o.mean.toFixed(1) + ' dB / 峰值 ' + o.max.toFixed(1) + ' dB</p>' : '')
+      +   (newOf(r.id) ? '<p class="old-note" style="color:var(--brassHi)">新版成片 <b>quotes/zh/' + esc(r.id) + '.mp3</b> · ' + esc(newOf(r.id).dur) + 's · ' + esc(newOf(r.id).rms) + ' dB RMS · ' + ((newOf(r.id).sfx || []).join(' + ') || '纯配音') + (newOf(r.id).text ? ' · 念白「' + esc(newOf(r.id).text) + '」' : ' · 纯音效，无人声') + '</p>'
+        : '<p class="old-note">新版：本轮跳过（走旁白音色回落，保持原样）</p>')
+      + '</div>'
+      + '<div class="sh-actions">' + oldBtn(r.id, '试听现行') + newBtn(r.id, '试听新版') + '<button class="btn-gold" id="tlPlay2"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>时序演示</button></div>';
+    sheet.classList.add('open'); sheet.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    $('#tlPlay').addEventListener('click', runTimeline);
+    $('#tlPlay2').addEventListener('click', runTimeline);
+    updateSheetPlayBtn();
+    sheetCard.scrollTop = 0;
+  }
+  function closeSheet(){
+    sheet.classList.remove('open'); sheet.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    stopTick();
+    curRole = null;
+  }
+  sheet.addEventListener('click', function(e){ if (e.target.closest('[data-close]')) closeSheet(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && sheet.classList.contains('open')) closeSheet(); });
+  function updateSheetPlayBtn(){
+    $$('.sh-actions .btn-old, .sh-actions .btn-new', sheetCard).forEach(function(b){
+      if (b.disabled) return;
+      var isOld = b.classList.contains('btn-old');
+      var on = isOld ? (playingKey === 'old:' + b.dataset.old) : (playingKey === 'new:' + b.dataset.new);
+      b.classList.toggle('playing', on);
+      var base = isOld ? '现行' : '新版';
+      b.innerHTML = '<svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>' + (on ? '停止 · ' + base : '试听' + base);
+    });
+  }
+
+  /* ---------- timeline demo (tick only, no voice) ---------- */
+  function stopTick(){
+    cancelAnimationFrame(tlRaf);
+    tlTimers.forEach(function(t){ clearTimeout(t); });
+    tlTimers = [];
+    var f = $('#tlFill'); if (f) f.style.width = '0%';
+    $$('#seq li').forEach(function(li){ li.classList.remove('on'); });
+  }
+  function tick(freq){
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      var t = audioCtx.currentTime;
+      var o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      o.type = 'sine'; o.frequency.value = freq || 880;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.linearRampToValueAtTime(0.06, t + 0.008);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 0.09);
+      o.connect(g).connect(audioCtx.destination);
+      o.start(t); o.stop(t + 0.11);
+    } catch(e){}
+  }
+  function runTimeline(){
+    if (!curRole) return;
+    stopTick();
+    var r = curRole, dur = Math.max(0.6, r.duration) * 1000;
+    var seq = r.sequence.map(function(s){ return parseRange(s.t); });
+    var t0 = performance.now();
+    var items = $$('#seq li');
+    items.forEach(function(li, i){
+      var a = seq[i] ? seq[i][0] * 1000 : 0;
+      tlTimers.push(setTimeout(function(){ items.forEach(function(x){ if (x !== li) x.classList.remove('on'); }); li.classList.add('on'); tick(760 + i * 90); }, a));
+    });
+    tlTimers.push(setTimeout(function(){ items.forEach(function(li){ li.classList.remove('on'); }); }, dur + 60));
+    function step(now){
+      var k = Math.min(1, (now - t0) / dur);
+      var f = $('#tlFill'); if (f) f.style.width = (k * 100).toFixed(1) + '%';
+      if (k < 1) tlRaf = requestAnimationFrame(step);
+    }
+    tlRaf = requestAnimationFrame(step);
+  }
+
+  /* ---------- copy markdown ---------- */
+  function mdTable(){
+    var lines = ['| 夜序 | 角色 | 阵营 | 家族 | 音效名 | 核心记忆点 | 声源 / 音色 | 时长 | 响度档 | 优先级 |',
+                 '|---|---|---|---|---|---|---|---|---|---|'];
+    ROLES.slice().sort(function(a,b){ return (a.order || 999) - (b.order || 999); }).forEach(function(r){
+      lines.push('| ' + (r.order > 0 ? r.order : (r.when === 'day' ? '白天' : '被动')) + ' | ' + r.name + ' | ' + facName(r.faction) + ' | ' + r._fn + ' | ' + r.title + ' | ' + r.hook + ' | ' + r.cast + ' | ' + r.duration + 's | ' + r.peak + ' | ' + r.upgrade + ' |');
+    });
+    return lines.join('\n');
+  }
+  $('#copyMd').addEventListener('click', function(){
+    var btn = this, txt = mdTable();
+    function done(ok){ btn.textContent = ok ? '已复制 ' + ROLES.length + ' 行 Markdown' : '复制失败，改用打印'; setTimeout(function(){ btn.textContent = '复制 Markdown 全表'; }, 1800); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function(){ done(true); }, function(){ fallback(); });
+    } else fallback();
+    function fallback(){
+      var ta = document.createElement('textarea'); ta.value = txt; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false; try { ok = document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta); done(ok);
+    }
+  });
+
+  buildFChips();
+  render();
+})();
+</script>
+</body>
+</html>

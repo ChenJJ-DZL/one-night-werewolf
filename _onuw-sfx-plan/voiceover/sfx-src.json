@@ -1,0 +1,443 @@
+{
+ "burp": {
+  "file": "burp.mp3",
+  "page": "https://freesound.org/people/Breviceps/sounds/444496/",
+  "author": "Breviceps",
+  "desc": "Burp! (CC0)",
+  "title": "Burp! by Breviceps",
+  "bytes": 15238,
+  "cc0_on_page": true
+ },
+ "wolf_howl": {
+  "file": "wolf_howl.mp3",
+  "page": "https://freesound.org/s/398430/",
+  "author": "NaturesTemper",
+  "desc": "Wolf howl (CC0)",
+  "title": "Wolf howl by NaturesTemper",
+  "bytes": 188248,
+  "cc0_on_page": true
+ },
+ "yawn": {
+  "file": "yawn.mp3",
+  "page": "https://freesound.org/people/OwlStorm/sounds/151240/",
+  "author": "OwlStorm",
+  "desc": "Yawn 1 (CC0)",
+  "title": "Yawn 1 by OwlStorm",
+  "bytes": 46753,
+  "cc0_on_page": true
+ },
+ "snore": {
+  "file": "snore.mp3",
+  "page": "https://freesound.org/people/cmilo1269/sounds/491961/",
+  "author": "cmilo1269",
+  "desc": "Snoring.wav old man (CC0)",
+  "title": "Snoring.wav by cmilo1269",
+  "bytes": 90019,
+  "cc0_on_page": true
+ },
+ "bubbling": {
+  "file": "bubbling.mp3",
+  "page": "https://freesound.org/people/Qvantor/sounds/882271",
+  "author": "Qvantor",
+  "desc": "Bubbling Cauldron Boiling (CC0)",
+  "title": "Bubbling Cauldron Boiling by Qvantor",
+  "bytes": 105408,
+  "cc0_on_page": true
+ },
+ "bubbling2": {
+  "file": "bubbling2.mp3",
+  "page": "https://freesound.org/people/mattfinarelli/sounds/533147/",
+  "author": "mattfinarelli",
+  "desc": "Bubbling (CC0)",
+  "title": "Bubbling by mattfinarelli",
+  "bytes": 78637,
+  "cc0_on_page": true
+ },
+ "dog_bark": {
+  "file": "dog_bark.mp3",
+  "page": "https://freesound.org/people/qubodup/sounds/813120/",
+  "author": "qubodup",
+  "desc": "Tiny Dog Bark (CC0 derived)",
+  "title": "Tiny Dog Bark by qubodup",
+  "bytes": 7254,
+  "cc0_on_page": true
+ },
+ "gun_cock": {
+  "file": "gun_cock.mp3",
+  "page": "https://freesound.org/s/233320",
+  "author": "ngphil22",
+  "desc": "Pistol slide release (CC0)",
+  "title": "Pistol slide release.mp3 by ngphil22",
+  "bytes": 9916,
+  "cc0_on_page": true
+ },
+ "growl": {
+  "file": "growl.mp3",
+  "page": "https://freesound.org/people/newagesoup/sounds/338674/",
+  "author": "newagesoup",
+  "desc": "wolf-growl.wav (CC0)",
+  "title": "growl.wav by newagesoup",
+  "bytes": 60960,
+  "cc0_on_page": false
+ },
+ "whistle": {
+  "file": "whistle.mp3",
+  "page": "https://freesound.org/people/joedeshon/sounds/78508/",
+  "author": "joedeshon",
+  "desc": "referee_whistle_01.wav (CC0)",
+  "title": "referee_whistle_01.wav by joedeshon",
+  "bytes": 29952,
+  "cc0_on_page": false
+ },
+ "ding": {
+  "file": "ding.mp3",
+  "page": "https://freesound.org/people/gristi/sounds/562199/",
+  "author": "gristi",
+  "desc": "snd_small_object_hit.wav glassy ping (CC0)",
+  "title": "snd_small_object_hit.wav by gristi",
+  "bytes": 10512,
+  "cc0_on_page": true
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "page": "https://freesound.org/people/swidmark/sounds/171321/",
+  "author": "swidmark",
+  "desc": "Fast Swoosh.wav (CC0)",
+  "title": "Fast Swoosh.wav by swidmark",
+  "bytes": 41059,
+  "cc0_on_page": true
+ },
+ "card_swipe": {
+  "file": "card_swipe.mp3",
+  "page": "https://freesound.org/people/Magnesus/sounds/749323/",
+  "author": "Magnesus",
+  "desc": "Using playing cards (CC0)",
+  "title": "Using playing cards by Magnesus",
+  "bytes": 3255072,
+  "cc0_on_page": true
+ },
+ "blanket": {
+  "file": "blanket.mp3",
+  "page": "https://freesound.org/people/OwlStorm/sounds/320137/",
+  "author": "OwlStorm",
+  "desc": "Blanket Movement 1 (CC0)",
+  "title": "Blanket Movement 1 by OwlStorm",
+  "bytes": 232025,
+  "cc0_on_page": true
+ },
+ "sniff": {
+  "file": "sniff.mp3",
+  "page": "https://freesound.org/people/Breviceps/sounds/445975",
+  "author": "Breviceps",
+  "desc": "Sniffing / Snuffle / Nose sound (CC0)",
+  "title": "Sniffing / Snuffle / Nose sound by Breviceps",
+  "bytes": 24394,
+  "cc0_on_page": true
+ },
+ "latch": {
+  "file": "latch.mp3",
+  "page": "https://freesound.org/s/579077",
+  "author": "paulfabb",
+  "desc": "Door Lock.wav (CC0)",
+  "title": "Door Lock.wav by paulfabb",
+  "bytes": 52704,
+  "cc0_on_page": true
+ },
+ "clap": {
+  "file": "clap.mp3",
+  "page": "https://freesound.org/people/G.M_Isaac/sounds/860150/",
+  "author": "G.M_Isaac",
+  "desc": "Single Clap (CC0)",
+  "title": "Single Clap by G.M_Isaac",
+  "bytes": 10080,
+  "cc0_on_page": true
+ },
+ "click": {
+  "file": "click.mp3",
+  "page": "https://freesound.org/people/Rvgerxini/sounds/476017",
+  "author": "Rvgerxini",
+  "desc": "Press with clicks.mp3 (CC0)",
+  "title": "Press with clicks.mp3 by Rvgerxini",
+  "bytes": 10281,
+  "cc0_on_page": true
+ },
+ "pot_clank": {
+  "file": "pot_clank.mp3",
+  "page": "https://freesound.org/people/jashstudios/sounds/184343/",
+  "author": "jashstudios",
+  "desc": "Metal Clang (CC0)",
+  "title": "Metal Clang by jashstudios",
+  "bytes": 10334,
+  "cc0_on_page": true
+ },
+ "wood_tiles": {
+  "file": "wood_tiles.mp3",
+  "page": "https://www.freesound.org/people/CHallSmith/sounds/870888",
+  "author": "CHallSmith",
+  "desc": "Wooden Board & Pieces Fall (CC0)",
+  "title": "Wooden Board &amp; Pieces Fall by CHallSmith",
+  "bytes": 133536,
+  "cc0_on_page": true
+ },
+ "jingle": {
+  "file": "jingle.mp3",
+  "page": "https://freesound.org/people/Reitanna/sounds/323731",
+  "author": "Reitanna",
+  "desc": "tiny bell3.wav (CC0)",
+  "title": "tiny bell3.wav by Reitanna",
+  "bytes": 92798,
+  "cc0_on_page": true
+ },
+ "stamp": {
+  "file": "stamp.mp3",
+  "page": "https://freesound.org/people/Reitanna/sounds/323725/",
+  "author": "Reitanna",
+  "desc": "thunk.wav (CC0)",
+  "title": "thunk.wav by Reitanna",
+  "bytes": 11376,
+  "cc0_on_page": true
+ },
+ "gasp": {
+  "file": "gasp.mp3",
+  "page": "https://freesound.org/people/Drkvixn91/sounds/318078/",
+  "author": "Drkvixn91",
+  "desc": "Whimper_Gasp_1_Female (CC0)",
+  "title": "Whimper_Gasp_1_Female by Drkvixn91",
+  "bytes": 24523,
+  "cc0_on_page": true
+ },
+ "marbles": {
+  "file": "marbles.mp3",
+  "page": "https://www.freesound.org/people/LiezelDippenaar/sounds/707546/",
+  "author": "LiezelDippenaar",
+  "desc": "Marbles rolling on wooden floor (CC0)",
+  "title": "Marbles (many) rolling on wooden floor.wav by LiezelDippenaar",
+  "bytes": 416448,
+  "cc0_on_page": true
+ },
+ "hm_yes": {
+  "file": "hm_yes.mp3",
+  "page": "https://freesound.org/s/275808",
+  "author": "GotSka81",
+  "desc": "Hmmmm! (Male) approving (CC0)",
+  "title": "Hmmmm! (Male) by GotSka81",
+  "bytes": 34706,
+  "cc0_on_page": true
+ },
+ "hm_f": {
+  "file": "hm_f.mp3",
+  "page": "https://freesound.org/s/874439",
+  "author": "Sadiquecat & Mom",
+  "desc": "Hmm (pensif) older female (CC0)",
+  "title": "Mom - Pack rapide - Onomatopées - Hmm (pensif)- NT5 by Sadiquecat",
+  "bytes": 54144,
+  "cc0_on_page": true
+ },
+ "hm_m": {
+  "file": "hm_m.mp3",
+  "page": "https://freesound.org/people/Sadiquecat/sounds/801369",
+  "author": "Sadiquecat",
+  "desc": "Flirty - Hum humm (CC0)",
+  "title": "Hum humm by Sadiquecat",
+  "bytes": 21216,
+  "cc0_on_page": true
+ },
+ "hm_think": {
+  "file": "hm_think.mp3",
+  "page": "https://freesound.org/people/dan2008ds/sounds/165011/flag/",
+  "author": "DAN2008",
+  "desc": "hmmmm thinking (CC0)",
+  "title": "hmmmm by DAN2008",
+  "bytes": 30056,
+  "cc0_on_page": true
+ },
+ "huh": {
+  "file": "huh.mp3",
+  "page": "https://www.freesound.org/people/Sadiquecat/sounds/812296/",
+  "author": "Sadiquecat",
+  "desc": "Huh 1 mid-20s male confused (CC0)",
+  "title": "Huh 1 by Sadiquecat",
+  "bytes": 11808,
+  "cc0_on_page": true
+ },
+ "hmph": {
+  "file": "hmph.mp3",
+  "page": "https://freesound.org/people/Sadiquecat/sounds/800994/",
+  "author": "Sadiquecat",
+  "desc": "Annoyed - Humph (CC0)",
+  "title": "Humph by Sadiquecat",
+  "bytes": 15264,
+  "cc0_on_page": true
+ },
+ "hey": {
+  "file": "hey.mp3",
+  "page": "https://freesound.org/s/818146",
+  "author": "Sadiquecat",
+  "desc": "Greetings - Hey (CC0)",
+  "title": "Greetings - Hey by Sadiquecat",
+  "bytes": 13056,
+  "cc0_on_page": true
+ },
+ "ahh": {
+  "file": "ahh.mp3",
+  "page": "https://freesound.org/s/812302",
+  "author": "Sadiquecat",
+  "desc": "Frustrated Ahhh 1 (CC0)",
+  "title": "Frustrated Ahhh 1 by Sadiquecat",
+  "bytes": 17808,
+  "cc0_on_page": true
+ },
+ "ugh": {
+  "file": "ugh.mp3",
+  "page": "https://freesound.org/people/brookmorgan/sounds/189565/",
+  "author": "brookmorgan",
+  "desc": "ugh (male) (CC0)",
+  "title": "ugh (male) by brookmorgan",
+  "bytes": 19344,
+  "cc0_on_page": true
+ },
+ "laugh_m": {
+  "file": "laugh_m.mp3",
+  "page": "https://freesound.org/people/egomassive/sounds/536811/",
+  "author": "egomassive",
+  "desc": "LaughM.ogg man's hearty laugh (CC0)",
+  "title": "LaughM.ogg by egomassive",
+  "bytes": 35472,
+  "cc0_on_page": true
+ },
+ "giggle": {
+  "file": "giggle.mp3",
+  "page": "https://www.freesound.org/people/lmbubec/sounds/119450/downloaders/",
+  "author": "lmbubec",
+  "desc": "Girl Laugh.wav short giggle (CC0)",
+  "title": "Girl Laugh.wav by lmbubec",
+  "bytes": 24432,
+  "cc0_on_page": true
+ },
+ "door_creak": {
+  "file": "door_creak.mp3",
+  "page": "https://freesound.org/people/Rudmer_Rotteveel/sounds/590947/",
+  "author": "Rudmer_Rotteveel",
+  "desc": "Creaky Door Slow 01 (CC0)",
+  "title": "Creaky Door Slow 01 by Rudmer_Rotteveel",
+  "bytes": 36475,
+  "cc0_on_page": true
+ },
+ "keyboard": {
+  "file": "keyboard.mp3",
+  "page": "https://freesound.org/people/snapssound/sounds/535544/",
+  "author": "snapssound",
+  "desc": "Keyboard keys_type_fast.wav (CC0)",
+  "title": "Keyboard keys_type_fast.wav by snapssound",
+  "bytes": 1210704,
+  "cc0_on_page": true
+ },
+ "clown_laugh": {
+  "file": "clown_laugh.mp3",
+  "page": "https://freesound.org/people/alexisrivera3d/sounds/808419",
+  "author": "alexisrivera3d",
+  "desc": "Clown Laugh 03 evil clown laugh (CC0)",
+  "title": "Clown Laugh 03 by alexisrivera3d",
+  "bytes": 81936,
+  "cc0_on_page": true
+ },
+ "shotgun": {
+  "file": "shotgun.mp3",
+  "page": "https://freesound.org/people/Krovi/sounds/613801",
+  "author": "Krovi",
+  "desc": "Shotgun Rack Sample.wav (CC0)",
+  "title": "Shotgun Rack Sample.wav by Krovi",
+  "bytes": 22224,
+  "cc0_on_page": true
+ },
+ "yawn_m1": {
+  "file": "yawn_m1.mp3",
+  "page": "https://www.freesound.org/people/jyoung20/sounds/125419/",
+  "author": "jyoung20",
+  "desc": "Man Yawning.wav after waking up long yawn (CC0?)",
+  "title": "Man Yawning.wav by jyoung20",
+  "bytes": 100224,
+  "cc0_on_page": true
+ },
+ "yawn_m2": {
+  "file": "yawn_m2.mp3",
+  "page": "https://freesound.org/s/326935/",
+  "author": "BuddyGuyTrask",
+  "desc": "One Yawn.wav male waking up (CC0?)",
+  "title": "One Yawn.wav by BuddyGuyTrask",
+  "bytes": 243072,
+  "cc0_on_page": true
+ },
+ "yawn_m3": {
+  "file": "yawn_m3.mp3",
+  "page": "https://freesound.org/people/georgisound/sounds/369298/",
+  "author": "georgisound",
+  "desc": "Man_Yawning.wav vocal yawn (CC0?)",
+  "title": "Man_Yawning.wav by georgisound",
+  "bytes": 625895,
+  "cc0_on_page": true
+ },
+ "yawn_f1": {
+  "file": "yawn_f1.mp3",
+  "page": "https://freesound.org/people/biawinter/sounds/408091/",
+  "author": "biawinter",
+  "desc": "Yawn stretching woman just woken up (CC0?)",
+  "title": "Yawn stretching by biawinter",
+  "bytes": 129546,
+  "cc0_on_page": false
+ },
+ "yawn_f2": {
+  "file": "yawn_f2.mp3",
+  "page": "https://www.freesound.org/people/karinalarasart/sounds/440922/",
+  "author": "karinalarasart",
+  "desc": "A Yawn tired yawn female (CC0?)",
+  "title": "A Yawn by karinalarasart",
+  "bytes": 193488,
+  "cc0_on_page": true
+ },
+ "yawn_f3": {
+  "file": "yawn_f3.mp3",
+  "page": "https://freesound.org/people/221097/sounds/654270/",
+  "author": "221097",
+  "desc": "Woman Yawning.wav variations short/long/loud (CC0?)",
+  "title": "Woman Yawning.wav by 221097",
+  "bytes": 717696,
+  "cc0_on_page": false
+ },
+ "yawn_f4": {
+  "file": "yawn_f4.mp3",
+  "page": "https://freesound.org/people/pjboyd/sounds/180622/",
+  "author": "pjboyd",
+  "desc": "VocalPB.wav voice of a female yawning (CC0)",
+  "title": "VocalPB.wav by pjboyd",
+  "bytes": 246336,
+  "cc0_on_page": true
+ },
+ "yawn_f5": {
+  "file": "yawn_f5.mp3",
+  "page": "https://freesound.org/people/thatkellytrna/sounds/425783/",
+  "author": "thatkellytrna",
+  "desc": "Yawn.wav a woman exhausted yawns (CC0)",
+  "title": "Yawn.wav by thatkellytrna",
+  "bytes": 344645,
+  "cc0_on_page": true
+ },
+ "yawn_f6": {
+  "file": "yawn_f6.mp3",
+  "page": "https://freesound.org/people/Windwalk_Entertainment/sounds/564231/",
+  "author": "Windwalk_Entertainment",
+  "desc": "Yawn/Yawning 2.9s (CC0)",
+  "title": "Yawn/Yawning by njjjjjjjjjjjjjjjjjjjjjjjj",
+  "bytes": 68872,
+  "cc0_on_page": true
+ },
+ "yawn_f7": {
+  "file": "yawn_f7.mp3",
+  "page": "https://freesound.org/people/CyWeb/sounds/672450/",
+  "author": "CyWeb",
+  "desc": "Yawn / Baillements two yawns (CC0)",
+  "title": "Yawn / Baillements by CyWeb",
+  "bytes": 172320,
+  "cc0_on_page": true
+ }
+}

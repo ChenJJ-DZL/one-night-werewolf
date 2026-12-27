@@ -1,0 +1,177 @@
+{
+ "alphawolf": {
+  "file": "sfx-alphawolf.mp3",
+  "dur": 3.2,
+  "mean": -25.1,
+  "max": -14.8,
+  "size": 39227
+ },
+ "apprentice": {
+  "file": "sfx-apprentice.mp3",
+  "dur": 2.4,
+  "mean": -27.3,
+  "max": -0.8,
+  "size": 29510
+ },
+ "confirm": {
+  "file": "sfx-confirm.mp3",
+  "dur": 1.6,
+  "mean": -18.2,
+  "max": -4.5,
+  "size": 20106
+ },
+ "cursed": {
+  "file": "sfx-cursed.mp3",
+  "dur": 2.2,
+  "mean": -36.4,
+  "max": -15.9,
+  "size": 27315
+ },
+ "dawn": {
+  "file": "sfx-dawn.mp3",
+  "dur": 2.8,
+  "mean": -22.8,
+  "max": -6.6,
+  "size": 34525
+ },
+ "doppelganger": {
+  "file": "sfx-doppelganger.mp3",
+  "dur": 2.6,
+  "mean": -22.6,
+  "max": -4.2,
+  "size": 32017
+ },
+ "dreamwolf": {
+  "file": "sfx-dreamwolf.mp3",
+  "dur": 2.6,
+  "mean": -35.3,
+  "max": -15.9,
+  "size": 32017
+ },
+ "drunk": {
+  "file": "sfx-drunk.mp3",
+  "dur": 1.8,
+  "mean": -29.2,
+  "max": -11.4,
+  "size": 22300
+ },
+ "hunter": {
+  "file": "sfx-hunter.mp3",
+  "dur": 0.93,
+  "mean": -20.1,
+  "max": 0,
+  "size": 12234
+ },
+ "idiot": {
+  "file": "sfx-idiot.mp3",
+  "dur": 1.4,
+  "mean": -21.3,
+  "max": -1.4,
+  "size": 17598
+ },
+ "insomniac": {
+  "file": "sfx-insomniac.mp3",
+  "dur": 2.4,
+  "mean": -43.2,
+  "max": -16.2,
+  "size": 29510
+ },
+ "mason": {
+  "file": "sfx-mason.mp3",
+  "dur": 2.2,
+  "mean": -32.3,
+  "max": -22.1,
+  "size": 27315
+ },
+ "minion": {
+  "file": "sfx-minion.mp3",
+  "dur": 2.8,
+  "mean": -25.7,
+  "max": -11.6,
+  "size": 34525
+ },
+ "mysticwolf": {
+  "file": "sfx-mysticwolf.mp3",
+  "dur": 2.4,
+  "mean": -30.5,
+  "max": -15.8,
+  "size": 29510
+ },
+ "pi": {
+  "file": "sfx-pi.mp3",
+  "dur": 2,
+  "mean": -31.3,
+  "max": -2.8,
+  "size": 24808
+ },
+ "prince": {
+  "file": "sfx-prince.mp3",
+  "dur": 2.4,
+  "mean": -13.6,
+  "max": 0,
+  "size": 29510
+ },
+ "robber": {
+  "file": "sfx-robber.mp3",
+  "dur": 1.8,
+  "mean": -32.5,
+  "max": -3.9,
+  "size": 22300
+ },
+ "seer": {
+  "file": "sfx-seer.mp3",
+  "dur": 2.8,
+  "mean": -17.8,
+  "max": -0.4,
+  "size": 34525
+ },
+ "sentinel": {
+  "file": "sfx-sentinel.mp3",
+  "dur": 0.48,
+  "mean": -15.1,
+  "max": -0.3,
+  "size": 6626
+ },
+ "tanner": {
+  "file": "sfx-tanner.mp3",
+  "dur": 2.6,
+  "mean": -15.9,
+  "max": 0,
+  "size": 32017
+ },
+ "troublemaker": {
+  "file": "sfx-troublemaker.mp3",
+  "dur": 2,
+  "mean": -16.2,
+  "max": 0,
+  "size": 24808
+ },
+ "villager": {
+  "file": "sfx-villager.mp3",
+  "dur": 0.9,
+  "mean": -52.1,
+  "max": -26.2,
+  "size": 11642
+ },
+ "vote": {
+  "file": "sfx-vote.mp3",
+  "dur": 0.8,
+  "mean": -23.2,
+  "max": -5.4,
+  "size": 10388
+ },
+ "werewolf": {
+  "file": "sfx-werewolf.mp3",
+  "dur": 2.6,
+  "mean": -24.6,
+  "max": -14.8,
+  "size": 32017
+ },
+ "witch": {
+  "file": "sfx-witch.mp3",
+  "dur": 2.2,
+  "mean": -29.5,
+  "max": -12.5,
+  "size": 27315
+ }
+}

@@ -1,0 +1,1101 @@
+{
+ "meta": {
+  "title": "壹夜狼 · 角色台词配音脚本（v3）",
+  "version": "v4",
+  "note": "台词唯一真源 = audio-spec.json 的 title/sequence。v4：12 个有台词角色的 say 段改为 Qwen3-TTS-12Hz-1.7B-VoiceDesign（本机 CPU）按声线描述生成的 wav（voiceover/qwen/<lang>/<id>.wav），中英各 3 候选取 1；其余 9 个纯拟声角色与全部 sfx 段不变。v3(edge-tts) 存档 voiceover-spec.v3.json。"
+ },
+ "roles": [
+  {
+   "id": "villager",
+   "name": "村民",
+   "skip": false,
+   "tone": "裹被子、满足地哼一声、嘟囔一句好梦",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "hm_yes",
+      "dur": 0.85,
+      "gain": -2,
+      "desc": "真人满足的「唔——」"
+     },
+     {
+      "type": "say",
+      "text": "睡得真香。",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "困倦含糊、和「唔」同一声线",
+      "wav": "qwen/zh/villager.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "hm_yes",
+      "dur": 0.85,
+      "gain": -2,
+      "desc": "contented mmm"
+     },
+     {
+      "type": "say",
+      "text": "Sleeping so well…",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "cozy muffled murmur",
+      "wav": "qwen/en/villager.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "credit": "唔——睡得真香"
+  },
+  {
+   "id": "troublemaker",
+   "name": "捣蛋鬼",
+   "skip": true,
+   "tone": "跳过（现状已可接受）",
+   "sfxOnly": false,
+   "zh": {
+    "segments": []
+   },
+   "en": {
+    "segments": []
+   },
+   "credit": "嘿嘿嘿嘿嘿"
+  },
+  {
+   "id": "drunk",
+   "name": "酒鬼",
+   "skip": false,
+   "tone": "一声酒嗝，迷糊一句找牌",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "burp",
+      "dur": 0.56,
+      "gain": 0,
+      "desc": "一声酒嗝"
+     },
+     {
+      "type": "say",
+      "text": "我的牌呢？",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "醉醺醺、疑惑反问、尾音上扬",
+      "wav": "qwen/zh/drunk.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "burp",
+      "dur": 0.56,
+      "gain": 0,
+      "desc": "burp"
+     },
+     {
+      "type": "say",
+      "text": "Where's my card?",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "drunk, questioning, rising",
+      "wav": "qwen/en/drunk.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "credit": "嗝——我的牌呢"
+  },
+  {
+   "id": "werewolf",
+   "name": "狼人",
+   "skip": false,
+   "tone": "纯狼嚎，无人声",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "wolf_howl",
+      "dur": 1.5,
+      "gain": 0,
+      "desc": "长嚎"
+     },
+     {
+      "type": "sfx",
+      "id": "wolf_howl2",
+      "dur": 0.75,
+      "gain": -6,
+      "desc": "狼群应答"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "wolf_howl",
+      "dur": 1.5,
+      "gain": 0,
+      "desc": "howl"
+     },
+     {
+      "type": "sfx",
+      "id": "wolf_howl2",
+      "dur": 0.75,
+      "gain": -6,
+      "desc": "second howl"
+     }
+    ]
+   },
+   "credit": "嗷——呜！"
+  },
+  {
+   "id": "alphawolf",
+   "name": "狼人首领",
+   "skip": false,
+   "tone": "低吼落印，无人声",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "wolf_growl",
+      "dur": 0.9,
+      "gain": -1,
+      "desc": "低喉吼"
+     },
+     {
+      "type": "sfx",
+      "id": "wolf_howl2",
+      "dur": 1.0,
+      "gain": 2.0,
+      "desc": "比普通狼人更洪亮但更短的「嗷——呜！」"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "wolf_growl",
+      "dur": 0.9,
+      "gain": -1,
+      "desc": "低喉吼"
+     },
+     {
+      "type": "sfx",
+      "id": "wolf_howl2",
+      "dur": 1.0,
+      "gain": 2.0,
+      "desc": "比普通狼人更洪亮但更短的「嗷——呜！」"
+     }
+    ]
+   },
+   "credit": "低吼·落印"
+  },
+  {
+   "id": "mysticwolf",
+   "name": "神秘狼人",
+   "skip": false,
+   "tone": "嗅两下，压嗓一句",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "sniff",
+      "dur": 0.26,
+      "gain": -1,
+      "desc": "嗅 1"
+     },
+     {
+      "type": "sfx",
+      "id": "sniff",
+      "dur": 0.26,
+      "gain": -1,
+      "desc": "嗅 2"
+     },
+     {
+      "type": "sfx",
+      "id": "sniff",
+      "dur": 0.26,
+      "gain": -1,
+      "desc": "嗅 3"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_yes",
+      "dur": 0.95,
+      "gain": -2,
+      "desc": "很满意的鼻音「嗯——」"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "sniff",
+      "dur": 0.26,
+      "gain": -1,
+      "desc": "嗅 1"
+     },
+     {
+      "type": "sfx",
+      "id": "sniff",
+      "dur": 0.26,
+      "gain": -1,
+      "desc": "嗅 2"
+     },
+     {
+      "type": "sfx",
+      "id": "sniff",
+      "dur": 0.26,
+      "gain": -1,
+      "desc": "嗅 3"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_yes",
+      "dur": 0.95,
+      "gain": -2,
+      "desc": "很满意的鼻音「嗯——」"
+     }
+    ]
+   },
+   "credit": "嗅嗅——看穿你"
+  },
+  {
+   "id": "dreamwolf",
+   "name": "睡狼",
+   "skip": false,
+   "tone": "呼噜被打断，含糊一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "snore",
+      "dur": 1.0,
+      "gain": 0,
+      "desc": "一呼一吸的呼噜"
+     },
+     {
+      "type": "say",
+      "text": "别吵。",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "没睡醒、含糊不清、和呼噜同一声线",
+      "wav": "qwen/zh/dreamwolf.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "snore",
+      "dur": 1.0,
+      "gain": 0,
+      "desc": "snore"
+     },
+     {
+      "type": "say",
+      "text": "Quiet.",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "groggy, half-asleep mumble",
+      "wav": "qwen/en/dreamwolf.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "credit": "呼噜·别吵"
+  },
+  {
+   "id": "minion",
+   "name": "爪牙",
+   "skip": false,
+   "tone": "真人语气词：嘿 / 学狼 / 狗叫 / 傻笑",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "say",
+      "text": "老大要杀谁？",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "忠诚、轻声、急切请命",
+      "wav": "qwen/zh/minion.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "say",
+      "text": "Boss, who do we kill?",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "loyal, hushed, eager",
+      "wav": "qwen/en/minion.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "credit": "嗷…汪！"
+  },
+  {
+   "id": "mason",
+   "name": "守夜人",
+   "skip": false,
+   "tone": "真人语气词：两声不同的嗯（两个人）+ 击掌 + 短笑",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "pipi",
+      "dur": 0.45,
+      "gain": -3,
+      "desc": "两声短哨 pi-pi 引起注意"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_m",
+      "dur": 0.65,
+      "gain": -2,
+      "desc": "第一人：嗯！"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_f",
+      "dur": 0.9,
+      "gain": -2,
+      "desc": "第二人：嗯！（另一副嗓子）"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "pipi",
+      "dur": 0.45,
+      "gain": -3,
+      "desc": "两声短哨 pi-pi 引起注意"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_m",
+      "dur": 0.65,
+      "gain": -2,
+      "desc": "第一人：嗯！"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_f",
+      "dur": 0.9,
+      "gain": -2,
+      "desc": "第二人：嗯！（另一副嗓子）"
+     }
+    ]
+   },
+   "credit": "嗯！（两个人）"
+  },
+  {
+   "id": "seer",
+   "name": "预言家",
+   "skip": false,
+   "tone": "三下水晶叮 + 一声悠长的嗯 + 嗒",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "say",
+      "text": "请告诉我……",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "空灵女声、轻、慢",
+      "wav": "qwen/zh/seer.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "say",
+      "text": "Please, tell me…",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "ethereal, soft, slow",
+      "wav": "qwen/en/seer.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "credit": "叮、叮、叮（水晶）"
+  },
+  {
+   "id": "apprentice",
+   "name": "见习预言家",
+   "skip": false,
+   "tone": "一声咦、窃笑，压低念一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "say",
+      "text": "偷偷看一眼。",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "童声、压气、鬼祟",
+      "wav": "qwen/zh/apprentice.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "say",
+      "text": "Just a little peek.",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "child voice, sneaky whisper",
+      "wav": "qwen/en/apprentice.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "credit": "偷偷看一眼（嘻、嘻）"
+  },
+  {
+   "id": "pi",
+   "name": "研究员",
+   "skip": false,
+   "tone": "两声嗒、一声咦、再两声嗒（纯拟声）",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "pi_mix",
+      "dur": 2.4,
+      "gain": -1,
+      "desc": "激烈键盘敲击声 + 延迟 1 秒叠进电波嘀嘀嘀"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "pi_mix",
+      "dur": 2.4,
+      "gain": -1,
+      "desc": "激烈键盘敲击声 + 延迟 1 秒叠进电波嘀嘀嘀"
+     }
+    ]
+   },
+   "credit": "嗒、嗒……咦？"
+  },
+  {
+   "id": "robber",
+   "name": "强盗",
+   "skip": false,
+   "tone": "真人一声嘿，抢牌，得意念一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "say",
+      "text": "拿来吧你！",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "痞、明快、抢字当头",
+      "wav": "qwen/zh/robber.wav",
+      "instruct": "一个四十多岁粗犷野蛮的中年男人，嗓音低沉沙哑带着烟酒嗓，嗓门大而粗野，带着北方口音，凶横地吼出来，像动手抢东西一样蛮不讲理。",
+      "seed": 22
+     },
+     {
+      "type": "sfx",
+      "id": "card_swipe",
+      "dur": 0.42,
+      "gain": -3,
+      "desc": "牌被唰地抽走"
+     },
+     {
+      "type": "sfx",
+      "id": "laugh_m",
+      "dur": 0.5,
+      "gain": -5,
+      "desc": "得意一笑 哈哈"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "say",
+      "text": "Gimme that!",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "snappy, cheeky",
+      "wav": "qwen/en/robber.wav",
+      "instruct": "A rough, burly middle-aged man in his forties, deep gravelly smoker voice, loud, wild and bullying, growling the line like he is snatching something by force.",
+      "seed": 22
+     },
+     {
+      "type": "sfx",
+      "id": "card_swipe",
+      "dur": 0.42,
+      "gain": -3,
+      "desc": "card swipe"
+     },
+     {
+      "type": "sfx",
+      "id": "laugh_m",
+      "dur": 0.5,
+      "gain": -5,
+      "desc": "smug laugh"
+     }
+    ]
+   },
+   "credit": "嘿！拿来吧你"
+  },
+  {
+   "id": "witch",
+   "name": "女巫",
+   "skip": false,
+   "tone": "铜勺当、咕噜咕噜、短笑（纯拟声）",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "pot_clank",
+      "dur": 0.37,
+      "gain": -3,
+      "desc": "铜勺碰锅当"
+     },
+     {
+      "type": "sfx",
+      "id": "bubbling",
+      "dur": 1.15,
+      "gain": -2,
+      "desc": "咕噜咕噜咕噜"
+     },
+     {
+      "type": "sfx",
+      "id": "giggle",
+      "dur": 0.6,
+      "gain": -7,
+      "desc": "一声狡黠的嘿"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "pot_clank",
+      "dur": 0.37,
+      "gain": -3,
+      "desc": "clank"
+     },
+     {
+      "type": "sfx",
+      "id": "bubbling",
+      "dur": 1.15,
+      "gain": -2,
+      "desc": "bubbling"
+     },
+     {
+      "type": "sfx",
+      "id": "giggle",
+      "dur": 0.6,
+      "gain": -7,
+      "desc": "wicked giggle"
+     }
+    ]
+   },
+   "credit": "咕噜咕噜——当"
+  },
+  {
+   "id": "idiot",
+   "name": "傻瓜",
+   "skip": false,
+   "tone": "木牌倒一片，一声哎呀，慌乱念一句，弹珠滚地",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "say",
+      "text": "哎呀……全乱套了",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "先拉长「哎呀」再慌乱喊出",
+      "wav": "qwen/zh/idiot.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "say",
+      "text": "Oh no… everything's a mess!",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "wailed oh-no then panicky",
+      "wav": "qwen/en/idiot.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "credit": "哎呀——全乱套啦"
+  },
+  {
+   "id": "sentinel",
+   "name": "哨兵",
+   "skip": false,
+   "tone": "短哨、铁闩咔哒，短促念一句锁上",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "whistle",
+      "dur": 0.5,
+      "gain": -3,
+      "desc": "短促铜哨嘘！"
+     },
+     {
+      "type": "sfx",
+      "id": "latch",
+      "dur": 0.55,
+      "gain": -3,
+      "desc": "铁门闩咔哒扣住"
+     },
+     {
+      "type": "say",
+      "text": "锁上！",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "短促、命令口吻",
+      "wav": "qwen/zh/sentinel.wav",
+      "instruct": "一个粗粝低沉的成年男声，像站岗多年的老兵，气沉丹田，短促有力，命令口吻，斩钉截铁。",
+      "seed": 11
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "whistle",
+      "dur": 0.5,
+      "gain": -3,
+      "desc": "short whistle"
+     },
+     {
+      "type": "sfx",
+      "id": "latch",
+      "dur": 0.55,
+      "gain": -3,
+      "desc": "latch shut"
+     },
+     {
+      "type": "say",
+      "text": "Lock it!",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "clipped command",
+      "wav": "qwen/en/sentinel.wav",
+      "instruct": "A rough, deep adult male voice like a veteran guard, clipped and forceful, barking a firm command.",
+      "seed": 11
+     }
+    ]
+   },
+   "credit": "嘘——！锁上"
+  },
+  {
+   "id": "doppelganger",
+   "name": "变形幽灵",
+   "skip": false,
+   "tone": "玻璃磬、长吸走声音，轻念一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "he_zh",
+      "dur": 0.7,
+      "gain": -4,
+      "desc": "一声带气声的冷笑「呵」"
+     },
+     {
+      "type": "sfx",
+      "id": "whoosh",
+      "dur": 1.0,
+      "gain": -3,
+      "desc": "长吸气，声音被抽走"
+     },
+     {
+      "type": "say",
+      "text": "声音被吸走了……",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "轻、空、阴柔",
+      "wav": "qwen/zh/doppelganger.wav",
+      "instruct": "一个空灵阴柔的年轻女声，气声很重，轻飘飘的，声音发冷，慢悠悠地像从远处飘来，带着诡异的笑意。",
+      "seed": 33
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "he_en",
+      "dur": 0.7,
+      "gain": -4,
+      "desc": "breathy ghostly heh"
+     },
+     {
+      "type": "sfx",
+      "id": "whoosh",
+      "dur": 1.0,
+      "gain": -3,
+      "desc": "long inhale whoosh"
+     },
+     {
+      "type": "say",
+      "text": "Your voice… is mine now.",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "hollow, airy",
+      "wav": "qwen/en/doppelganger.wav",
+      "instruct": "An ethereal, soft young female voice, very breathy and hollow, drifting slowly as if from far away, with an eerie calm.",
+      "seed": 33
+     }
+    ]
+   },
+   "credit": "呼呼——声音被吸走"
+  },
+  {
+   "id": "insomniac",
+   "name": "失眠者",
+   "skip": false,
+   "tone": "一声长叹 + 一个哈欠（纯拟声）",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "door_creak",
+      "dur": 0.72,
+      "gain": -4,
+      "desc": "老木门开门的「吱呀」声"
+     },
+     {
+      "type": "sfx",
+      "id": "yawn",
+      "dur": 1.45,
+      "gain": -1,
+      "desc": "一个大哈欠「哈——啊——」"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "door_creak",
+      "dur": 0.72,
+      "gain": -4,
+      "desc": "老木门开门的「吱呀」声"
+     },
+     {
+      "type": "sfx",
+      "id": "yawn",
+      "dur": 1.45,
+      "gain": -1,
+      "desc": "一个大哈欠「哈——啊——」"
+     }
+    ]
+   },
+   "credit": "哈——啊——（打哈欠）"
+  },
+  {
+   "id": "hunter",
+   "name": "猎人",
+   "skip": false,
+   "tone": "两声上膛咔哒，一声嗯哼，枪管轻磕（纯拟声）",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "shotgun",
+      "dur": 0.55,
+      "gain": -1,
+      "desc": "清晰的霰弹枪上膛"
+     },
+     {
+      "type": "say",
+      "text": "有胆子就来",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "粗野蛮横、挑衅甩出",
+      "wav": "qwen/zh/hunter.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "shotgun",
+      "dur": 0.55,
+      "gain": -1,
+      "desc": "clear shotgun rack"
+     },
+     {
+      "type": "say",
+      "text": "Come and get me.",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "rough, bullying challenge",
+      "wav": "qwen/en/hunter.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "credit": "咔哒——（上膛）"
+  },
+  {
+   "id": "cursed",
+   "name": "受诅咒者",
+   "skip": false,
+   "tone": "倒吸气、护身符叮铃，发着抖念一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "gasp",
+      "dur": 0.45,
+      "gain": -3,
+      "desc": "低沉急促地倒吸一口气"
+     },
+     {
+      "type": "say",
+      "text": "别看我……",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "压低、发颤、越说越小声",
+      "wav": "qwen/zh/cursed.wav",
+      "instruct": "一个二十来岁的年轻男人，压低嗓子，声音发抖，越说越小声，带着恐惧、心虚和哀求。",
+      "seed": 11
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "gasp",
+      "dur": 0.45,
+      "gain": -3,
+      "desc": "low sharp gasp"
+     },
+     {
+      "type": "say",
+      "text": "Don't look at me…",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "trembling, hushed",
+      "wav": "qwen/en/cursed.wav",
+      "instruct": "A young man in his twenties, hushed and trembling, voice shrinking to a fearful whisper, anxious and pleading.",
+      "seed": 11
+     }
+    ]
+   },
+   "credit": "别看我…（发抖）"
+  },
+  {
+   "id": "prince",
+   "name": "王子",
+   "skip": false,
+   "tone": "高脚杯一碰，一声嗯哼，端着念一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "say",
+      "text": "哼——王冠不会掉。",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "老钱公子：先轻蔑一哼再从容宣示",
+      "wav": "qwen/zh/prince.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "say",
+      "text": "Hmph— the crown stays on.",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "old-money haughty hmph then poised line",
+      "wav": "qwen/en/prince.wav",
+      "instruct": "",
+      "seed": 0
+     }
+    ]
+   },
+   "credit": "哼（王冠不会掉）"
+  },
+  {
+   "id": "tanner",
+   "name": "厌世者",
+   "skip": false,
+   "tone": "一声呃，拖着哭腔念一句，拍地，再哼一声",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "clown_laugh",
+      "dur": 1.25,
+      "gain": -2,
+      "desc": "小丑的狂笑声"
+     },
+     {
+      "type": "say",
+      "text": "有本事投我！",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "挑衅叫嚣、拍地起哄",
+      "wav": "qwen/zh/tanner.wav",
+      "instruct": "一个三十多岁、痞气十足的狂放男人，嗓子沙哑粗粝，挑衅感拉满，带着嘲弄的讥笑和叫嚣，像站在桌子上拍着胸口朝全场喊话：来啊，有本事就投我！嚣张、唯恐天下不乱，嗓门大、语速快、尾音上扬带笑。",
+      "seed": 11
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "clown_laugh",
+      "dur": 1.25,
+      "gain": -2,
+      "desc": "clown laugh"
+     },
+     {
+      "type": "say",
+      "text": "Go on, vote me out!",
+      "voice": "qwen3-tts-1.7b-voicedesign",
+      "rate": "",
+      "pitch": "",
+      "fx": "",
+      "note": "mocking, defiant taunt",
+      "wav": "qwen/en/tanner.wav",
+      "instruct": "A reckless, scruffy man in his thirties with a loud raspy voice, mocking and defiant, taunting the whole crowd to dare vote him out, cocky, gleeful and wild, almost laughing in their faces.",
+      "seed": 11
+     }
+    ]
+   },
+   "credit": "有本事投我！（原 audio-spec：呃——（求你们投我））"
+  }
+ ]
+}

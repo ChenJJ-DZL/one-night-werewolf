@@ -1,0 +1,143 @@
+<view class="wrap">
+  <view class="brand">
+    <image class="brand-icon" src="/assets/art/villager.webp" mode="aspectFill" />
+    <view class="brand-txt">
+      <text class="brand-title">壹夜狼</text>
+      <text class="brand-sub">拜甘教 · 月蚀议会</text>
+    </view>
+  </view>
+
+  <view class="seg">
+    <view class="seg-item {{mode === 'narration' ? 'on' : ''}}" data-mode="narration" bindtap="onMode">播报版</view>
+    <view class="seg-item {{mode === 'full' ? 'on' : ''}}" data-mode="full" bindtap="onMode">完整版</view>
+  </view>
+
+  <view class="card">
+    <view class="card-head">
+      <text class="card-title">玩家人数</text>
+      <text class="card-note">{{players}} 人</text>
+    </view>
+    <view class="chips">
+      <view wx:for="{{[3,4,5,6,7,8,9,10]}}" wx:key="*this"
+            class="chip {{players === item ? 'on' : ''}}" data-n="{{item}}" bindtap="onPlayers">{{item}}</view>
+    </view>
+    <view class="micro">含自己。身份牌张数 = 人数 + 3，多出的 3 张扣在桌面中央。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-head">
+      <text class="card-title">官方预设</text>
+      <text class="card-note">{{presetId === 'custom' ? '自定义' : '已套用'}}</text>
+    </view>
+    <view class="chips">
+      <view wx:for="{{presets}}" wx:key="id"
+            class="chip preset {{item.active ? 'on' : ''}}" data-id="{{item.id}}" bindtap="onPreset">{{item.label}}</view>
+    </view>
+  </view>
+
+  <view class="deck">
+    <view class="deck-bar">
+      <view class="deck-fill {{deckOk ? 'ok' : 'warn'}}" style="width: {{need > 0 ? (total / need * 100) : 0}}%"></view>
+    </view>
+    <view class="deck-row">
+      <text class="deck-label">牌堆校验</text>
+      <text class="deck-text {{deckOk ? 'ok' : 'warn'}}">{{deckText}}</text>
+    </view>
+  </view>
+
+  <view class="card" wx:for="{{groups}}" wx:key="key" wx:for-item="grp">
+    <view class="card-head">
+      <text class="card-title">{{grp.label}}</text>
+      <text class="card-note">{{grp.subtotal}} 张</text>
+    </view>
+    <view class="role-row" wx:for="{{grp.rows}}" wx:key="id" wx:for-item="r">
+      <image class="role-img faction-{{r.faction}}" src="/assets/art/{{r.id}}.webp" mode="aspectFill" />
+      <view class="role-main">
+        <view class="role-name">
+          <text class="role-zh">{{r.zh}}</text>
+          <text class="role-en">{{r.en}}</text>
+        </view>
+        <text class="role-hint">上限 {{r.max}} 张 · {{r.hint}}</text>
+      </view>
+      <view class="qty">
+        <view class="qty-btn {{r.qty <= 0 ? 'off' : ''}}" data-id="{{r.id}}" data-delta="-1" bindtap="onQty">−</view>
+        <text class="qty-num {{r.qty > 0 ? 'has' : ''}}">{{r.qty}}</text>
+        <view class="qty-btn {{r.qty >= r.max ? 'off' : ''}}" data-id="{{r.id}}" data-delta="1" bindtap="onQty">+</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-head" bindtap="onToggleAdv">
+      <text class="card-title">进阶设置</text>
+      <text class="card-note">{{showAdv ? '收起 ▴' : '展开 ▾'}}</text>
+    </view>
+
+    <view wx:if="{{showAdv}}">
+      <view class="adv-head">
+        <text class="adv-label">播报音色</text>
+        <view class="adv-reset" bindtap="onVoiceReset">用默认</view>
+      </view>
+      <view class="voice-grid">
+        <view wx:for="{{voices}}" wx:key="id"
+              class="voice {{item.active ? 'on' : ''}}" data-id="{{item.id}}" bindtap="onVoice">
+          <view class="voice-top">
+            <text class="voice-name">{{item.name}}</text>
+            <text wx:if="{{item.def}}" class="voice-def">默认</text>
+          </view>
+          <text class="voice-note">{{item.note}}</text>
+        </view>
+      </view>
+      <view class="voice-state">{{voiceState}}</view>
+
+      <view class="adv-row">
+        <text class="adv-label">语速</text>
+        <slider min="80" max="130" value="{{settings.rate * 100}}" activeColor="#c9a663" backgroundColor="#33263f" block-size="18" bindchange="onRate" />
+        <text class="adv-val">{{rateText}}</text>
+      </view>
+      <view class="adv-row">
+        <text class="adv-label">每幕停留</text>
+        <slider min="3" max="10" value="{{settings.paceSec}}" activeColor="#c9a663" backgroundColor="#33263f" block-size="18" bindchange="onPace" />
+        <text class="adv-val">{{paceText}}</text>
+      </view>
+      <view class="adv-row">
+        <text class="adv-label">人声</text>
+        <slider min="0" max="100" value="{{volumes.voice}}" activeColor="#c9a663" backgroundColor="#33263f" block-size="18" bindchange="onVolVoice" />
+        <text class="adv-val">{{volumes.voice}}%</text>
+      </view>
+      <view class="adv-row">
+        <text class="adv-label">音效</text>
+        <slider min="0" max="100" value="{{volumes.sfx}}" activeColor="#c9a663" backgroundColor="#33263f" block-size="18" bindchange="onVolSfx" />
+        <text class="adv-val">{{volumes.sfx}}%</text>
+      </view>
+      <view class="adv-head" style="margin-top:18rpx">
+        <text class="adv-label">白噪音场景</text>
+        <text class="card-note">点一个试听</text>
+      </view>
+      <view class="chips">
+        <view wx:for="{{scenes}}" wx:key="id"
+              class="chip preset {{item.active ? 'on' : ''}}" data-id="{{item.id}}" bindtap="onScene">{{item.label}}</view>
+      </view>
+
+      <view class="adv-row">
+        <text class="adv-label">白噪音</text>
+        <slider min="0" max="100" value="{{volumes.amb}}" activeColor="#c9a663" backgroundColor="#33263f" block-size="18" bindchange="onVolAmb" />
+        <text class="adv-val">{{volumes.amb}}%</text>
+      </view>
+      <view class="adv-row">
+        <text class="adv-label">环境强度</text>
+        <slider min="0" max="100" value="{{volumes.env}}" activeColor="#c9a663" backgroundColor="#33263f" block-size="18" bindchange="onEnv" />
+        <text class="adv-val">{{volumes.env}}%</text>
+      </view>
+      <view class="adv-row">
+        <text class="adv-label">独狼可看底牌</text>
+        <switch checked="{{settings.loneWolf}}" color="#c9a663" bindchange="onLone" />
+        <text class="adv-val"></text>
+      </view>
+    </view>
+  </view>
+
+  <view class="cta">
+    <button class="btn-primary {{canDeal ? '' : 'off'}}" bindtap="onDeal">发牌 · 天黑</button>
+  </view>
+</view>
