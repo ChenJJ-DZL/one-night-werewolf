@@ -1,0 +1,7 @@
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/mysticwolf_en/00_sfx.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/mysticwolf_en/gap1.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/mysticwolf_en/01_sfx.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/mysticwolf_en/gap2.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/mysticwolf_en/02_sfx.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/mysticwolf_en/gap3.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/mysticwolf_en/03_sfx.wav'

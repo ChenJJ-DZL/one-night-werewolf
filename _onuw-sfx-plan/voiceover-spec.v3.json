@@ -1,0 +1,1415 @@
+{
+ "meta": {
+  "title": "壹夜狼 · 角色台词配音脚本（v3）",
+  "version": "v3",
+  "note": "语气词/拟声词一律用真人录音拟音（hm_yes/hm_f/hm_m/hm_think/huh/hey/ahh/ugh/hmph/laugh_m/giggle/gasp 等）或环境音效；TTS 只念台词实词；去掉全部变声滤镜，语速回自然区。"
+ },
+ "roles": [
+  {
+   "id": "villager",
+   "name": "村民",
+   "skip": false,
+   "tone": "裹被子、满足地哼一声、嘟囔一句好梦",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "blanket",
+      "dur": 0.5,
+      "gain": -9,
+      "desc": "被子一裹"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_yes",
+      "dur": 0.85,
+      "gain": -2,
+      "desc": "真人满足的「唔——」"
+     },
+     {
+      "type": "say",
+      "text": "睡得真香。",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-6%",
+      "pitch": "-2Hz",
+      "fx": "",
+      "note": "满足、含糊、嘟囔"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "blanket",
+      "dur": 0.5,
+      "gain": -9,
+      "desc": "blanket"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_yes",
+      "dur": 0.85,
+      "gain": -2,
+      "desc": "contented mmm"
+     },
+     {
+      "type": "say",
+      "text": "Sleeping so well…",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-6%",
+      "pitch": "-2Hz",
+      "fx": "",
+      "note": "cozy murmur"
+     }
+    ]
+   },
+   "credit": "唔——睡得真香"
+  },
+  {
+   "id": "troublemaker",
+   "name": "捣蛋鬼",
+   "skip": true,
+   "tone": "跳过（现状已可接受）",
+   "sfxOnly": false,
+   "zh": {
+    "segments": []
+   },
+   "en": {
+    "segments": []
+   },
+   "credit": "嘿嘿嘿嘿嘿"
+  },
+  {
+   "id": "drunk",
+   "name": "酒鬼",
+   "skip": false,
+   "tone": "一声酒嗝，迷糊一句找牌",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "burp",
+      "dur": 0.56,
+      "gain": 0,
+      "desc": "一声酒嗝"
+     },
+     {
+      "type": "say",
+      "text": "我的牌呢？",
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "-8%",
+      "pitch": "-6Hz",
+      "fx": "",
+      "note": "醉醺醺、含糊、拖长"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "burp",
+      "dur": 0.56,
+      "gain": 0,
+      "desc": "burp"
+     },
+     {
+      "type": "say",
+      "text": "Where's my card?",
+      "voice": "en-US-RogerNeural",
+      "rate": "-10%",
+      "pitch": "-6Hz",
+      "fx": "",
+      "note": "tipsy, dazed"
+     }
+    ]
+   },
+   "credit": "嗝——我的牌呢"
+  },
+  {
+   "id": "werewolf",
+   "name": "狼人",
+   "skip": false,
+   "tone": "纯狼嚎，无人声",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "wolf_howl",
+      "dur": 1.5,
+      "gain": 0,
+      "desc": "长嚎"
+     },
+     {
+      "type": "sfx",
+      "id": "wolf_howl2",
+      "dur": 0.75,
+      "gain": -6,
+      "desc": "狼群应答"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "wolf_howl",
+      "dur": 1.5,
+      "gain": 0,
+      "desc": "howl"
+     },
+     {
+      "type": "sfx",
+      "id": "wolf_howl2",
+      "dur": 0.75,
+      "gain": -6,
+      "desc": "second howl"
+     }
+    ]
+   },
+   "credit": "嗷——呜！"
+  },
+  {
+   "id": "alphawolf",
+   "name": "狼人首领",
+   "skip": false,
+   "tone": "低吼落印，无人声",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "wolf_growl",
+      "dur": 1.3,
+      "gain": -1,
+      "desc": "低喉吼"
+     },
+     {
+      "type": "sfx",
+      "id": "stamp",
+      "dur": 0.36,
+      "gain": -2,
+      "desc": "落印咔"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "wolf_growl",
+      "dur": 1.3,
+      "gain": -1,
+      "desc": "low growl"
+     },
+     {
+      "type": "sfx",
+      "id": "stamp",
+      "dur": 0.36,
+      "gain": -2,
+      "desc": "seal stamp"
+     }
+    ]
+   },
+   "credit": "低吼·落印"
+  },
+  {
+   "id": "mysticwolf",
+   "name": "神秘狼人",
+   "skip": false,
+   "tone": "嗅两下，压嗓一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "sniff",
+      "dur": 0.45,
+      "gain": -2,
+      "desc": "鼻息两下"
+     },
+     {
+      "type": "sfx",
+      "id": "wolf_growl",
+      "dur": 0.42,
+      "gain": -10,
+      "desc": "半嗓低呜"
+     },
+     {
+      "type": "say",
+      "text": "看穿你了。",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-6%",
+      "pitch": "-3Hz",
+      "fx": "",
+      "note": "压低嗓、慢、笃定"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "sniff",
+      "dur": 0.45,
+      "gain": -2,
+      "desc": "two sniffs"
+     },
+     {
+      "type": "sfx",
+      "id": "wolf_growl",
+      "dur": 0.42,
+      "gain": -10,
+      "desc": "low half growl"
+     },
+     {
+      "type": "say",
+      "text": "I see through you.",
+      "voice": "en-GB-OliverNeural",
+      "rate": "-6%",
+      "pitch": "-3Hz",
+      "fx": "",
+      "note": "low and knowing"
+     }
+    ]
+   },
+   "credit": "嗅嗅——看穿你"
+  },
+  {
+   "id": "dreamwolf",
+   "name": "睡狼",
+   "skip": false,
+   "tone": "呼噜被打断，含糊一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "snore",
+      "dur": 1.0,
+      "gain": 0,
+      "desc": "一呼一吸"
+     },
+     {
+      "type": "say",
+      "text": "别吵。",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-10%",
+      "pitch": "-6Hz",
+      "fx": "",
+      "note": "半睡、鼻音、不耐烦"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "snore",
+      "dur": 1.0,
+      "gain": 0,
+      "desc": "snore"
+     },
+     {
+      "type": "say",
+      "text": "Quiet.",
+      "voice": "en-US-BrianMultilingualNeural",
+      "rate": "-10%",
+      "pitch": "-6Hz",
+      "fx": "",
+      "note": "sleepy grumble"
+     }
+    ]
+   },
+   "credit": "呼噜·别吵"
+  },
+  {
+   "id": "minion",
+   "name": "爪牙",
+   "skip": false,
+   "tone": "真人语气词：嘿 / 学狼 / 狗叫 / 傻笑",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "hey",
+      "dur": 0.36,
+      "gain": -3,
+      "desc": "谄媚一声嘿"
+     },
+     {
+      "type": "sfx",
+      "id": "wolf_growl",
+      "dur": 0.45,
+      "gain": -6,
+      "desc": "学狼学歪"
+     },
+     {
+      "type": "sfx",
+      "id": "dog_bark",
+      "dur": 0.22,
+      "gain": -2,
+      "desc": "破成小狗汪"
+     },
+     {
+      "type": "sfx",
+      "id": "laugh_m",
+      "dur": 0.55,
+      "gain": -5,
+      "desc": "心虚两声笑"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "hey",
+      "dur": 0.36,
+      "gain": -3,
+      "desc": "hey"
+     },
+     {
+      "type": "sfx",
+      "id": "wolf_growl",
+      "dur": 0.45,
+      "gain": -6,
+      "desc": "off-key growl"
+     },
+     {
+      "type": "sfx",
+      "id": "dog_bark",
+      "dur": 0.22,
+      "gain": -2,
+      "desc": "tiny bark"
+     },
+     {
+      "type": "sfx",
+      "id": "laugh_m",
+      "dur": 0.55,
+      "gain": -5,
+      "desc": "nervous chuckle"
+     }
+    ]
+   },
+   "credit": "嗷…汪！"
+  },
+  {
+   "id": "mason",
+   "name": "守夜人",
+   "skip": false,
+   "tone": "真人语气词：两声不同的嗯（两个人）+ 击掌 + 短笑",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "jingle",
+      "dur": 0.4,
+      "gain": -8,
+      "desc": "提灯铁环轻响"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_m",
+      "dur": 0.65,
+      "gain": -2,
+      "desc": "第一人：嗯！"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_f",
+      "dur": 0.9,
+      "gain": -2,
+      "desc": "第二人：嗯！（不同音色）"
+     },
+     {
+      "type": "sfx",
+      "id": "clap",
+      "dur": 0.3,
+      "gain": -3,
+      "desc": "击掌"
+     },
+     {
+      "type": "sfx",
+      "id": "laugh_m",
+      "dur": 0.55,
+      "gain": -6,
+      "desc": "两声短笑"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "jingle",
+      "dur": 0.4,
+      "gain": -8,
+      "desc": "lantern ring"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_m",
+      "dur": 0.65,
+      "gain": -2,
+      "desc": "first mm!"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_f",
+      "dur": 0.9,
+      "gain": -2,
+      "desc": "second mm! lower timbre"
+     },
+     {
+      "type": "sfx",
+      "id": "clap",
+      "dur": 0.3,
+      "gain": -3,
+      "desc": "clap"
+     },
+     {
+      "type": "sfx",
+      "id": "laugh_m",
+      "dur": 0.55,
+      "gain": -6,
+      "desc": "short laugh"
+     }
+    ]
+   },
+   "credit": "嗯！（两个人）"
+  },
+  {
+   "id": "seer",
+   "name": "预言家",
+   "skip": false,
+   "tone": "三下水晶叮 + 一声悠长的嗯 + 嗒",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "ding",
+      "dur": 0.25,
+      "gain": -4,
+      "desc": "叮"
+     },
+     {
+      "type": "sfx",
+      "id": "ding",
+      "dur": 0.25,
+      "gain": -4,
+      "desc": "叮"
+     },
+     {
+      "type": "sfx",
+      "id": "ding",
+      "dur": 0.3,
+      "gain": -3,
+      "desc": "叮"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_think",
+      "dur": 0.95,
+      "gain": -2,
+      "desc": "一声悠长的嗯"
+     },
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.15,
+      "gain": -9,
+      "desc": "嗒"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "ding",
+      "dur": 0.25,
+      "gain": -4,
+      "desc": "ding"
+     },
+     {
+      "type": "sfx",
+      "id": "ding",
+      "dur": 0.25,
+      "gain": -4,
+      "desc": "ding"
+     },
+     {
+      "type": "sfx",
+      "id": "ding",
+      "dur": 0.3,
+      "gain": -3,
+      "desc": "ding"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_think",
+      "dur": 0.95,
+      "gain": -2,
+      "desc": "long mmm"
+     },
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.15,
+      "gain": -9,
+      "desc": "tick"
+     }
+    ]
+   },
+   "credit": "叮、叮、叮（水晶）"
+  },
+  {
+   "id": "apprentice",
+   "name": "见习预言家",
+   "skip": false,
+   "tone": "一声咦、窃笑，压低念一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "huh",
+      "dur": 0.36,
+      "gain": -2,
+      "desc": "一声咦？"
+     },
+     {
+      "type": "sfx",
+      "id": "giggle",
+      "dur": 0.75,
+      "gain": -3,
+      "desc": "两声嘻、嘻"
+     },
+     {
+      "type": "say",
+      "text": "偷偷看一眼。",
+      "voice": "zh-CN-XiaoyiNeural",
+      "rate": "-2%",
+      "pitch": "+4Hz",
+      "fx": "",
+      "note": "压着气、偷偷摸摸、心虚"
+     },
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.15,
+      "gain": -10,
+      "desc": "嗒"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "huh",
+      "dur": 0.36,
+      "gain": -2,
+      "desc": "huh?"
+     },
+     {
+      "type": "sfx",
+      "id": "giggle",
+      "dur": 0.75,
+      "gain": -3,
+      "desc": "two giggles"
+     },
+     {
+      "type": "say",
+      "text": "Just a little peek.",
+      "voice": "en-US-AnaNeural",
+      "rate": "-2%",
+      "pitch": "+4Hz",
+      "fx": "",
+      "note": "hushed, sneaky"
+     },
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.15,
+      "gain": -10,
+      "desc": "tick"
+     }
+    ]
+   },
+   "credit": "偷偷看一眼（嘻、嘻）"
+  },
+  {
+   "id": "pi",
+   "name": "研究员",
+   "skip": false,
+   "tone": "两声嗒、一声咦、再两声嗒（纯拟声）",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.2,
+      "gain": -4,
+      "desc": "嗒"
+     },
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.2,
+      "gain": -3,
+      "desc": "嗒"
+     },
+     {
+      "type": "sfx",
+      "id": "huh",
+      "dur": 0.36,
+      "gain": -2,
+      "desc": "咦？"
+     },
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.2,
+      "gain": -4,
+      "desc": "嗒"
+     },
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.15,
+      "gain": -9,
+      "desc": "轻点"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.2,
+      "gain": -4,
+      "desc": "tick"
+     },
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.2,
+      "gain": -3,
+      "desc": "tick"
+     },
+     {
+      "type": "sfx",
+      "id": "huh",
+      "dur": 0.36,
+      "gain": -2,
+      "desc": "huh?"
+     },
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.2,
+      "gain": -4,
+      "desc": "tick"
+     },
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.15,
+      "gain": -9,
+      "desc": "light tick"
+     }
+    ]
+   },
+   "credit": "嗒、嗒……咦？"
+  },
+  {
+   "id": "robber",
+   "name": "强盗",
+   "skip": false,
+   "tone": "真人一声嘿，抢牌，得意念一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "hey",
+      "dur": 0.36,
+      "gain": -2,
+      "desc": "一声嘿！"
+     },
+     {
+      "type": "say",
+      "text": "拿来吧你！",
+      "voice": "zh-CN-liaoning-XiaobeiNeural",
+      "rate": "+6%",
+      "pitch": "+3Hz",
+      "fx": "",
+      "note": "痞、明快、抢字当头"
+     },
+     {
+      "type": "sfx",
+      "id": "card_swipe",
+      "dur": 0.42,
+      "gain": -3,
+      "desc": "牌被唰地抽走"
+     },
+     {
+      "type": "sfx",
+      "id": "laugh_m",
+      "dur": 0.5,
+      "gain": -5,
+      "desc": "得意一笑"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "hey",
+      "dur": 0.36,
+      "gain": -2,
+      "desc": "hey!"
+     },
+     {
+      "type": "say",
+      "text": "Gimme that!",
+      "voice": "en-AU-NatashaNeural",
+      "rate": "+6%",
+      "pitch": "+3Hz",
+      "fx": "",
+      "note": "snappy, cheeky"
+     },
+     {
+      "type": "sfx",
+      "id": "card_swipe",
+      "dur": 0.42,
+      "gain": -3,
+      "desc": "card swipe"
+     },
+     {
+      "type": "sfx",
+      "id": "laugh_m",
+      "dur": 0.5,
+      "gain": -5,
+      "desc": "smug laugh"
+     }
+    ]
+   },
+   "credit": "嘿！拿来吧你"
+  },
+  {
+   "id": "witch",
+   "name": "女巫",
+   "skip": false,
+   "tone": "铜勺当、咕噜咕噜、短笑（纯拟声）",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "pot_clank",
+      "dur": 0.37,
+      "gain": -3,
+      "desc": "铜勺碰锅当"
+     },
+     {
+      "type": "sfx",
+      "id": "bubbling",
+      "dur": 1.15,
+      "gain": -2,
+      "desc": "咕噜咕噜咕噜"
+     },
+     {
+      "type": "sfx",
+      "id": "giggle",
+      "dur": 0.6,
+      "gain": -7,
+      "desc": "一声狡黠的嘿"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "pot_clank",
+      "dur": 0.37,
+      "gain": -3,
+      "desc": "clank"
+     },
+     {
+      "type": "sfx",
+      "id": "bubbling",
+      "dur": 1.15,
+      "gain": -2,
+      "desc": "bubbling"
+     },
+     {
+      "type": "sfx",
+      "id": "giggle",
+      "dur": 0.6,
+      "gain": -7,
+      "desc": "wicked giggle"
+     }
+    ]
+   },
+   "credit": "咕噜咕噜——当"
+  },
+  {
+   "id": "idiot",
+   "name": "傻瓜",
+   "skip": false,
+   "tone": "木牌倒一片，一声哎呀，慌乱念一句，弹珠滚地",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "wood_tiles",
+      "dur": 0.8,
+      "gain": -5,
+      "desc": "木牌哗啦倒"
+     },
+     {
+      "type": "sfx",
+      "id": "ahh",
+      "dur": 0.55,
+      "gain": -2,
+      "desc": "一声哎呀——！"
+     },
+     {
+      "type": "say",
+      "text": "全乱套啦！！",
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "+6%",
+      "pitch": "+4Hz",
+      "fx": "",
+      "note": "慌乱、嗓门大、方寸大乱"
+     },
+     {
+      "type": "sfx",
+      "id": "marbles",
+      "dur": 0.8,
+      "gain": -7,
+      "desc": "弹珠滚地"
+     },
+     {
+      "type": "sfx",
+      "id": "laugh_m",
+      "dur": 0.5,
+      "gain": -6,
+      "desc": "傻笑"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "wood_tiles",
+      "dur": 0.8,
+      "gain": -5,
+      "desc": "wooden tiles"
+     },
+     {
+      "type": "sfx",
+      "id": "ahh",
+      "dur": 0.55,
+      "gain": -2,
+      "desc": "oh no—!"
+     },
+     {
+      "type": "say",
+      "text": "Everything's a mess!!",
+      "voice": "en-US-BrianNeural",
+      "rate": "+6%",
+      "pitch": "+4Hz",
+      "fx": "",
+      "note": "panicked, loud"
+     },
+     {
+      "type": "sfx",
+      "id": "marbles",
+      "dur": 0.8,
+      "gain": -7,
+      "desc": "marbles rolling"
+     },
+     {
+      "type": "sfx",
+      "id": "laugh_m",
+      "dur": 0.5,
+      "gain": -6,
+      "desc": "goofy laugh"
+     }
+    ]
+   },
+   "credit": "哎呀——全乱套啦"
+  },
+  {
+   "id": "sentinel",
+   "name": "哨兵",
+   "skip": false,
+   "tone": "短哨、铁闩咔哒，短促念一句锁上",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "whistle",
+      "dur": 0.5,
+      "gain": -3,
+      "desc": "短促铜哨嘘！"
+     },
+     {
+      "type": "sfx",
+      "id": "latch",
+      "dur": 0.55,
+      "gain": -3,
+      "desc": "铁门闩咔哒扣住"
+     },
+     {
+      "type": "say",
+      "text": "锁上！",
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "-2%",
+      "pitch": "-2Hz",
+      "fx": "",
+      "note": "短促、命令口吻"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "whistle",
+      "dur": 0.5,
+      "gain": -3,
+      "desc": "short whistle"
+     },
+     {
+      "type": "sfx",
+      "id": "latch",
+      "dur": 0.55,
+      "gain": -3,
+      "desc": "latch shut"
+     },
+     {
+      "type": "say",
+      "text": "Lock it!",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-2%",
+      "pitch": "-2Hz",
+      "fx": "",
+      "note": "clipped command"
+     }
+    ]
+   },
+   "credit": "嘘——！锁上"
+  },
+  {
+   "id": "doppelganger",
+   "name": "变形幽灵",
+   "skip": false,
+   "tone": "玻璃磬、长吸走声音，轻念一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "ding",
+      "dur": 0.3,
+      "gain": -5,
+      "desc": "玻璃磬轻鸣"
+     },
+     {
+      "type": "sfx",
+      "id": "whoosh",
+      "dur": 0.9,
+      "gain": -3,
+      "desc": "长吸气，声音被抽走"
+     },
+     {
+      "type": "say",
+      "text": "声音被吸走了……",
+      "voice": "zh-TW-HsiaoYuNeural",
+      "rate": "-6%",
+      "pitch": "-4Hz",
+      "fx": "",
+      "note": "轻、空、阴柔"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "ding",
+      "dur": 0.3,
+      "gain": -5,
+      "desc": "glass chime"
+     },
+     {
+      "type": "sfx",
+      "id": "whoosh",
+      "dur": 0.9,
+      "gain": -3,
+      "desc": "long inhale"
+     },
+     {
+      "type": "say",
+      "text": "Your voice… is mine now.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "-6%",
+      "pitch": "-4Hz",
+      "fx": "",
+      "note": "hollow, airy"
+     }
+    ]
+   },
+   "credit": "呼呼——声音被吸走"
+  },
+  {
+   "id": "insomniac",
+   "name": "失眠者",
+   "skip": false,
+   "tone": "一声长叹 + 一个哈欠（纯拟声）",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "ahh",
+      "dur": 0.75,
+      "gain": -3,
+      "desc": "一声长叹唉——"
+     },
+     {
+      "type": "sfx",
+      "id": "yawn",
+      "dur": 1.45,
+      "gain": -1,
+      "desc": "一个大哈欠"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "ahh",
+      "dur": 0.75,
+      "gain": -3,
+      "desc": "long sigh"
+     },
+     {
+      "type": "sfx",
+      "id": "yawn",
+      "dur": 1.45,
+      "gain": -1,
+      "desc": "big yawn"
+     }
+    ]
+   },
+   "credit": "哈——啊——（打哈欠）"
+  },
+  {
+   "id": "hunter",
+   "name": "猎人",
+   "skip": false,
+   "tone": "两声上膛咔哒，一声嗯哼，枪管轻磕（纯拟声）",
+   "sfxOnly": true,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "gun_cock",
+      "dur": 0.29,
+      "gain": -3,
+      "desc": "第一声咔"
+     },
+     {
+      "type": "sfx",
+      "id": "gun_cock",
+      "dur": 0.29,
+      "gain": -2,
+      "desc": "第二声咔哒"
+     },
+     {
+      "type": "sfx",
+      "id": "hmph",
+      "dur": 0.42,
+      "gain": -2,
+      "desc": "一声闷哼"
+     },
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.15,
+      "gain": -9,
+      "desc": "枪管轻磕"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "gun_cock",
+      "dur": 0.29,
+      "gain": -3,
+      "desc": "cock"
+     },
+     {
+      "type": "sfx",
+      "id": "gun_cock",
+      "dur": 0.29,
+      "gain": -2,
+      "desc": "cock again"
+     },
+     {
+      "type": "sfx",
+      "id": "hmph",
+      "dur": 0.42,
+      "gain": -2,
+      "desc": "dry hmph"
+     },
+     {
+      "type": "sfx",
+      "id": "click",
+      "dur": 0.15,
+      "gain": -9,
+      "desc": "tap"
+     }
+    ]
+   },
+   "credit": "咔哒——（上膛）"
+  },
+  {
+   "id": "cursed",
+   "name": "受诅咒者",
+   "skip": false,
+   "tone": "倒吸气、护身符叮铃，发着抖念一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "gasp",
+      "dur": 0.45,
+      "gain": -3,
+      "desc": "急促倒吸气"
+     },
+     {
+      "type": "sfx",
+      "id": "jingle",
+      "dur": 0.5,
+      "gain": -6,
+      "desc": "护身符抖两下"
+     },
+     {
+      "type": "say",
+      "text": "别看我……",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-6%",
+      "pitch": "-4Hz",
+      "fx": "",
+      "note": "压低、发颤、越说越小声"
+     },
+     {
+      "type": "sfx",
+      "id": "wolf_growl",
+      "dur": 0.5,
+      "gain": -12,
+      "desc": "极轻半声狼吼"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "gasp",
+      "dur": 0.45,
+      "gain": -3,
+      "desc": "sharp gasp"
+     },
+     {
+      "type": "sfx",
+      "id": "jingle",
+      "dur": 0.5,
+      "gain": -6,
+      "desc": "amulet jingle"
+     },
+     {
+      "type": "say",
+      "text": "Don't look at me…",
+      "voice": "en-US-EricNeural",
+      "rate": "-6%",
+      "pitch": "-4Hz",
+      "fx": "",
+      "note": "trembling, hushed"
+     },
+     {
+      "type": "sfx",
+      "id": "wolf_growl",
+      "dur": 0.5,
+      "gain": -12,
+      "desc": "faint growl"
+     }
+    ]
+   },
+   "credit": "别看我…（发抖）"
+  },
+  {
+   "id": "prince",
+   "name": "王子",
+   "skip": false,
+   "tone": "高脚杯一碰，一声嗯哼，端着念一句",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "glass_clink",
+      "dur": 0.27,
+      "gain": -4,
+      "desc": "高脚杯轻碰"
+     },
+     {
+      "type": "sfx",
+      "id": "hmph",
+      "dur": 0.4,
+      "gain": -3,
+      "desc": "一声气派的哼"
+     },
+     {
+      "type": "say",
+      "text": "王冠不会掉。",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "+2%",
+      "pitch": "+2Hz",
+      "fx": "",
+      "note": "端着、清亮、得意"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "glass_clink",
+      "dur": 0.27,
+      "gain": -4,
+      "desc": "goblet clink"
+     },
+     {
+      "type": "sfx",
+      "id": "hmph",
+      "dur": 0.4,
+      "gain": -3,
+      "desc": "haughty hmph"
+     },
+     {
+      "type": "say",
+      "text": "The crown stays on.",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+2%",
+      "pitch": "+2Hz",
+      "fx": "",
+      "note": "poised, smug"
+     }
+    ]
+   },
+   "credit": "哼（王冠不会掉）"
+  },
+  {
+   "id": "tanner",
+   "name": "厌世者",
+   "skip": false,
+   "tone": "一声呃，拖着哭腔念一句，拍地，再哼一声",
+   "sfxOnly": false,
+   "zh": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "ugh",
+      "dur": 0.46,
+      "gain": -3,
+      "desc": "一声呃——"
+     },
+     {
+      "type": "say",
+      "text": "求你们投我……",
+      "voice": "zh-CN-YunyangNeural",
+      "rate": "-8%",
+      "pitch": "-3Hz",
+      "fx": "",
+      "note": "哭腔、拖长、赖着不起来"
+     },
+     {
+      "type": "sfx",
+      "id": "slap",
+      "dur": 0.3,
+      "gain": -5,
+      "desc": "拍地一下"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_think",
+      "dur": 0.6,
+      "gain": -6,
+      "desc": "尾音一声嗯…"
+     }
+    ]
+   },
+   "en": {
+    "segments": [
+     {
+      "type": "sfx",
+      "id": "ugh",
+      "dur": 0.46,
+      "gain": -3,
+      "desc": "ugh—"
+     },
+     {
+      "type": "say",
+      "text": "Please… vote for me…",
+      "voice": "en-AU-WilliamMultilingualNeural",
+      "rate": "-8%",
+      "pitch": "-3Hz",
+      "fx": "",
+      "note": "whiny, pleading"
+     },
+     {
+      "type": "sfx",
+      "id": "slap",
+      "dur": 0.3,
+      "gain": -5,
+      "desc": "pat"
+     },
+     {
+      "type": "sfx",
+      "id": "hm_think",
+      "dur": 0.6,
+      "gain": -6,
+      "desc": "trailing hmm"
+     }
+    ]
+   },
+   "credit": "呃——（求你们投我）"
+  }
+ ]
+}

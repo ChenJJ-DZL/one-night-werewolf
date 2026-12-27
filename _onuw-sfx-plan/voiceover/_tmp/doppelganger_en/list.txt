@@ -1,0 +1,5 @@
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/doppelganger_en/00_sfx.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/doppelganger_en/gap1.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/doppelganger_en/01_sfx.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/doppelganger_en/gap2.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/doppelganger_en/02_say.wav'

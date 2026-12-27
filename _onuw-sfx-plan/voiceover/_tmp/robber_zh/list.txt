@@ -1,0 +1,5 @@
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/robber_zh/00_say.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/robber_zh/gap1.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/robber_zh/01_sfx.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/robber_zh/gap2.wav'
+file 'C:/Users/chenj/WorkBuddy/小程序-游戏/_onuw-sfx-plan/voiceover/_tmp/robber_zh/02_sfx.wav'

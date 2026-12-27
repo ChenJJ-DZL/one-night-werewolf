@@ -1,0 +1,50 @@
+{
+ "villager": {
+  "zh": 22,
+  "en": 33
+ },
+ "drunk": {
+  "zh": 22,
+  "en": 33
+ },
+ "mysticwolf": {
+  "zh": 33,
+  "en": 11
+ },
+ "dreamwolf": {
+  "zh": 11,
+  "en": 11
+ },
+ "apprentice": {
+  "zh": 33,
+  "en": 22
+ },
+ "robber": {
+  "zh": 11,
+  "en": 11
+ },
+ "idiot": {
+  "zh": 11,
+  "en": 33
+ },
+ "sentinel": {
+  "zh": 22,
+  "en": 11
+ },
+ "doppelganger": {
+  "zh": 22,
+  "en": 22
+ },
+ "cursed": {
+  "zh": 11,
+  "en": 11
+ },
+ "prince": {
+  "zh": 22,
+  "en": 22
+ },
+ "tanner": {
+  "zh": 33,
+  "en": 33
+ }
+}
