@@ -18,6 +18,15 @@
   const wait = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
   const rand = function (n) { return Math.floor(Math.random() * n); };
 
+  /* ---------- 角色音效落地（v1.0.23）：这 15 个角色的新版音效已装入 rolesfx ----------
+     回合开场 A.sting(roleId) 直接播新版成片（单次增益 ×1.6 ≈ 之前的 0.92 档），等它播完旁白再开口；
+     之后不再重复播 sayQuote。其余 7 个角色维持旧流程：旧 rolesfx 开场 + 旁白后 sayQuote。 */
+  const LANDED_SFX = {
+    werewolf: 1, alphawolf: 1, mysticwolf: 1, mason: 1, apprentice: 1, pi: 1, robber: 1,
+    witch: 1, idiot: 1, sentinel: 1, insomniac: 1, hunter: 1, cursed: 1, prince: 1, tanner: 1
+  };
+  const ROLE_CUE_MUL = 1.6;
+
   const App = {
     lang: 'zh',
     tab: 'setup',
@@ -798,8 +807,14 @@
     while (N.idx < N.steps.length && tk === N.token) {
       const step = N.steps[N.idx];
       renderNarr(step);
-      if (step.sting) A.sting(step.type === 'dawn' ? 'dawn' : step.roleId);
-      await wait(step.type === 'intro' ? 240 : 620);
+      let narrCueMs = 0;
+      if (step.sting) {
+        const nm = step.type === 'dawn' ? 'dawn' : step.roleId;
+        const landedCue = step.type === 'role' && !!LANDED_SFX[step.roleId];
+        const ms = A.sting(nm, landedCue ? ROLE_CUE_MUL : 1) || 0;
+        if (landedCue && ms) narrCueMs = ms;
+      }
+      await wait(narrCueMs ? narrCueMs + 200 : (step.type === 'intro' ? 240 : 620));
       if (tk !== N.token) return;
 
       if (step.open && step.open[App.lang]) {
@@ -807,8 +822,9 @@
       }
       if (tk !== N.token) return;
 
-      /* 播报模式同样落角色台词：成片优先，缺片回落旁白音色念台词 */
-      if (step.type === 'role' && step.roleId && step.flavor) {
+      /* 播报模式同样落角色台词：成片优先，缺片回落旁白音色念台词；
+         已落地角色（narrCueMs>0）的新版成片已在开场播出，不再重复 */
+      if (step.type === 'role' && step.roleId && step.flavor && !narrCueMs) {
         let qr = V.sayQuote ? V.sayQuote(step.roleId, App.lang, { volume: 0.92 }) : null;
         if (qr) qr = await qr;
         if (tk !== N.token) return;
@@ -1094,8 +1110,13 @@
     const role = ROLE_MAP[roleId];
     const actors = E.actorsFor(App.game, roleId);
 
-    if (step.sting) A.sting(roleId);
-    await wait(roleId === 'werewolf' ? 800 : 300);
+    let cueMs = 0;
+    if (step.sting) {
+      const landedCue = !!LANDED_SFX[roleId];
+      const ms = A.sting(roleId, landedCue ? ROLE_CUE_MUL : 1) || 0;
+      if (landedCue && ms) cueMs = ms;
+    }
+    await wait(cueMs ? cueMs + 200 : (roleId === 'werewolf' ? 800 : 300));
     if (token !== App.flowToken) return;
 
     await V.say(step.open[App.lang], { lang: App.lang, pitch: 0.9, rate: App.settings.rate });
@@ -1108,7 +1129,7 @@
       $('#night-action').innerHTML = '<p class="waiting-note">' + t('night_no_actor') + '</p>';
       await wait(600);
     } else {
-      if (step.flavor) {
+      if (step.flavor && !cueMs) {
         /* 角色台词：优先播成片 quotes/<lang>/<roleId>.mp3（拟声词音效 + 角色自己的配音）；
            成片缺失（如捣蛋鬼本轮跳过）或加载失败时，回落旁白音色包按旧方式念台词 */
         let qr = V.sayQuote ? V.sayQuote(roleId, App.lang, { volume: 0.92 }) : null;
@@ -1283,7 +1304,7 @@
           '<div class="reveal-card"><p style="margin:0">' + t('night_shield_done', sel + 1) + '</p></div>' + finishBtn();
         bindFinish(el.querySelector('[data-role="result"]'), done);
         el.querySelector('[data-role="confirm"]').disabled = true;
-        A.sting('sentinel');
+        A.sting('sentinel', ROLE_CUE_MUL);
       });
       return;
     }
@@ -1341,7 +1362,7 @@
           '</p></div>' + finishBtn();
         bindFinish(el.querySelector('[data-role="result"]'), done);
         el.querySelector('[data-role="confirm"]').disabled = true;
-        A.sting('alphawolf');
+        A.sting('alphawolf', ROLE_CUE_MUL);
       });
       return;
     }
@@ -1510,7 +1531,7 @@
           '<p class="waiting-note">' + t('night_new_card') + '</p>' + roleCardHtml(ROLE_MAP[mine]) + finishBtn();
         bindFinish(el.querySelector('[data-role="result"]'), done);
         el.querySelector('[data-role="confirm"]').disabled = true;
-        A.sting('robber');
+        A.sting('robber', ROLE_CUE_MUL);
       });
       return;
     }
@@ -1535,7 +1556,7 @@
             '<p class="waiting-note">' + t('night_witch_swap') + '</p>';
           hint.textContent = t('night_witch_swap');
           body.innerHTML = playerGrid(game.players, noSelf, lang);
-          A.sting('witch');
+          A.sting('witch', ROLE_CUE_MUL);
           $$('.p-btn', body).forEach(function (p) {
             p.addEventListener('click', function () {
               const sel = Number(p.dataset.p);
@@ -1566,7 +1587,7 @@
             '<div class="reveal-card"><p style="margin:0">' + t('night_swapped') + ' · ' + t('night_swapped_note') + '</p></div>' + finishBtn();
           bindFinish(el.querySelector('[data-role="result"]'), done);
           $$('[data-dir]', el).forEach(function (x) { x.disabled = true; });
-          A.sting('idiot');
+          A.sting('idiot', ROLE_CUE_MUL);
         });
       });
       return;

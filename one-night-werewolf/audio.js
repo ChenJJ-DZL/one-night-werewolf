@@ -139,8 +139,10 @@
       if (this.sfxLoading || !this.ctx) return;
       this.sfxLoading = true;
       const self = this;
+      const ver = (root.ONUW && root.ONUW.APP_VER) || '';
+      const qv = ver ? ('?v=' + encodeURIComponent(ver)) : '';
       Object.keys(SFX_FILES).forEach(function (k) {
-        fetch('rolesfx/' + SFX_FILES[k])
+        fetch('rolesfx/' + SFX_FILES[k] + qv)
           .then(function (r) { return r.ok ? r.arrayBuffer() : null; })
           .then(function (b) { if (!b) return; return self.ctx.decodeAudioData(b); })
           .then(function (buf) { if (buf) self.sfxBuf[k] = buf; })
@@ -148,16 +150,24 @@
       });
     },
 
-    playSfx: function (id) {
+    /* 播一条录好的角色音效；mul 为单次增益倍数（1 = 走 sfx 总线 0.55；角色成片开场用 1.6 ≈ 0.92 档）
+       返回时长(ms)，供调用方等它播完再开口；0 = 没播成 */
+    playSfx: function (id, mul) {
       const buf = this.sfxBuf[id];
-      if (!buf || !this.ctx || this.bedMuted) return false;
+      if (!buf || !this.ctx || this.bedMuted) return 0;
       try {
         const s = this.ctx.createBufferSource();
         s.buffer = buf;
-        s.connect(this.sfxGain);
+        if (mul && mul !== 1) {
+          const g = this.ctx.createGain();
+          g.gain.value = mul;
+          s.connect(g); g.connect(this.sfxGain);
+        } else {
+          s.connect(this.sfxGain);
+        }
         s.start();
-        return true;
-      } catch (e) { return false; }
+        return Math.max(1, Math.round(buf.duration * 1000));
+      } catch (e) { return 0; }
     },
 
     makeNoise: function (sec, type) {
@@ -499,9 +509,11 @@
     },
 
     /* ---------------------------- 关键音效 ---------------------------- */
-    sting: function (name) {
-      if (!this.ensure() || this.muted || this.bedMuted) return;
-      if (this.playSfx(name)) return;
+    /* 返回时长(ms)：命中录好的 rolesfx 时 >0；合成音/未加载/静音时 0 */
+    sting: function (name, mul) {
+      if (!this.ensure() || this.muted || this.bedMuted) return 0;
+      const sfxMs = this.playSfx(name, mul);
+      if (sfxMs) return sfxMs;
       const ctx = this.ctx, n = ctx.currentTime, out = this.sfxGain;
       const tone = function (type, f1, f2, t0, dur, vol, dest) {
         const o = ctx.createOscillator(), g = ctx.createGain();
@@ -628,6 +640,7 @@
           tone('square', 220, 160, 0, 0.14, 0.1);
           break;
       }
+      return 0;
     },
 
     /* 环境音试听（设置页） */

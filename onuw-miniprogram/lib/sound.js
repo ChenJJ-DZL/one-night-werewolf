@@ -72,7 +72,8 @@ const Sound = {
     a.volume = vol;
     a.onError(() => {});
     a.onEnded(() => { try { a.destroy(); } catch (e) {} });
-    a.src = base + 'rolesfx/sfx-' + roleId + '.mp3' + this.qs();
+    const v = (G().Data && G().Data.APP_VER) || '';
+    a.src = base + 'rolesfx/sfx-' + roleId + '.mp3' + this.qs() + (v ? '&ver=' + encodeURIComponent(v) : '');
     try { a.play(); } catch (e) {}
   },
 
@@ -86,7 +87,8 @@ const Sound = {
     a.volume = vol;
     a.onError(() => {});
     a.onEnded(() => { try { a.destroy(); } catch (e) {} });
-    a.src = base + 'rolesfx/sfx-' + name + '.mp3' + this.qs();
+    const v = (G().Data && G().Data.APP_VER) || '';
+    a.src = base + 'rolesfx/sfx-' + name + '.mp3' + this.qs() + (v ? '&ver=' + encodeURIComponent(v) : '');
     try { a.play(); } catch (e) {}
   }
 };

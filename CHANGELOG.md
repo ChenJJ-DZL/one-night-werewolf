@@ -91,6 +91,12 @@
 | **v1.0.21** | 线上旧设备「页面停在旧版 / 新音效不生效」的根因加固：① `sw.js` 安装改用逐个 `cache:'reload'` 取 SHELL（原 `cache.addAll` 走默认缓存模式，会被浏览器启发式缓存里的旧 index/JS 顶替 → 新 SW 缓存了旧文件）；② 导航与代码类请求改为 `fetch(req, { cache: 'no-store' })`（原网络优先的 `fetch(req)` 仍先读 HTTP 缓存；WorkBuddy 托管站点无 Cache-Control 头，浏览器按 Last-Modified 启发表发式缓存）；③ `app.js` 注册改 `register('sw.js', { updateViaCache: 'none' })` 并主动 `reg.update()`；新 SW 接管（`controllerchange`）时若停留在首页则自动 `location.reload()` 一次（`sessionStorage` 防循环）；④ 版本串 `?v=2026122901`，台词 URL 随 `APP_VER` 变为 `?v=1.0.21` |
 | **v1.0.22** | 修复 v1.0.19 起台词版本号的取值错误：`APP_VER` 挂在 `ONUW` 顶层，原写法 `ONUW.Data.APP_VER` 恒为 undefined → `?v=` 从未拼上（经查线上 request URL 无查询串）；改为 `ONUW.APP_VER \|\| ONUW.Data.APP_VER`。至此台词请求真正带上 `?v=1.0.22`，与 SW `ignoreSearch` 配合 |
 
+## v1.0.23：15 个角色新版音效落地 rolesfx（2026-12-29）
+
+| 版本 | 改动 |
+|---|---|
+| **v1.0.23** | 按 H5 对照页选择性落地：**狼人、狼人首领、神秘狼人、守夜人、见习预言家、研究员、强盗、女巫、傻瓜、哨兵、失眠者、猎人、受诅咒者、王子、厌世者** 共 15 个角色的新版成片覆盖 `rolesfx/sfx-<id>.mp3`（旧文件备份 `_onuw-sfx-plan/rolesfx-old-backup/`）；其余 7 个（村民、捣蛋鬼、酒鬼、睡狼、爪牙、预言家、变形幽灵）保持旧音效。`audio.js`：`A.sting(name, mul)` / `playSfx` 改为返回时长(ms) 并支持单次增益倍数，`preloadSfx` 的 rolesfx URL 追加 `?v=<APP_VER>`；`app.js`：`LANDED_SFX` 名单，互动夜 `playRoleStep` 与播报 `narrRun` 对落地角色在回合开场以 ×1.6（≈旧 0.92 档）播新版音效，**等它播完 +200ms 旁白再开口，之后不再重复播 sayQuote**；行动揭示点的 `A.sting('robber'/'witch'/'idiot'/'sentinel'/'alphawolf')` 同步 ×1.6。小程序 `sound.js` 的 rolesfx URL 追加 `&ver=` |
+
 ## 交付与验证口径（每版一致）
 
 - 线上站点：`https://one-night-werewolf-19540.app.workbuddy.host/`（App Publishing，目录 `one-night-werewolf/`）；核对 5 个代码文件 md5 与本地一致、`APP_VER` 正确、零 4xx。
