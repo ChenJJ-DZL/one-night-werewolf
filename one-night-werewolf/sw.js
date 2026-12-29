@@ -1,6 +1,6 @@
 /* 壹夜狼 · 月蚀议会 — Service Worker
    离线壳缓存；页面与代码走网络优先（保证更新立即生效），音频走缓存优先。 */
-const VERSION = 'onuw-v1.0.20';
+const VERSION = 'onuw-v1.0.21';
 const SHELL = [
   './',
   './index.html',
@@ -81,8 +81,15 @@ const SHELL = [
 ];
 
 self.addEventListener('install', (e) => {
+  /* 逐个用 cache:'reload' 取 shell：绕过 HTTP 缓存，避免把旧版 index/JS 装进新版本缓存
+     （addAll 走默认缓存模式，会被浏览器启发式缓存里的旧响应顶替 → 新 SW 却缓存了旧文件） */
   e.waitUntil(
-    caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())
+    caches.open(VERSION).then((c) => Promise.all(SHELL.map((u) =>
+      fetch(new Request(u, { cache: 'reload' })).then((res) => {
+        if (!res || res.status !== 200) throw new Error('shell ' + u + ' ' + (res && res.status));
+        return c.put(u, res);
+      })
+    ))).then(() => self.skipWaiting())
   );
 });
 
@@ -152,9 +159,12 @@ self.addEventListener('fetch', (e) => {
       return;
     }
     e.respondWith(
-      fetch(req).then((res) => {
-        const copy = res.clone();
-        caches.open(VERSION).then((c) => c.put('./index.html', copy)).catch(() => {});
+      /* 导航强制走网络（no-store）：不读 HTTP 缓存，否则首页会停在旧版 */
+      fetch(req, { cache: 'no-store' }).then((res) => {
+        if (res && res.status === 200) {
+          const copy = res.clone();
+          caches.open(VERSION).then((c) => c.put('./index.html', copy)).catch(() => {});
+        }
         return res;
       }).catch(() => caches.match('./index.html'))
     );
@@ -169,7 +179,8 @@ self.addEventListener('fetch', (e) => {
       const cache = await caches.open(VERSION);
       try {
         const res = await Promise.race([
-          fetch(req),
+          /* 代码类请求不读 HTTP 缓存；超时/失败才回退 SW 缓存 */
+          fetch(req, { cache: 'no-store' }),
           new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 2500))
         ]);
         if (res && res.status === 200) cache.put(req, res.clone()).catch(() => {});

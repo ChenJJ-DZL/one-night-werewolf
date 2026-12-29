@@ -2517,7 +2517,26 @@
     });
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', function () {
-        navigator.serviceWorker.register('sw.js').catch(function () {});
+        navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(function (reg) {
+          /* 每次进页主动查一次新版 SW（旧设备上 SW 更新被浏览器节流时也能尽快拿到新版） */
+          try { reg.update(); } catch (e) {}
+        }).catch(function () {});
+        try {
+          if (!window.__onuwSwHooked) {
+            window.__onuwSwHooked = true;
+            var hadCtrl = !!navigator.serviceWorker.controller;
+            navigator.serviceWorker.addEventListener('controllerchange', function () {
+              /* 旧 SW 被新 SW 顶掉：当前页面跑的仍是旧代码 → 在首页时自动重载一次到新版 */
+              if (!hadCtrl) return;
+              try {
+                if (App.screen !== 'home') return;
+                if (sessionStorage.getItem('onuw.sw-reloaded') === '1') return;
+                sessionStorage.setItem('onuw.sw-reloaded', '1');
+              } catch (e) {}
+              try { location.reload(); } catch (e) {}
+            });
+          }
+        } catch (e) {}
       });
     }
     try {

@@ -7,7 +7,7 @@
   - **GitHub Pages（公开免口令）**：`https://chenjj-dzl.github.io/one-night-werewolf/`（由 `.github/workflows/deploy-pages.yml` 在 push 后自动发布 `one-night-werewolf/`）
   - **WorkBuddy App Publishing（sharecode 门禁）**：`https://one-night-werewolf-19540.app.workbuddy.host/?sharecode=…`（码在 `onuw-miniprogram/config.private.js`，不进仓库）
   - **Vercel（可选）**：仓库根有 `vercel.json`，在 Vercel 后台 Import 本仓库即可（输出目录 `one-night-werewolf`，纯静态、无构建命令）
-- 当前版本：**v1.0.20**（`APP_VER` / SW `onuw-v1.0.20` / APK versionCode 120）
+- 当前版本：**v1.0.21**（`APP_VER` / SW `onuw-v1.0.21` / APK versionCode 121）
 - 变更全记录：[CHANGELOG.md](CHANGELOG.md)
 
 ## 目录结构
@@ -29,7 +29,7 @@
 3. 同步 APK：复制根文件到 `apk/assets/` → `VER_CODE=N+1 VER_NAME=x.y.z bash apk/build.sh`（同一份 keystore 签名，versionCode 必须递增才能覆盖安装）；
 4. 小程序 `onuw-miniprogram/lib/data.js` 的 `APP_VER` 同步。
 
-Service Worker 对代码一律**网络优先**（2.5s 超时回退缓存），音频缓存优先——旧缓存事故的教训，勿改回 cache-first。台词成片 URL 带 `?v=<APP_VER>`，每个版本换新键，旧缓存里的旧声线不会被命中。
+Service Worker 对代码一律**网络优先 + `fetch(req, {cache:'no-store'})`**（2.5s 超时回退缓存），音频缓存优先——旧缓存事故的教训，勿改回 cache-first。安装时 SHELL 用 `cache:'reload'` 逐个取，注册 `updateViaCache:'none'`，新 SW 接管后首页自动重载一次。台词成片 URL 带 `?v=<APP_VER>`，每个版本换新键，旧缓存里的旧声线不会被命中。
 
 ## 音频体系要点
 
