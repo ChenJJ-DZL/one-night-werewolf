@@ -7,7 +7,7 @@
   - **GitHub Pages（公开免口令）**：`https://chenjj-dzl.github.io/one-night-werewolf/`（由 `.github/workflows/deploy-pages.yml` 在 push 后自动发布 `one-night-werewolf/`）
   - **WorkBuddy App Publishing（sharecode 门禁）**：`https://one-night-werewolf-19540.app.workbuddy.host/?sharecode=…`（码在 `onuw-miniprogram/config.private.js`，不进仓库）
   - **Vercel（可选）**：仓库根有 `vercel.json`，在 Vercel 后台 Import 本仓库即可（输出目录 `one-night-werewolf`，纯静态、无构建命令）
-- 当前版本：**v1.0.21**（`APP_VER` / SW `onuw-v1.0.21` / APK versionCode 121）
+- 当前版本：**v1.0.22**（`APP_VER` / SW `onuw-v1.0.22` / APK versionCode 122）
 - 变更全记录：[CHANGELOG.md](CHANGELOG.md)
 
 ## 目录结构

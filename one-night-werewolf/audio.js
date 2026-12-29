@@ -980,7 +980,8 @@
           a.volume = Math.max(0, Math.min(1, (Audio.levels.voice || 1) * ((opts && opts.volume) || 1)));
         } catch (e) {}
         /* 带版本号：旧版缓存（旧 SW cache-first / 浏览器 HTTP 启发式缓存）里按无参 URL 存的旧声线不会被命中 */
-        const ver = (root.ONUW && root.ONUW.Data && root.ONUW.Data.APP_VER) || '';
+        /* 注意：APP_VER 挂在 ONUW 顶层（不是 ONUW.Data）——v1.0.19/1.0.20 这里取错了路径，导致 ?v= 从未拼上 */
+        const ver = (root.ONUW && (root.ONUW.APP_VER || (root.ONUW.Data && root.ONUW.Data.APP_VER))) || '';
         a.src = 'quotes/' + l + '/' + roleId + '.mp3' + (ver ? '?v=' + encodeURIComponent(ver) : '');
         guard = setTimeout(function () { finish('ok'); }, 12000);
         const pr = a.play();

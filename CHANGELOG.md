@@ -84,11 +84,12 @@
 | **v1.0.19** | 线上台词「不生效 / 不像新版」的加固：① `audio.js` 台词成片 URL 追加 `?v=<APP_VER>`（绕开旧 SW cache-first / 浏览器启发式缓存里按无参 URL 存下的旧声线），SW `/quotes/` 匹配 `ignoreSearch:true` 让版本化请求仍命中预缓存；② 自动播放被拒（`play()` reject）不再把角色永久记入 `quote.bad`，只记真·加载失败；`cancel()` 重置重试（仅保留捣蛋鬼永久跳过）；③ 小程序 `lib/voice.js` 台词 URL 追加 `&ver=<APP_VER>` |
 | **v1.0.20** | `index.html` 的 manifest 链接补 `crossorigin="use-credentials"`（`<link rel=manifest>` 默认不带 cookie，sharecode 门禁下线上 manifest 一直 403 → 影响 PWA 安装提示）；新增 `.github/workflows/deploy-pages.yml`（GitHub Pages 托管 `one-night-werewolf/`）与 `vercel.json`（Vercel 一键导入：输出目录 `one-night-werewolf` + 缓存头）；`onuw-miniprogram` 的 sharecode 外置到不进仓库的 `config.private.js`（公开仓库不写死密钥）；README 补在线地址 |
 
-## v1.0.21：SW 绕 HTTP 缓存 + 接管后自动刷新（2026-12-29）
+## v1.0.21 ~ v1.0.22：SW 绕 HTTP 缓存 + 台词版本号真正拼上（2026-12-29）
 
 | 版本 | 改动 |
 |---|---|
 | **v1.0.21** | 线上旧设备「页面停在旧版 / 新音效不生效」的根因加固：① `sw.js` 安装改用逐个 `cache:'reload'` 取 SHELL（原 `cache.addAll` 走默认缓存模式，会被浏览器启发式缓存里的旧 index/JS 顶替 → 新 SW 缓存了旧文件）；② 导航与代码类请求改为 `fetch(req, { cache: 'no-store' })`（原网络优先的 `fetch(req)` 仍先读 HTTP 缓存；WorkBuddy 托管站点无 Cache-Control 头，浏览器按 Last-Modified 启发表发式缓存）；③ `app.js` 注册改 `register('sw.js', { updateViaCache: 'none' })` 并主动 `reg.update()`；新 SW 接管（`controllerchange`）时若停留在首页则自动 `location.reload()` 一次（`sessionStorage` 防循环）；④ 版本串 `?v=2026122901`，台词 URL 随 `APP_VER` 变为 `?v=1.0.21` |
+| **v1.0.22** | 修复 v1.0.19 起台词版本号的取值错误：`APP_VER` 挂在 `ONUW` 顶层，原写法 `ONUW.Data.APP_VER` 恒为 undefined → `?v=` 从未拼上（经查线上 request URL 无查询串）；改为 `ONUW.APP_VER \|\| ONUW.Data.APP_VER`。至此台词请求真正带上 `?v=1.0.22`，与 SW `ignoreSearch` 配合 |
 
 ## 交付与验证口径（每版一致）
 

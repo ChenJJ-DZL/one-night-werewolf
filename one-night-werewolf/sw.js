@@ -1,6 +1,6 @@
 /* 壹夜狼 · 月蚀议会 — Service Worker
    离线壳缓存；页面与代码走网络优先（保证更新立即生效），音频走缓存优先。 */
-const VERSION = 'onuw-v1.0.21';
+const VERSION = 'onuw-v1.0.22';
 const SHELL = [
   './',
   './index.html',

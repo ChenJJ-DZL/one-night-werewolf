@@ -9,7 +9,7 @@
   /* faction: good=好人 / wolf=狼人 / bad=爪牙 / none=无阵营
      order:   官方夜晚睁眼顺序（0 = 夜间不睁眼） */
   /* 应用版本（网页与 APK 共用；APK 打包时 versionName 必须一致） */
-  const APP_VER = '1.0.21';
+  const APP_VER = '1.0.22';
 
   const ROLES = [
     {
